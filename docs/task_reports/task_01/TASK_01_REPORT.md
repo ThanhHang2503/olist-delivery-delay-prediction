@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện** 2026-12-09 (Asia/Saigon)
 - **Nghiệm thu** PASS — APPROVED ngày 2026-12-09
-- **Trạng thái đóng** CLEANED — đã kiểm thử, chờ đồng bộ GitHub
+- **Trạng thái cuối** CLOSED
 - **Phạm vi** Thiết kế nghiên cứu, quản lý rủi ro và đối chiếu yêu cầu. Các bước khảo sát dữ liệu, thực nghiệm và triển khai Streamlit thuộc các TASK đã phân công.
 
 ## 1. Kết quả TASK 01.1–01.12
@@ -104,6 +104,15 @@ Các thực nghiệm có thể ảnh hưởng đến lựa chọn mô hình ph�
 
 **Kiểm thử sau cleanup: PASS.** Python 3.12.10 x64 chạy trong môi trường độc lập và `pip check` báo không có phụ thuộc lỗi. Xác minh đủ 29 quyết định LOCKED, 8 mục W09–W16 DEFERRED, 20 TASK/7 giai đoạn, 7 RQ, 9 mục tiêu, 10 tiêu chí, 17 rủi ro và 36 yêu cầu. Đã kiểm tra 71 liên kết Markdown cục bộ, quy định video demo bắt buộc và SHA-256 của hai tài liệu căn cứ. Cả hai tài liệu được Git bỏ qua. Danh mục công khai chỉ gồm 10 tệp Markdown đã soát nội dung, bao gồm rà mẫu thông tin nhạy cảm và kiểm tra phạm vi dữ liệu, mô hình, kết quả thực nghiệm.
 
-## 9. Đồng bộ GitHub
+## 9. Đồng bộ GitHub và đóng TASK 01
 
-Nhánh `main`, remote `origin` tại `https://github.com/ThanhHang2503/olist-delivery-delay-prediction.git`. Commit tài liệu dự kiến dùng `docs(task-01): finalize research design and requirements`.
+| Hạng mục | Kết quả |
+| --- | --- |
+| Nhánh và remote | `main` theo dõi `origin/main`. Remote `origin` trỏ đến `https://github.com/ThanhHang2503/olist-delivery-delay-prediction.git`. |
+| Commit tài liệu | `docs(task-01): finalize research design and requirements` |
+| SHA commit tài liệu | `de35b4668d43aff50b3d42646c9f554e23842d64` |
+| Kết quả push commit tài liệu | Push thành công lên `origin/main`. HEAD local, ref theo dõi và GitHub `refs/heads/main` đều trả cùng SHA. |
+| Working tree sau push commit tài liệu | Sạch. `git status --short --branch` chỉ trả `## main...origin/main`. |
+| Commit báo cáo đóng | `docs(task-01): record closure verification`, cập nhật riêng báo cáo này. SHA cuối được xác minh sau khi push và ghi trong bản bàn giao. |
+
+Đối chiếu SHA đầu nhánh và working tree bằng `git rev-parse HEAD`, `git ls-remote origin refs/heads/main` và `git status --short --branch`. TASK 02 chờ chỉ thị riêng.
