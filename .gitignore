@@ -1,0 +1,60 @@
+# Runtime và cache cục bộ
+/.python-runtime/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Tệp sinh khi build, tệp tạm và nhật ký chạy
+/build/
+/dist/
+*.egg-info/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# Bí mật và cấu hình cá nhân
+.env
+.env.*
+!.env.example
+!.env.template
+**/.streamlit/secrets.toml
+**/.aws/credentials
+**/credentials.json
+**/secrets.json
+**/secrets.toml
+**/*api_key*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dữ liệu dung lượng lớn tái tạo được
+/data/raw_data/*
+/data/interim/*
+!/data/raw_data/README.md
+!/data/interim/README.md
+
+# Các mô hình nhị phân lưu cục bộ
+/models/**/*.joblib
+/models/**/*.pkl
+/models/**/*.pickle
+/models/**/*.onnx
+/models/**/*.bin
+/models/**/*.model
+
+# Hai tài liệu căn cứ được giữ cục bộ theo yêu cầu của sinh viên
+/docs/references/DangKyDeTai.docx
+/docs/references/Vietnamese Data Analysis Project.png
