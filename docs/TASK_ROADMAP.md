@@ -17,6 +17,8 @@ PRE-00 đã được nghiệm thu và đóng. TASK 00 đã được giao triển
 
 **TASK 01 — Xác định bài toán nghiên cứu**
 
+Sinh viên đã nghiệm thu đặc tả và phê duyệt DEC-027–DEC-029. Xem [báo cáo TASK 01](task_reports/task_01/TASK_01_REPORT.md) để theo dõi việc đóng TASK.
+
 - Xác định bối cảnh, mục tiêu và câu hỏi nghiên cứu.
 - Xác định Target và thời điểm dự báo.
 - Xác định phạm vi, đối tượng sử dụng và giới hạn nghiên cứu.
@@ -184,7 +186,7 @@ Lưu ý: Mặc dù TASK 12–13 được trình bày sau TASK 11 theo nhóm nộ
 - Chuẩn bị nội dung thuyết trình 10–15 phút.
 - Chuẩn bị slide PowerPoint (PPTX).
 - Chuẩn bị kịch bản demo Streamlit.
-- Chuẩn bị video demo theo yêu cầu nộp đã xác nhận tại TASK 19.
+- Chuẩn bị video demo bắt buộc của dự án theo DEC-029. Chốt thời lượng, kịch bản chi tiết và phương pháp quay tại TASK 19.
 - Xây dựng bộ câu hỏi và câu trả lời phục vụ vấn đáp cá nhân.
 
 Chuyển TASK sau khi TASK hiện tại đã được nghiệm thu và đóng theo [MASTER CONTEXT](MASTER_CONTEXT.md#17-nghiệm-thu-và-đóng-task).

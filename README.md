@@ -57,4 +57,6 @@ Nếu PowerShell chặn script kích hoạt, dùng trực tiếp `.\.venv\Script
 | Kiểm thử và tái lập | 17 |
 | Hoàn thiện và bảo vệ đồ án | 18–19 |
 
-PRE-00 đã đóng. Sinh viên đã nghiệm thu TASK 00. Xem trạng thái đóng và kết quả kiểm tra trong [báo cáo TASK 00](docs/task_reports/TASK_00_REPORT.md). Các bước tiếp theo được mô tả trong [lộ trình 20 TASK](docs/TASK_ROADMAP.md). Xem [MASTER CONTEXT](docs/MASTER_CONTEXT.md), [Decision Log](docs/decisions/DECISION_LOG.md) và [tài liệu căn cứ](docs/references/README.md) để đối chiếu phạm vi.
+PRE-00 và TASK 00 đã đóng. TASK 01 đã được nghiệm thu. Xem [đặc tả nghiên cứu](docs/research_design.md), [danh mục rủi ro](docs/risk_register.md), [ma trận yêu cầu](docs/requirements_traceability.md) và [báo cáo TASK 01](docs/task_reports/task_01/TASK_01_REPORT.md). Video demo là sản phẩm bắt buộc của dự án và được thực hiện tại TASK 19.
+
+[Lộ trình 20 TASK](docs/TASK_ROADMAP.md) · [MASTER CONTEXT](docs/MASTER_CONTEXT.md) · [Decision Log](docs/decisions/DECISION_LOG.md) · [Tài liệu căn cứ](docs/references/README.md)

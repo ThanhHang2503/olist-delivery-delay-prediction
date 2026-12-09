@@ -26,6 +26,8 @@ Nguồn và bản sao được ghi trong [danh mục tài liệu căn cứ](refe
 
 ## 2. Mục tiêu nghiên cứu
 
+Xem [đặc tả TASK 01](research_design.md) về ánh xạ M01–M09, RQ-01–RQ-07 và S01–S10 đã được sinh viên phê duyệt theo DEC-027 và DEC-028.
+
 - Phân tích thực trạng giao hàng trễ trong thương mại điện tử.
 - Xác định các yếu tố liên quan đến nguy cơ giao hàng trễ.
 - Phân tích tỷ lệ giao trễ theo thời gian, khu vực và đặc điểm đơn hàng.
@@ -65,9 +67,9 @@ Phải xây dựng Data Card, Data Dictionary và tài liệu mô tả quá trì
 
 Target: `is_delayed`.
 
-Quy tắc gán nhãn:
+Ý nghĩa lớp và điều kiện gán nhãn dự kiến:
 
-- `is_delayed = 1` nếu `order_delivered_customer_date > order_estimated_delivery_date`.
+- `is_delayed = 1` nếu ngày giao thực tế muộn hơn ngày dự kiến theo quy tắc so sánh được duyệt tại TASK 04. Hai mốc nguồn là `order_delivered_customer_date` và `order_estimated_delivery_date`.
 - `is_delayed = 0` nếu ngày giao thực tế không muộn hơn ngày giao dự kiến.
 - Chỉ gán nhãn cho các đơn hàng có đầy đủ mốc thời gian hợp lệ.
 - DEC-022 giao TASK 04 khảo sát và định lượng sự khác biệt giữa so sánh theo ngày lịch và theo timestamp trước khi trình quy tắc thực thi.
@@ -345,7 +347,7 @@ Không tự ý bổ sung công nghệ làm tăng độ phức tạp nếu không
 - AI Use Log.
 - Contribution Log.
 - Slide thuyết trình.
-- Video demo nếu được yêu cầu.
+- Video demo bắt buộc của dự án tại TASK 19 theo DEC-029. Thời lượng, kịch bản chi tiết và phương pháp quay chờ TASK 19.
 
 ## 15. Quy định sử dụng AI
 
@@ -364,7 +366,7 @@ Tuân thủ yêu cầu của giảng viên:
 ## 16. Quy định làm việc và quyết định đã duyệt
 
 - PRE-00 đã được sinh viên nghiệm thu `PASS — CLOSED`. Repo độc lập là `ThanhHang2503/olist-delivery-delay-prediction`, Public, nhánh chính `main`.
-- [Decision Log](decisions/DECISION_LOG.md) ghi đủ DEC-001–DEC-026 do sinh viên xác nhận. Các quyết định đó đã LOCKED. Mã tiếp theo bắt đầu từ DEC-027.
+- [Decision Log](decisions/DECISION_LOG.md) ghi đủ DEC-001–DEC-029 do sinh viên xác nhận. Các quyết định đó đã LOCKED. Mã tiếp theo bắt đầu từ DEC-030. W09–W16 vẫn DEFERRED theo TASK phụ trách.
 - Thực hiện từng TASK theo thứ tự và phạm vi được giao. Khảo sát repo trước mỗi TASK, trình phương án cho quyết định còn mở, và ghi lại quyết định quan trọng sau khi được duyệt.
 - Dự báo tại `order_purchase_timestamp`. Quy tắc gán nhãn theo ngày lịch hoặc timestamp được khảo sát tại TASK 04. Tách riêng việc rà soát thời điểm nhãn có sẵn và thời điểm đặc trưng có sẵn.
 - Bảo toàn dữ liệu gốc. Chỉ sử dụng mã nguồn, mô hình, kết quả và quyết định kỹ thuật của dự án trước nếu được sinh viên phê duyệt riêng.
@@ -374,7 +376,7 @@ Tuân thủ yêu cầu của giảng viên:
 
 ## 17. Nghiệm thu và đóng TASK
 
-Mỗi TASK có một báo cáo gồm mục tiêu, phạm vi, phương pháp, quyết định, tệp thay đổi, kết quả, bằng chứng kiểm tra, hạn chế, trạng thái và nội dung cần nghiệm thu. Chỉ ghi PASS khi đủ bằng chứng. Quy trình sau đó là `PASS → APPROVED → CLEANED → PUSHED → CLOSED`.
+Mỗi TASK có một báo cáo gồm mục tiêu, phạm vi, phương pháp, quyết định, tệp thay đổi, kết quả, bằng chứng kiểm tra, hạn chế, trạng thái và nội dung cần nghiệm thu. Khi đóng TASK, lưu báo cáo hiện có trong thư mục theo mã TASK, ví dụ `docs/task_reports/task_01/TASK_01_REPORT.md`. Chỉ ghi PASS khi đủ bằng chứng. Quy trình sau đó là `PASS → APPROVED → CLEANED → PUSHED → CLOSED`.
 
 1. **Nghiệm thu.** Dừng sau khi trình báo cáo để sinh viên duyệt. Phê duyệt TASK đồng thời cấp quyền cleanup, commit và push cho TASK đó.
 2. **Dọn dẹp.** Quét toàn bộ repo. Kiểm tra mục đích và phụ thuộc trước khi xóa tệp tạm, cache, log debug, tệp trung gian, script/notebook thử nghiệm, biểu đồ, CSV, báo cáo thừa hoặc thư mục rỗng. Giữ và báo cáo khi chưa xác định chắc chắn. Cập nhật `.gitignore` khi cần.

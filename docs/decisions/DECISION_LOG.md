@@ -30,11 +30,23 @@ Bùi Thị Thanh Hằng xác nhận DEC-001–DEC-026 là **LOCKED** trong chỉ
 | DEC-024 | W05. Khởi tạo cấu trúc tối thiểu, tạo thư mục khi có nhu cầu sử dụng thực tế. | Giữ cấu trúc phù hợp với công việc đã triển khai. | LOCKED | Chỉ thị TASK 00, mục 2 | 2026-12-09 | TASK 00–19 |
 | DEC-025 | W06. Repository Public, nhánh chính `main`. | Thống nhất cấu hình kho mã nguồn với thiết lập đã duyệt. | LOCKED | Chỉ thị TASK 00, mục 2 | 2026-12-09 | TASK 00 |
 | DEC-026 | W07. Dự án mới, độc lập. Chỉ tái sử dụng mô hình, metrics, kết quả, mã nguồn hoặc quyết định kỹ thuật của dự án cũ khi sinh viên phê duyệt. | Bảo toàn tính độc lập và nguồn gốc của nghiên cứu. | LOCKED | Chỉ thị TASK 00, mục 2 | 2026-12-09 | TASK 00–19 |
+| DEC-027 | Duyệt RQ-01–RQ-07 và M01–M09; giữ ánh xạ mục tiêu, câu hỏi, phương pháp, TASK và sản phẩm minh chứng trong đặc tả đã nghiệm thu. | Giữ khả năng truy vết từ câu hỏi đến bằng chứng thực nghiệm. | LOCKED | Nghiệm thu TASK 01, mục 1–2 | 2026-12-09 | TASK 01–19 |
+| DEC-028 | Duyệt S01–S10. Giữ Average Precision là chỉ số chính. Báo số đơn, số đơn trễ, mẫu số và độ phủ nhãn khi phân tích tỷ lệ theo nhóm; báo chênh lệch AP so với Baseline và cả kết quả không cải thiện. Không tự đặt ngưỡng hiệu năng thiếu căn cứ; chốt tiêu chí định lượng lựa chọn mô hình tại TASK 06. | Đánh giá minh bạch và có thể so sánh trong cùng giao thức. | LOCKED | Nghiệm thu TASK 01, mục 1–2 | 2026-12-09 | TASK 01, 03, 06, 10–11, 17 |
+| DEC-029 | W17. Video demo bắt buộc đối với dự án và được thực hiện tại TASK 19 cùng PPTX, kịch bản thuyết trình và chuẩn bị vấn đáp cá nhân. Thời lượng, kịch bản chi tiết và phương pháp quay để lại TASK 19. | Hoàn thiện sản phẩm minh họa ứng dụng theo phạm vi đã duyệt của dự án. | LOCKED | Nghiệm thu TASK 01, mục 1–2 | 2026-12-09 | TASK 19 |
 
-## Nội dung chờ khảo sát và phê duyệt
+## W09–W16 chờ quyết định kỹ thuật
 
-- TASK 04 sẽ trình quy tắc gán nhãn thực thi sau khi định lượng chênh lệch giữa hai cách so sánh. DEC-022 khóa quy trình ra quyết định này.
-- TASK 05 sẽ trình cách xử lý tọa độ, tổng hợp khoảng cách với nhiều người bán và danh sách đặc trưng thực tế.
-- TASK 06 sẽ trình cách kiểm soát thời điểm nhãn có sẵn, chi tiết các fold theo thời gian và tiêu chí chọn ngưỡng.
-- TASK 13 sẽ trình giả thuyết và thiết kế Ablation Study. TASK 16 chờ yêu cầu giao diện Streamlit.
-- Quyết định mới được ghi từ DEC-027 sau khi sinh viên phê duyệt.
+| Mã | Nội dung | TASK xử lý | Trạng thái |
+| --- | --- | --- | --- |
+| W09 | Quy tắc gán nhãn theo ngày lịch hoặc timestamp | TASK 04, theo DEC-022 | DEFERRED |
+| W10 | Feature Set chính thức | TASK 05 | DEFERRED |
+| W11 | Khoảng cách và đơn hàng nhiều người bán | TASK 02–05 | DEFERRED |
+| W12 | Label Availability | TASK 06 | DEFERRED |
+| W13 | Tiêu chí lựa chọn mô hình | TASK 06 | DEFERRED |
+| W14 | Thứ tự thực nghiệm và khóa Test | TASK 06 | DEFERRED |
+| W15 | Thiết kế thí nghiệm tự thiết kế | TASK 13, tuân thủ giao thức TASK 06 | DEFERRED |
+| W16 | Thiết kế giao diện Streamlit | TASK 16 | DEFERRED |
+
+Các thực nghiệm có thể ảnh hưởng đến lựa chọn mô hình phải hoàn thành trên dữ liệu phát triển trước khi mở Test. TASK 06 xác định thứ tự thực hiện phù hợp.
+
+Quyết định mới tiếp theo bắt đầu từ **DEC-030**.
