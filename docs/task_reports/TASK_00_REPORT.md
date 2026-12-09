@@ -2,6 +2,7 @@
 
 - **Ngày kiểm tra** 2026-12-09 (Asia/Saigon)
 - **Kết quả kỹ thuật** PASS — APPROVED ngày 2026-12-09
+- **Trạng thái cuối** CLOSED
 - **Workspace** `D:\olist-delivery-delay-prediction`
 
 ## Mục tiêu và phạm vi
@@ -119,6 +120,23 @@ Sinh viên nghiệm thu `PASS — APPROVED` và cho phép thực hiện DEC-016 
 9. `docs/references/README.md`
 10. `docs/task_reports/TASK_00_REPORT.md`
 
-## Trạng thái Git sau dọn dẹp
+## Commit, push và đóng TASK 00
 
-Nhánh local `main`. Remote `origin` trỏ tới `https://github.com/ThanhHang2503/olist-delivery-delay-prediction.git`. Commit dự kiến dùng thông điệp `chore(task-00): initialize project environment and documentation`.
+| Hạng mục | Kết quả |
+| --- | --- |
+| Nhánh và remote | `main` theo dõi `origin/main`. Remote `origin` trỏ tới `https://github.com/ThanhHang2503/olist-delivery-delay-prediction.git`. |
+| Commit khởi tạo | `chore(task-00): initialize project environment and documentation` |
+| SHA commit khởi tạo | `e775f0a95c1bea21b3983b6c307602750b9e936b` |
+| Xác minh push | Lệnh push tạo nhánh `main` trên GitHub. `git rev-parse HEAD` và `git ls-remote origin refs/heads/main` trả cùng SHA của commit khởi tạo. |
+| Working tree sau push commit khởi tạo | `git status --short --branch` chỉ trả `## main...origin/main`, working tree sạch. |
+| Commit đóng TASK | `docs(task-00): record closure verification` cập nhật riêng báo cáo này. SHA của commit đóng xuất hiện trong lịch sử Git và bản bàn giao cuối. |
+
+Đối chiếu lại đầu nhánh và trạng thái repo sau khi đồng bộ báo cáo:
+
+```powershell
+git rev-parse HEAD
+git ls-remote origin refs/heads/main
+git status --short --branch
+```
+
+TASK 00 đã được nghiệm thu, dọn dẹp, kiểm thử lại và đồng bộ lên GitHub. TASK 01 chờ chỉ thị riêng.
