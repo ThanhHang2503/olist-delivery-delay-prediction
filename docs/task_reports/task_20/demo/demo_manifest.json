@@ -1,0 +1,307 @@
+{
+  "task": "TASK 20.2",
+  "status": "APPROVED",
+  "date": "2026-12-11",
+  "verification": {
+    "duration_seconds": 240,
+    "size": [
+      1920,
+      1080
+    ],
+    "aspect_ratio": "16:9",
+    "fps": 30,
+    "codec": "H.264",
+    "decoded_frames": 7200,
+    "audio_codec": "AAC",
+    "voice": "Edge TTS vi-VN-NamMinhNeural",
+    "audio_peak_dbfs": -2.5,
+    "audio_mean_dbfs": -22.3,
+    "decode_errors": 0,
+    "visual_review": true,
+    "captions_burned_in": true,
+    "caption_cues": 19
+  },
+  "scenes": [
+    {
+      "start": "00:00",
+      "end": "00:15",
+      "id": "01_intro",
+      "source": "designed graphic"
+    },
+    {
+      "start": "00:15",
+      "end": "00:35",
+      "id": "02_overview",
+      "source": "recorded Streamlit"
+    },
+    {
+      "start": "00:35",
+      "end": "02:00",
+      "id": "03_analysis",
+      "source": "recorded Streamlit and archived Ablation graphic at 01:46"
+    },
+    {
+      "start": "02:00",
+      "end": "02:30",
+      "id": "04_brazil_single",
+      "source": "recorded Streamlit"
+    },
+    {
+      "start": "02:30",
+      "end": "02:50",
+      "id": "05_brazil_csv",
+      "source": "recorded Streamlit"
+    },
+    {
+      "start": "02:50",
+      "end": "03:50",
+      "id": "06_vietnam",
+      "source": "recorded Streamlit"
+    },
+    {
+      "start": "03:50",
+      "end": "04:00",
+      "id": "07_outro",
+      "source": "designed graphic"
+    }
+  ],
+  "capture": {
+    "carrier_insert": {
+      "source": "docs/task_reports/task_19/vietnam_final_screenshots/07_viet_nam_tham_chieu.png",
+      "sha256": "bac8cbd0e49587b05d2af79d6e53d5279800e3d1070a9ff638cef3553ed603ab",
+      "timestamp": "03:28–03:34",
+      "service": "GHTK Express"
+    },
+    "raw_frame_counts": {
+      "overview": 150,
+      "analysis": 535,
+      "brazil_single": 225,
+      "brazil_batch": 144,
+      "vietnam": 438
+    },
+    "browser": "Microsoft Edge, temporary profile, viewport 1920 × 952",
+    "source_url": "http://127.0.0.1:8502",
+    "risk_caveat": "Vietnam is simulation using the Brazil-trained model, without Vietnamese delivery labels.",
+    "analysis_caveat": "Chart shows share of model alerts, not actual late deliveries.",
+    "osrm_caveat": "Driving estimate, not total delivery time."
+  },
+  "research": {
+    "selection_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+    "ablation_figure": "results/ablation/figures/delta_ap.png",
+    "ablation_sha256": "33aff98036746403fc85b51f5fec20a0ac6991e50215239d58d14339be9ca2e3",
+    "test_reopened": false
+  },
+  "artifacts": [
+    {
+      "file": "*_Demo.mp4",
+      "bytes": 7734594,
+      "sha256": "e6af52bb23b98f95ac8fd2df43e573a885aa8469e1d10e1976461f6aff8a82b0"
+    },
+    {
+      "file": "intro.png",
+      "bytes": 78404,
+      "sha256": "d43daa886de63223f904599bccca36b7de3a3f893504edc6b80818cca755df2d"
+    },
+    {
+      "file": "outro.png",
+      "bytes": 50571,
+      "sha256": "fb1e3e71d37cb27609a5421133c65b38e2ad417069f6139db4c5bb1cab2db4f9"
+    },
+    {
+      "file": "demo_script.md",
+      "bytes": 4512,
+      "sha256": "7048220a73fc253234c84ca77189ad563425247db7aa971a1bd05fa622f4f5a8"
+    },
+    {
+      "file": "demo_subtitles.srt",
+      "bytes": 2156,
+      "sha256": "909651e4e5edd68286339f09fb07686e1c9ef61c4d4f0380c244bd00c09e91fc"
+    },
+    {
+      "file": "capture_demo.py",
+      "bytes": 13771,
+      "sha256": "dc9abf77cb8459cfc69e8dba40526e45be0fc78697ccf9b4add204daa430d345"
+    },
+    {
+      "file": "render_demo.py",
+      "bytes": 17973,
+      "sha256": "274257eea1eb7e9a18ece09558679ae2b9c566d33773a57608ebb9ff3efb6838"
+    },
+    {
+      "file": "synthesize_demo.ps1",
+      "bytes": 1318,
+      "sha256": "151996574d59bce2f8d738b8fa30e48f489a777599c971259a1e7d0dab3a06dd"
+    },
+    {
+      "file": "TASK_20_2_REPORT.md",
+      "bytes": 3988,
+      "sha256": "ad7eaf48727d54ec952fd3e5aef711a49c945b9f340a4047fbbf9fa7b4cefdf5"
+    },
+    {
+      "file": "synthesize_southern_voice.py",
+      "bytes": 5773,
+      "sha256": "b8a043cb09571d640c4d2075e27634b21644b6c0de0baa3a691c7516cae57357"
+    },
+    {
+      "file": "replace_narration.py",
+      "bytes": 2416,
+      "sha256": "ecb4427afa82678c7709b1534a41654f6fe186e3b766ba0ebaf281e600b66f3f"
+    }
+  ],
+  "separate_slide_preparation": "No local PPTX was found to verify completion.",
+  "narration_revision": {
+    "previous_video_sha256": "dd75254070b069ca6ad5e1c0676a93c696b40ebb756912cc24e112806e9568fa",
+    "voice": "vi-VN-NamMinhNeural",
+    "language": "vi-VN",
+    "engine": "Edge TTS 7.4.2",
+    "source": "https://github.com/rany2/edge-tts",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "tts_rate": "+0%",
+    "picture_stream_sha256_before_and_after": "dc24a7e73fd2013580f613e55098aeeb9251344a9a147118f52ad7982a3ee543",
+    "audio_timing": [
+      {
+        "start_seconds": 1,
+        "end_seconds": 14,
+        "audio_seconds": 10.056,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 16,
+        "end_seconds": 23,
+        "audio_seconds": 5.352,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 23,
+        "end_seconds": 34,
+        "audio_seconds": 8.568,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 36,
+        "end_seconds": 44,
+        "audio_seconds": 4.632,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 45,
+        "end_seconds": 58,
+        "audio_seconds": 8.472,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 59,
+        "end_seconds": 71,
+        "audio_seconds": 8.424,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 72,
+        "end_seconds": 88,
+        "audio_seconds": 7.776,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 90,
+        "end_seconds": 105,
+        "audio_seconds": 10.2,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 107,
+        "end_seconds": 119,
+        "audio_seconds": 9.168,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 121,
+        "end_seconds": 134,
+        "audio_seconds": 8.088,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 135,
+        "end_seconds": 149,
+        "audio_seconds": 8.976,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 151,
+        "end_seconds": 160,
+        "audio_seconds": 4.728,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 161,
+        "end_seconds": 169,
+        "audio_seconds": 4.416,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 171,
+        "end_seconds": 184,
+        "audio_seconds": 7.104,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 185,
+        "end_seconds": 199,
+        "audio_seconds": 9.456,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 200,
+        "end_seconds": 208,
+        "audio_seconds": 7.248,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 208,
+        "end_seconds": 214,
+        "audio_seconds": 3.912,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 214,
+        "end_seconds": 229,
+        "audio_seconds": 10.176,
+        "tempo": 1.0
+      },
+      {
+        "start_seconds": 231,
+        "end_seconds": 239,
+        "audio_seconds": 6.048,
+        "tempo": 1.0
+      }
+    ]
+  },
+  "earlier_narration_revision": {
+    "previous_video_sha256": "07ea9acb7dea432c1d94eb85735e63b8f13388a3f7ff158acff8e37b178e890f",
+    "voice_code": "SM",
+    "speaker_id": 3,
+    "model_url": "https://huggingface.co/valtecAI-team/valtec-tts-onnx/tree/b315f0581e36fc0cc280415583bac900ff38528f",
+    "model_license": "CC BY-NC 2.0",
+    "phonemizer_url": "https://huggingface.co/spaces/letrggghieu/v-vietnamese-tts-web/raw/a0634134a64b1623bdeefd82b4e8a5d951c7ed96/vietnamese_g2p.js",
+    "source_sha256": {
+      "decoder.onnx": "2b24b15f3527c62b2a5c668a5a5a25573bb958df14ef6a00c9ba2dce65346a9f",
+      "duration_predictor.onnx": "6f8a237b21f7e62f0b559022f5097617855b579e57977618f0169cc80dba444d",
+      "flow.onnx": "fcfbe0b7ead1ecf59911d01a0227e9122ecac2a543753b85beab3fbe7af1eec3",
+      "text_encoder.onnx": "d5485251d2c5ab35cf668a3bba1301f658a9d392ab8a1c849d24c869a3c29979",
+      "tts_config.json": "2971a897fafbdc0aeb1fb8c4bbb95d93d892d392523e067d65624118ef6e659b",
+      "vietnamese_g2p.js": "07e1fe5c7d8922dce77637ff0d8347b2a38feaf3249407e7b781a80b2ce32f25"
+    },
+    "onnx_runtime": "1.23.2 CPU, local",
+    "audio_review": "Technical decoding and level check, no subjective listening assessment",
+    "opening": "Study topic and purpose in both title card and narration",
+    "recorded_scenes_reused_from_second": 15
+  },
+  "acceptance": {
+    "scope": "TASK 20.2 demo video with Edge TTS Nam Minh",
+    "date": "2026-12-11",
+    "retained_local": [
+      "*_Demo.mp4",
+      "intro.png"
+    ]
+  }
+}

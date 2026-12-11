@@ -1,0 +1,75 @@
+1
+00:00:01,000 --> 00:00:14,000
+Olist Analytics · Dự báo nguy cơ giao hàng trễ
+
+2
+00:00:16,000 --> 00:00:23,000
+Dữ liệu Olist Brazil · 96.470 đơn hàng
+
+3
+00:00:23,000 --> 00:00:34,000
+So sánh bốn thuật toán với mô hình cơ sở · Mô hình chính là Logistic Regression
+
+4
+00:00:36,000 --> 00:00:44,000
+Chọn một yếu tố để xem tỷ lệ đơn được mô hình cảnh báo
+
+5
+00:00:45,000 --> 00:00:58,000
+Chọn một cột để xem nhận xét và việc cần kiểm tra
+
+6
+00:00:59,000 --> 00:01:11,000
+Kết hợp khoảng cách và phí vận chuyển
+
+7
+00:01:12,000 --> 00:01:28,000
+Cùng quãng đường, so sánh các mức phí · Cùng mức phí, so sánh các quãng đường
+
+8
+00:01:30,000 --> 00:01:45,000
+Cảnh báo của mô hình và kết quả giao hàng thực tế là hai thông tin riêng
+
+9
+00:01:47,000 --> 00:01:59,000
+Kết quả đã lưu · Bỏ nhóm vận chuyển làm điểm AP giảm nhiều nhất trên tập xác thực
+
+10
+00:02:01,000 --> 00:02:14,000
+Brazil · Tạo dữ liệu ngẫu nhiên và kiểm tra thông tin đơn
+
+11
+00:02:15,000 --> 00:02:29,000
+Dự báo từng đơn · Điểm nguy cơ, phân loại và giải thích
+
+12
+00:02:31,000 --> 00:02:40,000
+Brazil · Tải CSV và dự báo nhiều đơn
+
+13
+00:02:41,000 --> 00:02:49,000
+Chọn một dòng để xem giải thích, sau đó xuất CSV
+
+14
+00:02:51,000 --> 00:03:04,000
+Việt Nam · Điền dữ liệu mẫu và chọn tỉnh gửi, tỉnh nhận
+
+15
+00:03:05,000 --> 00:03:19,000
+Nhập phí bằng VND · Dự báo và xem các yếu tố làm đổi điểm
+
+16
+00:03:20,000 --> 00:03:28,000
+OSRM · Khoảng cách đường bộ, thời gian lái xe và hệ số vòng đường
+
+17
+00:03:28,000 --> 00:03:34,000
+GHTK Express · Ví dụ biểu phí và điều kiện dịch vụ
+
+18
+00:03:34,000 --> 00:03:49,000
+Tham chiếu dịch vụ vận chuyển · Đổi phí và dự báo lại
+
+19
+00:03:51,000 --> 00:03:59,000
+Phân tích dữ liệu · Nhận xét tự động · Dự báo nguy cơ giao trễ
