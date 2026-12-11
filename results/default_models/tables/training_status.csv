@@ -1,0 +1,9 @@
+elapsed_worker_seconds,error,model_id,output,peak_rss_bytes,status,rss_scope,launcher_peak_rss_bytes,warning_count,warnings
+5.224862599978223,,LR-A,LR-A: AP=0.046211139653 fit=0.030s,,SUCCESS,venv_launcher_only,6770688,0,
+5.224037100037094,,DT-A,DT-A: AP=0.045447752202 fit=0.016s,,SUCCESS,venv_launcher_only,6770688,0,
+10.037055800028611,,RF-A,RF-A: AP=0.045482435338 fit=0.851s,,SUCCESS,venv_launcher_only,6770688,0,
+7.434856100007892,,LGBM-A,LGBM-A: AP=0.045450383328 fit=0.160s,,SUCCESS,venv_launcher_only,6774784,0,
+5.430023600056302,,LR-B,LR-B: AP=0.075349450939 fit=0.085s,,SUCCESS,venv_launcher_only,6766592,0,
+6.0319919000030495,,DT-B,DT-B: AP=0.042893788575 fit=0.440s,,SUCCESS,venv_launcher_only,6766592,0,
+31.288591100019403,,RF-B,RF-B: AP=0.053846903744 fit=8.823s,,SUCCESS,venv_launcher_only,6778880,0,
+7.435248100024182,,LGBM-B,LGBM-B: AP=0.055031893205 fit=0.222s,,SUCCESS,venv_launcher_only,6774784,0,

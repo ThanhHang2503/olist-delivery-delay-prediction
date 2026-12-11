@@ -1,0 +1,281 @@
+{
+  "analysis_insights": {
+    "analysis_scopes": [
+      "overview",
+      "selected_bar"
+    ],
+    "desktop_browser": "Edge 1440x1000",
+    "engine": "Python rules on verified aggregates",
+    "group_bins": {
+      "closed": "right",
+      "overrides": {
+        "freight_value": [
+          14,
+          17,
+          24
+        ],
+        "order_volume_cm3": [
+          3000,
+          7700,
+          20000
+        ],
+        "order_weight_g": [
+          300,
+          800,
+          2100
+        ],
+        "seller_customer_distance_km": [
+          200,
+          450,
+          800
+        ]
+      },
+      "source": "results/error_analysis/tables/train_bins.csv"
+    },
+    "group_combinations": 28,
+    "group_rate_comparison": {
+      "empty_reference": "no orders",
+      "overview": "above-average and at-or-below-average forecast groups with at least 30 orders versus full cohort",
+      "paired_selection_rows": 4,
+      "rate_denominator": "flagged orders / total orders within each comparison",
+      "selected_cell_excluded_from_peer_slices": true,
+      "single_selection_rows": 3,
+      "visualization": "restored single-series and grouped columns with compact horizontal comparison bars",
+      "weighted_forecast_reference": {
+        "flagged": 1722,
+        "total": 12541
+      }
+    },
+    "model_topic_charts": {
+      "ablation": {
+        "metric": "AP change versus full Set B",
+        "scope": "effective_validation"
+      },
+      "confusion_matrix": {
+        "FN": 524,
+        "FP": 2186,
+        "TN": 11665,
+        "TP": 96,
+        "scope": "test"
+      },
+      "monthly_performance": {
+        "metrics": [
+          "AP",
+          "recall"
+        ],
+        "scope": "test"
+      },
+      "permutation_importance": {
+        "interval": "mean AP decrease \u00b1 one standard deviation",
+        "scope": "effective_validation"
+      },
+      "threshold_sensitivity": {
+        "metrics": [
+          "F1",
+          "recall"
+        ],
+        "scope": "effective_validation"
+      },
+      "what_if": {
+        "metric": "median score change, P10\u2013P90",
+        "scope": "effective_validation"
+      }
+    },
+    "model_topics": 6,
+    "selected_bar_dims_others": true,
+    "status": "PASS",
+    "suppress_action_on_groups_under_30": true
+  },
+  "batch_csv": {
+    "decimal_separators": [
+      "comma",
+      "dot"
+    ],
+    "delimiters": [
+      "comma",
+      "semicolon",
+      "tab",
+      "pipe"
+    ],
+    "export_encoding": "UTF-8 BOM",
+    "export_language": "Vietnamese",
+    "input_language": [
+      "Vietnamese",
+      "English"
+    ],
+    "matched_alerts": 20,
+    "matched_rows": 20,
+    "max_observed_score_difference": 0,
+    "rows_per_template": 20,
+    "status": "PASS",
+    "template_source": "Same 20 Effective Train samples with observed dates and times matched by the seven inputs",
+    "templates": [
+      "examples/du_bao_mau_vi.csv",
+      "examples/prediction_sample_en.csv"
+    ],
+    "verified_in": "Edge localhost"
+  },
+  "core_evidence_reused": "13/13",
+  "dashboard_review": {
+    "active_navigation_checked_on": 3,
+    "brand": "Olist Analytics",
+    "final_ui_review": {
+      "browser_full_workflow": "PASS",
+      "csv_max_score_difference": 0,
+      "csv_template_matching_rows": 20,
+      "desktop_viewport": [
+        1440,
+        1000
+      ],
+      "pages": 3,
+      "python_tests": 31,
+      "stylesheet": "assets/olist_dashboard.html",
+      "theme": "forest green, light surfaces and clay accents"
+    },
+    "mode_controls": "segmented",
+    "navigation": "fixed left sidebar with three page icons and active-page state",
+    "overview_feature_set_explanation": {
+      "A": 2,
+      "B": 7
+    },
+    "overview_intro": "research task, objective and Olist Kaggle Version 2 data source",
+    "overview_kpis": {
+      "algorithms": 4,
+      "input_features": 7,
+      "main_algorithm": "Logistic Regression",
+      "study_orders": 96470
+    },
+    "prediction_explanation": {
+      "batch_selection": "direct single-row selection or numeric row input",
+      "directions": {
+        "decrease": "green",
+        "increase": "red-orange"
+      },
+      "follow_up": {
+        "clear": "routine progress tracking",
+        "flagged": "action based on strongest observed prominent positive factor",
+        "imputed_positive": "confirm the missing original value",
+        "no_prominent_positive": "review current process and handover"
+      },
+      "imputation": "explicitly label fitted medians in original units",
+      "max_feature_count_per_direction": 2,
+      "source": "locked Logistic Regression log-odds and original risk score"
+    },
+    "prediction_input_policy": {
+      "imputation": "existing fitted pipeline median",
+      "maximum_missing_physical_per_order": 2,
+      "required": [
+        "purchase_date",
+        "purchase_hour"
+      ],
+      "result_invalidation": "form edits, new random data, or changed CSV",
+      "warning": "missing feature names and supplied count per order"
+    },
+    "prediction_layout": "single mode selector row, no scope panel in single or batch view",
+    "prediction_outcomes": {
+      "bilingual_batch_rows_checked": 20,
+      "preview_score_rounding_independent": true,
+      "single_browser_cases": [
+        "Kh\u00f4ng giao tr\u1ec5",
+        "C\u00f3 nguy c\u01a1 giao tr\u1ec5"
+      ],
+      "source": "flagged_at_official_threshold",
+      "table_and_csv_column": "K\u1ebft qu\u1ea3 d\u1ef1 b\u00e1o"
+    },
+    "sidebar_default": "expanded",
+    "sidebar_toggle": "verified that collapsing widens the chart and expanding restores layout",
+    "status": "PASS"
+  },
+  "desktop": {
+    "engine": "Microsoft Edge Chromium",
+    "localhost": true,
+    "screenshots": 20,
+    "validated": [
+      "three-page fixed left sidebar navigation",
+      "overview metrics table",
+      "single variable chart",
+      "chart group click and clear",
+      "two-variable grouped bar chart",
+      "model subgroup comments",
+      "Random fills without predicting and clears prior output",
+      "single inference with explanation",
+      "CSV upload and results",
+      "batch row explanation",
+      "Vietnamese month and metric display",
+      "Vietnamese sample upload",
+      "Downloaded Vietnamese BOM CSV",
+      "seven visible checkboxes in two rows",
+      "five unselected checkboxes disabled when two are selected",
+      "click grouped bar for comment and clear to restore overall comment",
+      "weighted delay-rate reference line",
+      "group insights and dimming for single and grouped bars",
+      "six model topics with overview, selected-bar insights and reset",
+      "three comparison rates for one feature and four for paired features",
+      "overview KPIs, A/B description and archived metric comparison",
+      "single and bilingual batch inference with locked model",
+      "restored forecast-only bars and original-unit labels",
+      "weighted forecast rule at 13.73%",
+      "forecast CSV matches 1722 flagged orders out of 12541",
+      "rounded group boundaries on distance axis and freight legend",
+      "all four archived confusion counts and click targets",
+      "monthly AP and recall, sensitivity F1 and recall, and three archived horizontal comparison charts",
+      "sidebar collapsed and reopened with corresponding chart width changes",
+      "overview intro and Olist data source visible before research metrics",
+      "four overview KPI cards contain the requested counts and algorithm name",
+      "compact prediction layout verified in single and batch modes",
+      "final shared theme across overview, analysis and both prediction modes",
+      "required calendar input, two missing fields allowed, three blocked and old results cleared",
+      "selected CSV rows 1 and 2 directly and row 3 by number, verified contributions and result text",
+      "contextual follow-up for flagged orders and routine tracking for non-flagged orders"
+    ],
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  "localization": {
+    "csv_export": {
+      "decimal": ",",
+      "delimiter": ";",
+      "encoding": "UTF-8 BOM"
+    },
+    "date": "DD/MM/YYYY",
+    "input_support": [
+      "Vietnamese",
+      "legacy English"
+    ],
+    "language": "vi",
+    "localized_pages": 3,
+    "same_scores_and_flags": true,
+    "time": "HH:MM (24h)"
+  },
+  "prior_artifacts_verified": 14,
+  "source_audit": {
+    "analysis": {
+      "candidate": "LR-B-before",
+      "flagged": 1722,
+      "group_input": "fitted_imputation_in_original_units",
+      "kind": "archived_validation_predictions",
+      "mean_score": 0.06663099756796745,
+      "model_sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+      "preprocessing_sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+      "sha256": "1e7b91a16d7d393a52f0208b031b3b9e7f9fd895f6f2ffbb211a91efd1df193e",
+      "source_manifest_sha256": "c5e1f1a79e16846e6134f555aa4f57d9c01fe622dede93d95fe656b4b123d9c2",
+      "threshold": 0.07923154557075505,
+      "true_positive": 176
+    },
+    "group_rows": 687,
+    "overview": "verified archived experiment and runtime aggregates",
+    "prediction": "locked Streamlit Core predictor",
+    "validation_late": 537,
+    "validation_orders": 12541
+  },
+  "status": "PASS",
+  "unit_tests": {
+    "command": "python -X utf8 -B -m unittest discover -s tests -p test_streamlit*.py",
+    "core": 13,
+    "failed": 0,
+    "passed": 34,
+    "ui": 21
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "authorization_sha256": "a7a9930518f108cc08a92f9f541247dd2e8c17c4f53f0cea3e2b9318de4f61dc",
+  "columns": [
+    "order_id",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "decision": "DEC-066",
+  "event": "diagnostic_access_claimed",
+  "option": "B",
+  "rows": 14471,
+  "source": "data/processed/feature_dataset.csv",
+  "started_utc": "2026-12-10T08:33:17.472563+00:00"
+}

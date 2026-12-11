@@ -1,0 +1,17 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "default_threshold": 0.5,
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "model_id": "LR-B",
+  "model_sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+  "objective": "max_f1",
+  "preprocessing_sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+  "selection_partition": "effective_validation",
+  "status": "BEFORE_TUNING",
+  "threshold": 0.07923154557075505,
+  "tie_break": [
+    "higher_precision",
+    "higher_threshold"
+  ]
+}

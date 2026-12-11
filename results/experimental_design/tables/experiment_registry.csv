@@ -1,0 +1,15 @@
+experiment,phase,data_allowed,input,output,exit_gate
+EXP-01,TASK07,Effective Train and Effective Validation,shared membership and unweighted prior,results/baseline/tables/baseline_metrics.csv and models/baseline/artifact_manifest.json,APPROVED
+EXP-02,TASK08,Effective Train and Effective Validation,locked A/B and four default factories,results/default_models/tables/baseline_comparison.csv and results/default_models/approval.json,APPROVED_CLOSED_LOCAL
+EXP-03,TASK09,Purged expanding CV in Effective Train,48 fixed draws per A/B and two weight modes,results/tuning/tables/trial_results.csv and results/tuning/shortlist.json,APPROVED_CLOSED_LOCAL
+EXP-04,TASK09-10,Same CV and Effective Validation,paired weighting and best per mode,results/tuning/tables/class_weight_comparison.csv and results/tuning/tables/before_after_comparison.csv,APPROVED_CLOSED_LOCAL_DEVELOPMENT_COMPARISON
+EXP-05,TASK09-10,Effective Validation,frozen estimator and scores,results/tuning/tables/threshold_comparison.csv and model_selection_manifest.json,APPROVED_CLOSED_LOCAL_SELECTION_LOCKED
+EXP-06,TASK13,Effective Train and Effective Validation,DEC-067 LR-B-before settings and five ablation configurations,results/ablation/tables/delta_ap.csv and results/ablation/manifest.json,APPROVED_CLOSED_LOCAL
+EXP-07,TASK12,Development and DEC-066 restricted snapshot for descriptive shift,locked scores and approved EA-02 through EA-05,results/sensitivity/tables/threshold_development.csv and results/error_analysis/tables/dec066_feature_drift.csv,APPROVED_CLOSED_LOCAL
+EXP-08,TASK13,Effective Validation anchors and Effective Train support,frozen LR-B-before with bounded matched changes,results/ablation/tables/what_if_summary.csv and results/ablation/manifest.json,APPROVED_CLOSED_LOCAL
+EXP-09,TASK12,Archived EXP-10 scores and DEC-066 restricted snapshot,frozen thresholds and EA-01 EA-04 EA-06,results/error_analysis/tables/dec066_subgroups_test.csv and results/sensitivity/tables/business_cost.csv,APPROVED_CLOSED_LOCAL
+EXP-10,TASK11,Test after approved one-time release,shared baseline plus 8 locked A/B candidates with artifact config and split hashes,results/final_test/result_manifest.json and docs/task_reports/task_11/TASK_11_REPORT.md,APPROVED_CLOSED_LOCAL_TEST_EVALUATED_LOCKED
+EX-01–EX-07,TASK14,Development explanations and archived aggregate Test results,DEC-068 frozen LR-B-before and related literature,results/explainability/manifest.json and docs/task_reports/task_14/TASK_14_REPORT.md,APPROVED_CLOSED_LOCAL
+APP-01–APP-09,TASK15,Local inputs and archived aggregates,DEC-069 verified LR-B-before and minimal Streamlit harness,results/streamlit_core/manifest.json and docs/task_reports/task_15/TASK_15_REPORT.md,APPROVED_CLOSED_LOCAL
+Streamlit UI,TASK16,Approved development and archived aggregates,DEC-070 three-page local interface,results/streamlit_ui/manifest.json and docs/task_reports/task_16/TASK_16_REPORT.md,PASS_PENDING_APPROVAL
+

@@ -1,0 +1,71 @@
+analysis,dimension_1,dimension_2,group_1,group_2,total_orders,labeled_orders,late_a,late_b,flips,chronology_orders,coverage_pct,on_time_a,late_a_pct,on_time_b,late_b_pct,a_minus_b_pp,small_labeled_group,low_label_coverage,scope_orders,scope_with_both_inputs,scope_both_inputs_pct,cell_both_inputs_present
+distance_freight,seller_customer_distance_km,freight_value,0–100,>0–10,9428,9209,573,385,188,157,97.677132,8636,6.222174,8824,4.1806928,2.0414812,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>500–1.000,>20–40,6938,6811,569,468,101,119,98.169501,6242,8.354133,6343,6.8712377,1.4828953,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>500–1.000,>10–20,16706,16365,1384,1174,210,200,97.958817,14981,8.457073,15191,7.1738466,1.2832264,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>1.000,>20–40,8346,8119,941,841,100,116,97.280134,7178,11.590097,7278,10.358419,1.2316788,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>100–500,>20–40,7125,6988,507,427,80,112,98.077193,6481,7.2552948,6561,6.1104751,1.1448197,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>100–500,>10–20,26080,25543,1816,1557,259,334,97.940951,23727,7.1095799,23986,6.0956035,1.0139764,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>100–500,>40,2896,2796,219,198,21,40,96.546961,2577,7.832618,2598,7.0815451,0.75107296,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>1.000,>10–20,3690,3597,432,372,60,34,97.479675,3165,12.010008,3225,10.341952,1.6680567,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>1.000,>40,3702,3620,432,381,51,67,97.784981,3188,11.933702,3239,10.524862,1.4088398,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>100–500,>0–10,1511,1483,100,75,25,23,98.146923,1383,6.7430883,1408,5.0573163,1.6857721,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,0–100,>10–20,6769,6597,414,298,116,87,97.459004,6183,6.2755798,6299,4.5172048,1.758375,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>500–1.000,>40,2577,2511,213,187,26,48,97.438882,2298,8.4826762,2324,7.4472322,1.035444,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,0–100,>20–40,1579,1543,114,85,29,18,97.720076,1429,7.3882048,1458,5.5087492,1.8794556,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>100–500,0,153,152,5,2,3,6,99.346405,147,3.2894737,150,1.3157895,1.9736842,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,Thiếu,775,0,0,0,0,0,0,0,,0,,,True,True,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,>500–1.000,0,118,118,3,3,0,2,100,115,2.5423729,115,2.5423729,0,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,>10–20,298,292,29,26,3,4,97.986577,263,9.9315068,266,8.9041096,1.0273973,False,False,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,0–100,>40,448,432,45,29,16,9,96.428571,387,10.416667,403,6.712963,3.7037037,False,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>1.000,0,56,55,6,5,1,2,98.214286,49,10.909091,50,9.0909091,1.8181818,True,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,>20–40,138,134,19,16,3,1,97.101449,115,14.179104,118,11.940299,2.238806,False,False,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,>40,51,49,3,3,0,2,96.078431,46,6.122449,46,6.122449,0,True,False,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,0,1,1,0,0,0,0,100,1,0,1,0,0,True,False,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,0–100,0,10,10,0,0,0,1,100,10,0,10,0,0,True,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,>500–1.000,>0–10,37,37,2,2,0,0,100,35,5.4054054,35,5.4054054,0,True,False,99441,98172,98.723866,True
+distance_freight,seller_customer_distance_km,freight_value,Thiếu,>0–10,6,5,0,0,0,0,83.333333,5,0,5,0,0,True,True,99441,98172,98.723866,False
+distance_freight,seller_customer_distance_km,freight_value,>1.000,>0–10,3,3,0,0,0,0,100,3,0,3,0,0,True,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,0–100,1,16486,16083,1043,727,316,242,97.555502,15040,6.4851085,15356,4.5203009,1.9648076,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>500–1.000,1,23576,23083,1978,1676,302,323,97.90889,21105,8.5690768,21407,7.2607547,1.3083221,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>1.000,1,14416,14040,1676,1482,194,200,97.391787,12364,11.937322,12558,10.555556,1.3817664,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>100–500,1,33941,33196,2451,2096,355,453,97.805015,30745,7.3834197,31100,6.3140137,1.069406,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>100–500,2,2905,2864,159,132,27,52,98.58864,2705,5.551676,2732,4.6089385,0.94273743,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>1.000,2,1044,1023,99,86,13,17,97.988506,924,9.6774194,937,8.4066471,1.2707722,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>500–1.000,2,2162,2128,152,124,28,35,98.427382,1976,7.1428571,2004,5.8270677,1.3157895,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>100–500,≥3,919,902,37,31,6,10,98.150163,865,4.1019956,871,3.4368071,0.66518847,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,>500–1.000,≥3,638,631,41,34,7,11,98.902821,590,6.4976228,597,5.3882726,1.1093502,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,0–100,2,1363,1336,78,53,25,25,98.019076,1258,5.8383234,1283,3.9670659,1.8712575,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,0–100,≥3,385,372,25,17,8,5,96.623377,347,6.7204301,355,4.5698925,2.1505376,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,Thiếu,Thiếu,775,0,0,0,0,0,0,0,,0,,,True,True,99441,98172,98.723866,False
+distance_item_count,seller_customer_distance_km,item_count,Thiếu,1,444,433,49,43,6,6,97.522523,384,11.316397,390,9.9307159,1.3856813,False,False,99441,98172,98.723866,False
+distance_item_count,seller_customer_distance_km,item_count,>1.000,≥3,337,331,36,31,5,2,98.219585,295,10.876133,300,9.3655589,1.510574,False,False,99441,98172,98.723866,True
+distance_item_count,seller_customer_distance_km,item_count,Thiếu,2,42,41,2,2,0,1,97.619048,39,4.8780488,39,4.8780488,0,True,False,99441,98172,98.723866,False
+distance_item_count,seller_customer_distance_km,item_count,Thiếu,≥3,8,7,0,0,0,0,87.5,7,0,7,0,0,True,True,99441,98172,98.723866,False
+weekday_hour_band,weekday,hour_band,Thứ 2,06–11,3604,3495,298,245,53,62,96.975583,3197,8.5264664,3250,7.0100143,1.5164521,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 3,18–23,5473,5303,478,406,72,78,96.893842,4825,9.0137658,4897,7.6560437,1.357722,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 4,06–11,3754,3630,242,204,38,54,96.696857,3388,6.6666667,3426,5.6198347,1.046832,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 7,18–23,3829,3732,306,256,50,40,97.466701,3426,8.1993569,3476,6.8595927,1.3397642,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Chủ nhật,18–23,5130,5010,365,301,64,66,97.660819,4645,7.2854291,4709,6.007984,1.2774451,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 3,12–17,6162,5986,507,406,101,117,97.143784,5479,8.4697628,5580,6.7824925,1.6872703,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 2,18–23,5726,5551,522,433,89,44,96.943765,5029,9.403711,5118,7.8003963,1.6033147,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 7,06–11,2215,2141,151,134,17,26,96.659142,1990,7.0527791,2007,6.2587576,0.79402149,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 5,18–23,4697,4566,359,295,64,18,97.210986,4207,7.8624617,4271,6.4607972,1.4016645,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 5,06–11,3509,3408,245,207,38,45,97.121687,3163,7.1889671,3201,6.0739437,1.1150235,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 4,12–17,5988,5816,465,389,76,111,97.127589,5351,7.9951857,5427,6.6884457,1.30674,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 5,12–17,5860,5668,435,361,74,63,96.723549,5233,7.6746648,5307,6.3690896,1.3055752,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 3,00–05,625,610,47,41,6,6,97.6,563,7.704918,569,6.7213115,0.98360656,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 2,12–17,6259,6068,549,450,99,97,96.948394,5519,9.0474621,5618,7.4159525,1.6315096,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 2,00–05,607,587,52,40,12,13,96.705107,535,8.8586031,547,6.8143101,2.044293,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Chủ nhật,12–17,4310,4174,303,256,47,88,96.844548,3871,7.2592238,3918,6.1332056,1.1260182,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 7,12–17,4194,4053,292,255,37,66,96.638054,3761,7.2045398,3798,6.2916358,0.91290402,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 4,18–23,5060,4903,405,345,60,59,96.897233,4498,8.2602488,4558,7.0365083,1.2237406,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 6,12–17,5588,5414,457,382,75,96,96.886185,4957,8.4410787,5032,7.0557813,1.3852974,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 6,18–23,4185,4039,374,314,60,51,96.51135,3665,9.2597178,3725,7.7742015,1.4855162,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Chủ nhật,06–11,1945,1893,148,120,28,29,97.326478,1745,7.8182779,1773,6.3391442,1.4791337,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 6,00–05,839,808,61,50,11,7,96.305125,747,7.549505,758,6.1881188,1.3613861,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 6,06–11,3510,3423,264,214,50,35,97.521368,3159,7.7125329,3209,6.2518259,1.460707,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Chủ nhật,00–05,575,555,55,47,8,5,96.521739,500,9.9099099,508,8.4684685,1.4414414,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 3,06–11,3703,3603,284,240,44,78,97.299487,3319,7.8823203,3363,6.6611157,1.2212046,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 5,00–05,695,680,45,40,5,7,97.841727,635,6.6176471,640,5.8823529,0.73529412,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 7,00–05,649,629,53,51,2,10,96.918336,576,8.4260731,578,8.1081081,0.31796502,False,False,99441,99441,100,True
+weekday_hour_band,weekday,hour_band,Thứ 4,00–05,750,725,64,52,12,11,96.666667,661,8.8275862,673,7.1724138,1.6551724,False,False,99441,99441,100,True

@@ -1,0 +1,10 @@
+set,role,position,feature,common_split_purge_cv,test_selection
+A,confirmed_control,1,purchase_hour,True,False
+A,confirmed_control,2,is_weekend_order,True,False
+B,conditional_snapshot_research,1,purchase_hour,True,False
+B,conditional_snapshot_research,2,is_weekend_order,True,False
+B,conditional_snapshot_research,3,seller_customer_distance_km,True,False
+B,conditional_snapshot_research,4,freight_value,True,False
+B,conditional_snapshot_research,5,item_count,True,False
+B,conditional_snapshot_research,6,order_weight_g,True,False
+B,conditional_snapshot_research,7,order_volume_cm3,True,False

@@ -1,0 +1,137 @@
+{
+  "algorithm": "logistic",
+  "artifacts": {
+    "metrics": {
+      "bytes": 650,
+      "file": "metrics.csv",
+      "sha256": "7d86f4af7efeac604976bea2bb9dc65ed539ab4f1f55ed1f366a685144d25536",
+      "visibility": "aggregate"
+    },
+    "model": {
+      "bytes": 630,
+      "file": "model.joblib",
+      "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+      "visibility": "local"
+    },
+    "pr_curve": {
+      "bytes": 739350,
+      "file": "pr_curve.csv",
+      "sha256": "afa4a3fcd949385a96715dc873524c19078df86f3eb3e020b7f43040b2e882a5",
+      "visibility": "aggregate"
+    },
+    "predictions": {
+      "bytes": 740459,
+      "file": "validation_predictions.csv",
+      "sha256": "1e7b91a16d7d393a52f0208b031b3b9e7f9fd895f6f2ffbb211a91efd1df193e",
+      "visibility": "local"
+    },
+    "preprocessing": {
+      "bytes": 1406,
+      "file": "preprocessing.joblib",
+      "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+      "visibility": "local"
+    },
+    "roc_curve": {
+      "bytes": 59990,
+      "file": "roc_curve.csv",
+      "sha256": "6b12fb31ab729d2420b0ec94361dee39bc846fac629b84e1654b082daa8c9d59",
+      "visibility": "aggregate"
+    },
+    "threshold": {
+      "bytes": 671,
+      "file": "threshold.json",
+      "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+      "visibility": "aggregate"
+    }
+  },
+  "class_order": [
+    0,
+    1
+  ],
+  "class_weight": null,
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "experiment_id": "EXP-02",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "feature_set": "B",
+  "features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "fit_count": 1,
+  "fit_partition": "effective_train",
+  "fit_rows": 64429,
+  "hyperparameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "interpretation": "conditional_snapshot_research",
+  "library_versions": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.5.2",
+    "kiwisolver": "1.5.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "model_id": "LR-B",
+  "preprocessing_contract": {
+    "imputation": "median",
+    "scale": [
+      "purchase_hour",
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ]
+  },
+  "python": "3.12.10",
+  "seed": 42,
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "BEFORE_TUNING",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "transformed_features": [
+    "purchase_hour",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3",
+    "is_weekend_order"
+  ],
+  "validation_partition": "effective_validation",
+  "validation_rows": 12541
+}

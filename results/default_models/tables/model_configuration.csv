@@ -1,0 +1,9 @@
+model_id,algorithm,feature_set,seed,fit_rows,validation_rows,interpretation,status,class_weight,features,imputation,scaling,locked_params_and_versions
+LR-A,logistic,A,42,64429,12541,confirmed_control,BEFORE_TUNING,None,purchase_hour|is_weekend_order,median,purchase_hour,models/before_tuning/LR-A/manifest.json
+DT-A,decision_tree,A,42,64429,12541,confirmed_control,BEFORE_TUNING,None,purchase_hour|is_weekend_order,median,,models/before_tuning/DT-A/manifest.json
+RF-A,random_forest,A,42,64429,12541,confirmed_control,BEFORE_TUNING,None,purchase_hour|is_weekend_order,median,,models/before_tuning/RF-A/manifest.json
+LGBM-A,lightgbm,A,42,64429,12541,confirmed_control,BEFORE_TUNING,None,purchase_hour|is_weekend_order,native,,models/before_tuning/LGBM-A/manifest.json
+LR-B,logistic,B,42,64429,12541,conditional_snapshot_research,BEFORE_TUNING,None,purchase_hour|is_weekend_order|seller_customer_distance_km|freight_value|item_count|order_weight_g|order_volume_cm3,median,purchase_hour|seller_customer_distance_km|freight_value|item_count|order_weight_g|order_volume_cm3,models/before_tuning/LR-B/manifest.json
+DT-B,decision_tree,B,42,64429,12541,conditional_snapshot_research,BEFORE_TUNING,None,purchase_hour|is_weekend_order|seller_customer_distance_km|freight_value|item_count|order_weight_g|order_volume_cm3,median,,models/before_tuning/DT-B/manifest.json
+RF-B,random_forest,B,42,64429,12541,conditional_snapshot_research,BEFORE_TUNING,None,purchase_hour|is_weekend_order|seller_customer_distance_km|freight_value|item_count|order_weight_g|order_volume_cm3,median,,models/before_tuning/RF-B/manifest.json
+LGBM-B,lightgbm,B,42,64429,12541,conditional_snapshot_research,BEFORE_TUNING,None,purchase_hour|is_weekend_order|seller_customer_distance_km|freight_value|item_count|order_weight_g|order_volume_cm3,native,,models/before_tuning/LGBM-B/manifest.json

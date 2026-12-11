@@ -1,0 +1,17 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "default_threshold": 0.5,
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "model_id": "DT-B-balanced",
+  "model_sha256": "64d916f46cfe6c2c12e3fc58a65473c441baeeca6d6bf1ce68fc69c29d9b551f",
+  "objective": "max_f1",
+  "preprocessing_sha256": "3e0d48e98f97095bcd449360b0909b957b34310ff51551286b14c02a739c0ea6",
+  "selection_partition": "effective_validation",
+  "status": "AFTER_TUNING",
+  "threshold": 0.5503803471862144,
+  "tie_break": [
+    "higher_precision",
+    "higher_threshold"
+  ]
+}

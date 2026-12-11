@@ -1,0 +1,8 @@
+{
+  "elapsed_worker_seconds": 10.037055800028611,
+  "error": "",
+  "model_id": "RF-A",
+  "output": "RF-A: AP=0.045482435338 fit=0.851s",
+  "peak_rss_bytes": 6770688,
+  "status": "SUCCESS"
+}

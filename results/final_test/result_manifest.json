@@ -1,0 +1,197 @@
+{
+  "access_log_sha256": "009c9fe416fafdf4adc8d13bd9a485a8d15b184a59fb7cc1ce442464ef6459ff",
+  "artifacts": [
+    {
+      "bytes": 537,
+      "file": "data/splits/test_access_log.jsonl",
+      "sha256": "009c9fe416fafdf4adc8d13bd9a485a8d15b184a59fb7cc1ce442464ef6459ff",
+      "visibility": "local"
+    },
+    {
+      "bytes": 1014,
+      "file": "results/final_test/authorization.json",
+      "sha256": "77f3beac42e35cdcbd6f2d3169e395b15d1d1250b65ec3dc377606992e3771d9",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 35096,
+      "file": "results/final_test/figures/01_ap_validation_test.png",
+      "sha256": "e5ee925d92d4401c9af223ed62921762b6300dfbc21cc21b666c08316e33c217",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 42186,
+      "file": "results/final_test/figures/02_threshold_scores.png",
+      "sha256": "8e976b9b77e1a4930368ac54833e3a774bf18fd7e8779b8102016fc29b701176",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 189368,
+      "file": "results/final_test/figures/03_pr_roc_curves.png",
+      "sha256": "d7ecb6e90040716f34e877693d5e3d61e9cb3d603f0e41f13e33d236455ceda8",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 103819,
+      "file": "results/final_test/figures/04_confusion_matrix.png",
+      "sha256": "a8fdd7bb7d4d4d9c58e1abaec831a60b6016a04a7527070fd636cf9ad51f10be",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 79839,
+      "file": "results/final_test/figures/05_calibration_curve.png",
+      "sha256": "c1d919f24b046c38e006e74d2a1946ca478641ff8b38e2b2c504803249999b17",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 38544,
+      "file": "results/final_test/figures/06_runtime.png",
+      "sha256": "b8e0acd5ab8244eb400b94644d6f854ed29dc283ec74a66c9ee7fc2d5f0ff7d6",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 824917,
+      "file": "results/final_test/predictions/BASELINE.csv",
+      "sha256": "2682d89d5144a4388eb1cf3dc55e0342db5f898682144bec24a21a22d7316ad5",
+      "visibility": "local"
+    },
+    {
+      "bytes": 822299,
+      "file": "results/final_test/predictions/DT-A.csv",
+      "sha256": "19906a10e758b5c4955eb9aa0651b5a7b07b16043122eed3423533769deab448",
+      "visibility": "local"
+    },
+    {
+      "bytes": 803236,
+      "file": "results/final_test/predictions/DT-B.csv",
+      "sha256": "a15c6e980991f163fc1fbc680f88e69b80e38cf291c2805f1055a1030fb8794c",
+      "visibility": "local"
+    },
+    {
+      "bytes": 815019,
+      "file": "results/final_test/predictions/LGBM-A.csv",
+      "sha256": "938fb8a839493e42c3507c18596dcf064b29bc39d36ea2400bf595705673e83d",
+      "visibility": "local"
+    },
+    {
+      "bytes": 811962,
+      "file": "results/final_test/predictions/LGBM-B.csv",
+      "sha256": "cca7dffb861a4ad0109f12b15a232a37bd50e7d6a3e369d5ab96f4c063b20bae",
+      "visibility": "local"
+    },
+    {
+      "bytes": 823209,
+      "file": "results/final_test/predictions/LR-A.csv",
+      "sha256": "03a88145f1ab79d47178aef86b2d713542c368e131faa8a8c966f8f23398d088",
+      "visibility": "local"
+    },
+    {
+      "bytes": 825354,
+      "file": "results/final_test/predictions/LR-B.csv",
+      "sha256": "9f4a05f0f250648aedce1086464be716fe0ad505aaf65b644598602cc4ebd4f8",
+      "visibility": "local"
+    },
+    {
+      "bytes": 811175,
+      "file": "results/final_test/predictions/RF-A.csv",
+      "sha256": "6fb483ba3ff3cf2dc2759d412b42d14614f76526a33708647ec7ae32d8520f2d",
+      "visibility": "local"
+    },
+    {
+      "bytes": 825045,
+      "file": "results/final_test/predictions/RF-B.csv",
+      "sha256": "881cd0811d22b37280535cb8579460e7f2d6d61b83c660bfa5ca5d2749747a09",
+      "visibility": "local"
+    },
+    {
+      "bytes": 795950,
+      "file": "results/final_test/predictions/test_cohort.csv",
+      "sha256": "3bfd759080a29678df1248ddf479a3b072d1486093408ae4aba9505a0df85aa3",
+      "visibility": "local"
+    },
+    {
+      "bytes": 176,
+      "file": "results/final_test/session_attempt.json",
+      "sha256": "de32a5bf1b6c394c6e449de805e72499a168c5e07d28c7837f3a018e83a0166f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 595,
+      "file": "results/final_test/session_outcome.json",
+      "sha256": "4765d468383be26aecf31382879deff069cd48e2eb694ecea505fca07dd26e56",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2151,
+      "file": "results/final_test/tables/calibration_curve.csv",
+      "sha256": "bf19fc8a51a2990753a98bd9e93f13fcc89084043328efac6efd6cf478adb51b",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 843,
+      "file": "results/final_test/tables/confusion_matrix.csv",
+      "sha256": "cac24fff56881223b1694fe884e274b66a9cabb58e27dbe5d89e3ae17d93968f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 6428,
+      "file": "results/final_test/tables/pairwise_comparison.csv",
+      "sha256": "c3c7aae7db05a595ccd8d8b4e8099fe8bc5ceae477106d1ec348b8df998977d7",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2685673,
+      "file": "results/final_test/tables/pr_curve.csv",
+      "sha256": "e7d41290aa7251c10eea54207c806bfea8248cb1943f9200d2d979b30aeeb3b5",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 375155,
+      "file": "results/final_test/tables/roc_curve.csv",
+      "sha256": "10e4754c5f5710a2f4980ffa4aad31ceb2a755d0574bb42c401c66491c702144",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2495,
+      "file": "results/final_test/tables/runtime.csv",
+      "sha256": "b19bc389d8bb4b6a32c5fb291552f2adf2ee8e707882b11424ab45f7cf6bee9c",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 3994,
+      "file": "results/final_test/tables/test_metrics.csv",
+      "sha256": "635a9c6f7378cb66d32f7f4d1d8708520ac3f6a84bb0c3b6f1d4a53cd5043b93",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 10431,
+      "file": "results/final_test/tables/validation_test_comparison.csv",
+      "sha256": "1443abcacc5abf0695a4c8fd9c0b6295aecb4385d14f30eeafc8dba20075e18f",
+      "visibility": "aggregate"
+    }
+  ],
+  "candidates": 9,
+  "closed_utc": "2026-12-10T08:02:55.557125+00:00",
+  "control_model_id": "LR-A",
+  "experiment_id": "EXP-10",
+  "main_model_id": "LR-B",
+  "ordered_prediction_ids_sha256": "6994b58adf95648528ef79993f7fae888eb03e2a364794d53961a4a9f5096aa5",
+  "samples": 14471,
+  "scope": [
+    "BASELINE",
+    "LR-A",
+    "DT-A",
+    "RF-A",
+    "LGBM-A",
+    "LR-B",
+    "DT-B",
+    "RF-B",
+    "LGBM-B"
+  ],
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "session_claimed": true,
+  "started_utc": "2026-12-10T08:02:44.446316+00:00",
+  "status": "EVALUATED_LOCKED",
+  "test_membership_sha256": "900762d2546eb2d35b80409879b7251966f19a841a1624e4cff6868580efd564",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65"
+}

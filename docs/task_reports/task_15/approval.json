@@ -1,0 +1,18 @@
+{
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "approval_reference": "Sinh vi\u00ean nghi\u1ec7m thu TASK 15 trong ch\u1ec9 th\u1ecb TASK 16",
+  "cleanup_files_removed": 0,
+  "closure": "CLOSED_LOCAL",
+  "date": "2026-12-10",
+  "diagnostic_access": "CLOSED",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "reused_checks": "13/13",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "status": "APPROVED",
+  "streamlit_core_manifest_sha256": "f1311966c08403ded5e1f7771b9b6dac49ceaa105bc0c11d8745434c710b9dd1",
+  "task": "TASK 15",
+  "test": "EVALUATED_LOCKED",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "verified_artifacts": 14
+}

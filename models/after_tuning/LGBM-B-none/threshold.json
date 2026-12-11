@@ -1,0 +1,17 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "default_threshold": 0.5,
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "model_id": "LGBM-B-none",
+  "model_sha256": "4e79b41bcf028b4baba096e18deaa6aa060b00fba3db43cb2b6e8724bf37eb14",
+  "objective": "max_f1",
+  "preprocessing_sha256": "d7570787ddb450599665635270219cc7cac76ce7f236501eceaa478ec7525cca",
+  "selection_partition": "effective_validation",
+  "status": "AFTER_TUNING",
+  "threshold": 0.09366669199860035,
+  "tie_break": [
+    "higher_precision",
+    "higher_threshold"
+  ]
+}

@@ -42,9 +42,9 @@ Không mở rộng sang bài toán dự báo hoàn trả hoặc đánh giá khá
 
 ## 3. Dữ liệu và phạm vi nghiên cứu
 
-Sử dụng Brazilian E-Commerce Public Dataset by Olist.
+Sử dụng Brazilian E-Commerce Public Dataset by Olist, Kaggle Version 2, theo DEC-033. Bản dữ liệu nghiên cứu được cố định bằng [SHA-256 của chín CSV nguồn](../results/data_profile/dataset_manifest.csv). Giữ dữ liệu gốc tại `data/raw_data/` và truy vết các kết quả về bản này.
 
-Các bảng dữ liệu dự kiến:
+Sáu bảng dữ liệu đã duyệt:
 
 - `olist_orders_dataset.csv`
 - `olist_order_items_dataset.csv`
@@ -54,6 +54,8 @@ Các bảng dữ liệu dự kiến:
 - `olist_geolocation_dataset.csv`
 
 Có thể đề xuất sử dụng thêm bảng dữ liệu nếu có lý do phù hợp với mục tiêu nghiên cứu, nhưng phải được tôi duyệt trước.
+
+Order Payments, Order Reviews và Product Category Name Translation chỉ thuộc phạm vi kiểm kê. Đồ án tập trung vào dự báo giao trễ. Đánh giá khách hàng, hoàn trả, thanh toán và doanh thu nằm ngoài phạm vi dự báo. [Data Card](data_card.md)
 
 Đơn vị quan sát là một đơn hàng (`order_id`).
 
@@ -67,12 +69,12 @@ Phải xây dựng Data Card, Data Dictionary và tài liệu mô tả quá trì
 
 Target: `is_delayed`.
 
-Ý nghĩa lớp và điều kiện gán nhãn dự kiến:
+Ý nghĩa lớp và điều kiện gán nhãn đã chốt theo DEC-035–DEC-037.
 
-- `is_delayed = 1` nếu ngày giao thực tế muộn hơn ngày dự kiến theo quy tắc so sánh được duyệt tại TASK 04. Hai mốc nguồn là `order_delivered_customer_date` và `order_estimated_delivery_date`.
+- `is_delayed = 1` nếu ngày lịch của `order_delivered_customer_date` muộn hơn ngày lịch của `order_estimated_delivery_date`. Dùng ngày trong snapshot nguồn. So timestamp là đối chứng. Giờ hết hạn cam kết thực tế của Olist chưa xác minh.
 - `is_delayed = 0` nếu ngày giao thực tế không muộn hơn ngày giao dự kiến.
-- Chỉ gán nhãn cho các đơn hàng có đầy đủ mốc thời gian hợp lệ.
-- DEC-022 giao TASK 04 khảo sát và định lượng sự khác biệt giữa so sánh theo ngày lịch và theo timestamp trước khi trình quy tắc thực thi.
+- Cohort yêu cầu khóa đơn hợp lệ và duy nhất, mốc đặt hợp lệ, trạng thái `delivered`, đủ hai mốc giao và chronology trực tiếp hợp lệ. Có 96.470 đơn, gồm 6.534 đơn giao trễ (6,77%). Giữ đơn có nhãn bị thiếu đặc trưng.
+- DEC-022 giao TASK 04 đối chiếu hai quy tắc. DEC-034 giữ phạm vi tham chiếu EDA, còn DEC-035 chốt quy tắc cho target chính thức.
 - Không mặc định đơn bị hủy, chưa giao hoặc thiếu ngày giao thực tế là giao đúng hạn.
 
 Thời điểm dự báo là `order_purchase_timestamp`, tức thời điểm tạo đơn hàng.
@@ -90,7 +92,7 @@ Phải kiểm tra tính khả dụng theo thời gian của từng feature.
 
 ## 5. Feature Engineering
 
-Các đặc trưng dự kiến theo bản đăng ký:
+Bảy đặc trưng ứng viên giữ theo bản đăng ký và nghiệm thu TASK 02:
 
 1. `purchase_hour`.
 2. `is_weekend_order`.
@@ -99,6 +101,8 @@ Các đặc trưng dự kiến theo bản đăng ký:
 5. Số lượng mặt hàng.
 6. `order_weight_g`.
 7. `order_volume_cm3`.
+
+DEC-044 khóa hai phạm vi. Set A — Confirmed dùng hai biến thời gian làm đối chứng. Set B — Extended dùng bảy biến làm phạm vi nghiên cứu chính có điều kiện. Giờ đặt và cuối tuần là CONFIRMED, khoảng cách và phí là UNKNOWN, còn số dòng, trọng lượng và thể tích là ASSUMED. Chỉ diễn giải B là dự báo khi đặt nếu chứng minh đầu vào phản ánh đúng cutoff. A và B dùng cùng cohort, temporal split, quy tắc Label Availability và giao thức đánh giá. Chi tiết thuộc TASK 06. [Feature Availability](feature_availability.md) · [Feature Contract](feature_specification.md)
 
 Có thể đề xuất thêm đặc trưng nếu có cơ sở nghiệp vụ và không gây Data Leakage.
 
@@ -163,7 +167,7 @@ Các chỉ số đánh giá:
 
 Phải phân biệt Average Precision và PR-AUC tính bằng tích phân hình thang nếu báo cáo cả hai.
 
-AP là chỉ số chính theo DEC-008. TASK 06 cụ thể hóa tiêu chí lựa chọn mô hình, ngưỡng và cách báo cáo các chỉ số còn lại.
+AP là chỉ số chính theo DEC-008. Theo DEC-057, xếp hạng A/B riêng trên Effective Validation. Ứng viên chính thuộc Set B phải vượt AP của cả Baseline và đối chứng tốt nhất Set A. Nếu thiếu ứng viên đạt, báo sinh viên quyết định. DEC-059 duyệt một phiên Final Test chung cho tám cấu hình ML và Baseline sau khóa TASK 10 và phê duyệt mở vào TASK 11. DEC-061 giữ fit trên Effective Train và ngưỡng từ Effective Validation, không refit hoặc calibration sau chọn. [Experimental Protocol](experimental_protocol.md)
 
 ## 8. Các nhóm thực nghiệm cần thực hiện
 
@@ -231,20 +235,7 @@ Các chức năng dự kiến:
 - Giải thích kết quả.
 - Dự báo nguy cơ giao hàng trễ.
 
-Chưa quyết định:
-
-- Số lượng trang.
-- Bố cục giao diện.
-- Màu sắc.
-- Thành phần hiển thị.
-- Bộ lọc.
-- Biểu đồ cụ thể.
-- Hình thức nhập liệu dự báo.
-- Cách tương tác với người dùng.
-
-Không tự ý thiết kế giao diện.
-
-Chỉ triển khai giao diện sau khi tôi cung cấp và duyệt yêu cầu riêng.
+DEC-071 chốt giao diện tiếng Việt ba trang với sidebar mặc định mở và có thể thu gọn. Tổng quan dùng kết quả xác thực và kiểm thử đã lưu. Phân tích theo 1–2 đặc trưng lấy tỷ lệ cảnh báo của LR-B-before trên Effective Validation và phân nhóm theo đơn vị gốc. Sáu chuyên mục mô hình dùng kết quả đã lưu. Dự báo một đơn hoặc CSV dùng chung kiểm tra thiếu dữ liệu, giải thích theo từng đơn và tạo mẫu từ Effective Train. CSV tiếng Việt dùng UTF-8 BOM, CSV tiếng Anh tiếp tục được hỗ trợ. [Báo cáo TASK 16](task_reports/task_16/TASK_16_REPORT.md)
 
 Ưu tiên xây dựng logic xử lý, inference pipeline và các thành phần nghiệp vụ độc lập với giao diện để thuận tiện thay đổi sau này.
 
@@ -366,21 +357,34 @@ Tuân thủ yêu cầu của giảng viên:
 ## 16. Quy định làm việc và quyết định đã duyệt
 
 - PRE-00 đã được sinh viên nghiệm thu `PASS — CLOSED`. Repo độc lập là `ThanhHang2503/olist-delivery-delay-prediction`, Public, nhánh chính `main`.
-- [Decision Log](decisions/DECISION_LOG.md) ghi đủ DEC-001–DEC-029 do sinh viên xác nhận. Các quyết định đó đã LOCKED. Mã tiếp theo bắt đầu từ DEC-030. W09–W16 vẫn DEFERRED theo TASK phụ trách.
+- Decision Log ghi 71 quyết định LOCKED đến DEC-071 và 14 mục RESOLVED. W15 đã giải quyết thiết kế Ablation và What-if. W16 đã giải quyết thiết kế giao diện Streamlit. W21 đã giải quyết chính sách dùng A/B. Mã tiếp theo là DEC-072. [Decision Log](decisions/DECISION_LOG.md)
+- Từ TASK 08, DEC-062 cho phép gộp đóng TASK trước và triển khai TASK kế tiếp trong một chỉ thị sau nghiệm thu và xác minh. DEC-063 tái sử dụng bằng chứng đã có, kiểm thử các phần bị ảnh hưởng và xác minh sai lệch. DEC-064 dùng MASTER_CONTEXT, Decision Log và Experimental Protocol làm căn cứ chung cho từng TASK.
 - Thực hiện từng TASK theo thứ tự và phạm vi được giao. Khảo sát repo trước mỗi TASK, trình phương án cho quyết định còn mở, và ghi lại quyết định quan trọng sau khi được duyệt.
-- Dự báo tại `order_purchase_timestamp`. Quy tắc gán nhãn theo ngày lịch hoặc timestamp được khảo sát tại TASK 04. Tách riêng việc rà soát thời điểm nhãn có sẵn và thời điểm đặc trưng có sẵn.
+- Prediction Cutoff là `order_purchase_timestamp`. TASK 04 đã khóa nhãn chính thức và cohort. Label Availability ở TASK 06 và Feature Availability theo DEC-044 giữ nguyên mức bằng chứng của từng biến. Việc dùng B trong dự báo thực tế cần kiểm chứng các đầu vào tại cutoff.
+- TASK 03 đã quan sát toàn kỳ Olist để mô tả và hình thành giả thuyết. Phần dữ liệu sau này thuộc Test đã nằm trong phạm vi mô tả. Trước khi chọn đặc trưng, mô hình hoặc ngưỡng, kiểm chứng lại giả thuyết trên dữ liệu phát triển theo TASK 06. Dành nhãn Test cho đánh giá cuối, tuyệt đối tránh dùng để chọn mô hình hoặc điều chỉnh pipeline. Học tham số tiền xử lý phụ thuộc phân bố từ tập Train tương ứng.
 - Bảo toàn dữ liệu gốc. Chỉ sử dụng mã nguồn, mô hình, kết quả và quyết định kỹ thuật của dự án trước nếu được sinh viên phê duyệt riêng.
-- Triển khai giao diện Streamlit sau khi sinh viên cung cấp và duyệt yêu cầu TASK 16. Duy trì logic nghiệp vụ và suy luận độc lập với giao diện.
+- Giao diện Streamlit đã nghiệm thu theo DEC-071. Logic nghiệp vụ và suy luận độc lập với giao diện.
 - Báo cáo dựa trên bằng chứng thực tế. Tài liệu ưu tiên tiếng Việt, mã nguồn và tên biến dùng tiếng Anh. Ghi AI Use Log và Contribution Log trong suốt dự án.
 - Báo cáo lỗi của TASK trước nếu phát hiện. Lưu kết quả đúng thư mục. Giữ một báo cáo tổng hợp cho mỗi TASK. Tuyệt đối không đóng gói ZIP.
 
 ## 17. Nghiệm thu và đóng TASK
 
-Mỗi TASK có một báo cáo gồm mục tiêu, phạm vi, phương pháp, quyết định, tệp thay đổi, kết quả, bằng chứng kiểm tra, hạn chế, trạng thái và nội dung cần nghiệm thu. Khi đóng TASK, lưu báo cáo hiện có trong thư mục theo mã TASK, ví dụ `docs/task_reports/task_01/TASK_01_REPORT.md`. Chỉ ghi PASS khi đủ bằng chứng. Quy trình sau đó là `PASS → APPROVED → CLEANED → PUSHED → CLOSED`.
+Mỗi TASK có một báo cáo gồm mục tiêu, phạm vi, phương pháp, quyết định, tệp thay đổi, kết quả, bằng chứng kiểm tra, hạn chế, trạng thái và nội dung cần nghiệm thu. Lưu báo cáo theo mã TASK, ví dụ `docs/task_reports/task_02/TASK_02_REPORT.md`. Chỉ ghi PASS khi đủ bằng chứng.
 
-1. **Nghiệm thu.** Dừng sau khi trình báo cáo để sinh viên duyệt. Phê duyệt TASK đồng thời cấp quyền cleanup, commit và push cho TASK đó.
+TASK 00–01 là `CLOSED`. TASK 02–16 đã đóng local và thuộc mốc đồng bộ tổng hợp. Sinh viên đã nghiệm thu TASK 17 với 10 PASS, 0 FAIL, 0 BLOCKED. Trạng thái `CLOSED` của TASK 17 có hiệu lực sau khi mốc DEC-032 được đối chiếu với GitHub `main` và working tree sạch. Selection giữ LOCKED theo DEC-065, Test giữ EVALUATED_LOCKED và quyền hậu kiểm DEC-066 đã đóng. TASK 18 chờ mẫu báo cáo của giảng viên. [Báo cáo TASK 16](task_reports/task_16/TASK_16_REPORT.md) · [Báo cáo TASK 17](task_reports/task_17/TASK_17_REPORT.md) · [Final Selection Manifest](../model_selection_manifest.json)
+
+### TASK 02–17 theo DEC-030–DEC-032
+
+Quy trình là `PASS → APPROVED → CLEANED → VERIFIED → CLOSED_LOCAL`.
+
+1. **Nghiệm thu.** Trình báo cáo và quyết định đề xuất. Cập nhật Decision Log, AI Use Log, Contribution Log và báo cáo sau khi có phê duyệt.
 2. **Dọn dẹp.** Quét toàn bộ repo. Kiểm tra mục đích và phụ thuộc trước khi xóa tệp tạm, cache, log debug, tệp trung gian, script/notebook thử nghiệm, biểu đồ, CSV, báo cáo thừa hoặc thư mục rỗng. Giữ và báo cáo khi chưa xác định chắc chắn. Cập nhật `.gitignore` khi cần.
 3. **Bảo toàn bằng chứng.** Giữ dữ liệu gốc, dữ liệu xử lý cần thiết, mã đang dùng, pipeline, mô hình, kết quả đối chứng, các tệp phân tích và tái lập, Data Card, Data Dictionary, Decision Log, AI Use Log, Contribution Log và báo cáo nghiệm thu.
 4. **Kiểm thử lại.** Kiểm tra đường dẫn, phụ thuộc, tính toàn vẹn và chạy các kiểm thử liên quan. Rà soát nội dung chuẩn bị commit để bảo vệ bí mật, tệp môi trường và dữ liệu lớn.
-5. **Commit và push.** Kiểm tra trạng thái Git và diff. Commit với mã TASK, push lên repo được chỉ định và so sánh SHA local với remote. Không force push hoặc reset phá hủy lịch sử.
-6. **Đóng TASK.** Báo cáo tệp đã xóa và tệp quan trọng giữ lại, dung lượng thu hồi nếu đo được, kết quả kiểm thử, commit message, SHA, branch, trạng thái push và working tree. Push lỗi thì báo nguyên nhân và giữ TASK ở trạng thái chưa đóng. Chờ chỉ thị trước khi triển khai TASK kế tiếp.
+5. **Đóng local.** Báo cáo tệp đã xóa, tệp cần giữ, dung lượng thu hồi nếu đo được và kết quả kiểm thử. Dùng Git ở chế độ kiểm tra trạng thái và diff. Không commit, push, tạo checkpoint, tag hoặc branch riêng cho từng TASK. Working tree có thể chứa kết quả đã duyệt của các TASK trước. Không reset, restore hoặc xóa những thay đổi tích lũy này. Chờ sinh viên cho phép trước khi chuyển TASK.
+
+### Đồng bộ sau nghiệm thu TASK 17
+
+Kiểm tra toàn bộ kết quả TASK 02–17, chạy lại pipeline và Streamlit, kiểm tra tái lập, cleanup tổng thể và rà bí mật/dung lượng. Sau đó tạo một commit tổng hợp, push `origin/main` một lần, xác minh SHA local và remote, xác nhận working tree sạch rồi ghi nhận TASK 02–17 đã đồng bộ. Báo lỗi nếu chưa đồng bộ thành công.
+
+DEC-030–DEC-032 thay thế quy định commit, push và xác minh trước khi đóng từng TASK tại DEC-018–019 trong phạm vi TASK 02–17. DEC-016–017 vẫn áp dụng sau mỗi lần nghiệm thu. TASK 00–01 đã CLOSED theo quy trình lịch sử. TASK 18–19 có quy trình đồng bộ riêng khi triển khai.

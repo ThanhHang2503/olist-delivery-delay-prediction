@@ -1,0 +1,37 @@
+partition,scope,feature,orders,available,missing,missing_rate,invalid,min,q1,median,q3,p95,max
+train,nominal,purchase_hour,67529,67529,0,0,0,0,11,15,19,22,23
+train,nominal,is_weekend_order,67529,67529,0,0,0,0,0,0,0,1,1
+train,nominal,seller_customer_distance_km,67529,66719,810,0.0119948466585,0,0,219.362929856,449.802592468,812.32994574,2104.45260522,3387.28276334
+train,nominal,freight_value,67529,67529,0,0,0,0,14.1,16.79,23.7,51.846,1002.29
+train,nominal,item_count,67529,67529,0,0,0,1,1,1,1,2,21
+train,nominal,order_weight_g,67529,67513,16,0.000236935242636,0,2,300,800,2150,10750,184400
+train,nominal,order_volume_cm3,67529,67513,16,0.000236935242636,0,288,3024,7740,20160,67200,1476000
+train,nominal,Set A,67529,67529,0,0,,,,,,,
+train,nominal,Set B,67529,66703,826,0.0122317819011,,,,,,,
+train,effective,purchase_hour,64429,64429,0,0,0,0,11,15,19,22,23
+train,effective,is_weekend_order,64429,64429,0,0,0,0,0,0,0,1,1
+train,effective,seller_customer_distance_km,64429,63648,781,0.0121218705862,0,0,207.203026498,444.009202699,805.787329344,2089.7542812,3387.28276334
+train,effective,freight_value,64429,64429,0,0,0,0,13.93,16.6,23.48,50.85,1002.29
+train,effective,item_count,64429,64429,0,0,0,1,1,1,1,2,21
+train,effective,order_weight_g,64429,64413,16,0.000248335376927,0,2,300,800,2133,10700,184400
+train,effective,order_volume_cm3,64429,64413,16,0.000248335376927,0,288,3024,7744,20020,66511.2,1476000
+train,effective,Set A,64429,64429,0,0,,,,,,,
+train,effective,Set B,64429,63632,797,0.0123702059632,,,,,,,
+validation,nominal,purchase_hour,14470,14470,0,0,0,0,11,15,19,22,23
+validation,nominal,is_weekend_order,14470,14470,0,0,0,0,0,0,0,1,1
+validation,nominal,seller_customer_distance_km,14470,14328,142,0.00981340704907,0,0,144.65350256,400.907655865,756.206815442,2076.57947037,3379.27972145
+validation,nominal,freight_value,14470,14470,0,0,0,0,13,18.23,24.1875,60.41,409.68
+validation,nominal,item_count,14470,14470,0,0,0,1,1,1,1,2,12
+validation,nominal,order_weight_g,14470,14470,0,0,0,2,300,721.5,2132.25,10500,96798
+validation,nominal,order_volume_cm3,14470,14470,0,0,0,352,2873,6619.5,19338,60000,607500
+validation,nominal,Set A,14470,14470,0,0,,,,,,,
+validation,nominal,Set B,14470,14328,142,0.00981340704907,,,,,,,
+validation,effective,purchase_hour,12541,12541,0,0,0,0,11,15,19,22,23
+validation,effective,is_weekend_order,12541,12541,0,0,0,0,0,0,0,1,1
+validation,effective,seller_customer_distance_km,12541,12416,125,0.00996730723228,0,0,130.353373903,380.151467467,713.510900318,1966.66828613,3379.27972145
+validation,effective,freight_value,12541,12541,0,0,0,0,12.79,18.23,23.47,57.77,409.68
+validation,effective,item_count,12541,12541,0,0,0,1,1,1,1,2,12
+validation,effective,order_weight_g,12541,12541,0,0,0,50,300,713,2133,10450,96798
+validation,effective,order_volume_cm3,12541,12541,0,0,0,352,2856,6600,19499,60000,607500
+validation,effective,Set A,12541,12541,0,0,,,,,,,
+validation,effective,Set B,12541,12416,125,0.00996730723228,,,,,,,

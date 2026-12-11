@@ -1,0 +1,17 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "default_threshold": 0.5,
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "model_id": "RF-B-balanced",
+  "model_sha256": "318f16d5f908cd743097d76732d3ee2e8fffe0bd4e75c5c0c919f3a8c0d47e89",
+  "objective": "max_f1",
+  "preprocessing_sha256": "3e0d48e98f97095bcd449360b0909b957b34310ff51551286b14c02a739c0ea6",
+  "selection_partition": "effective_validation",
+  "status": "AFTER_TUNING",
+  "threshold": 0.554424624477381,
+  "tie_break": [
+    "higher_precision",
+    "higher_threshold"
+  ]
+}

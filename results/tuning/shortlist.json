@@ -1,0 +1,361 @@
+{
+  "identity": {
+    "before_tuning_approval_sha256": "93463ea1847b2fe6e895869d9a7775ea0e2dca3a0ff1384b469b9a7a9bd0b3fb",
+    "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+    "cv_membership_sha256": "d41a051dbb491d5da32d206d65b5a3c8b374da388873a716c2f4295b840312dd",
+    "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+    "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+    "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+    "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+    "schedule_sha256": "917828827e3669262b306370c7c43b4b05885ff7950384706d9145ef95eab690",
+    "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+    "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67"
+  },
+  "missing_valid_trial_groups": [],
+  "selected": {
+    "DT-A-balanced": {
+      "mean_cv_ap": 0.09132348547328674,
+      "std_cv_ap": 0.021531324604335187,
+      "trial": {
+        "algorithm": "decision_tree",
+        "feature_set": "A",
+        "model_id": "DT-A",
+        "parameters": {
+          "ccp_alpha": 0.0001,
+          "criterion": "entropy",
+          "max_depth": 8,
+          "max_features": null,
+          "min_samples_leaf": 20,
+          "min_samples_split": 60
+        },
+        "seed": 42,
+        "trial_id": "DT-A-balanced-06",
+        "trial_order": 6,
+        "weight_mode": "balanced"
+      }
+    },
+    "DT-A-none": {
+      "mean_cv_ap": 0.09038833702989174,
+      "std_cv_ap": 0.021836930213031663,
+      "trial": {
+        "algorithm": "decision_tree",
+        "feature_set": "A",
+        "model_id": "DT-A",
+        "parameters": {
+          "ccp_alpha": 0.0001,
+          "criterion": "entropy",
+          "max_depth": null,
+          "max_features": "sqrt",
+          "min_samples_leaf": 5,
+          "min_samples_split": 20
+        },
+        "seed": 42,
+        "trial_id": "DT-A-none-02",
+        "trial_order": 2,
+        "weight_mode": "none"
+      }
+    },
+    "DT-B-balanced": {
+      "mean_cv_ap": 0.10460288196941256,
+      "std_cv_ap": 0.02509181757237994,
+      "trial": {
+        "algorithm": "decision_tree",
+        "feature_set": "B",
+        "model_id": "DT-B",
+        "parameters": {
+          "ccp_alpha": 0.0001,
+          "criterion": "gini",
+          "max_depth": 4,
+          "max_features": null,
+          "min_samples_leaf": 50,
+          "min_samples_split": 20
+        },
+        "seed": 42,
+        "trial_id": "DT-B-balanced-04",
+        "trial_order": 4,
+        "weight_mode": "balanced"
+      }
+    },
+    "DT-B-none": {
+      "mean_cv_ap": 0.10172670182945007,
+      "std_cv_ap": 0.027614159016943873,
+      "trial": {
+        "algorithm": "decision_tree",
+        "feature_set": "B",
+        "model_id": "DT-B",
+        "parameters": {
+          "ccp_alpha": 0.0001,
+          "criterion": "entropy",
+          "max_depth": null,
+          "max_features": "sqrt",
+          "min_samples_leaf": 5,
+          "min_samples_split": 60
+        },
+        "seed": 42,
+        "trial_id": "DT-B-none-11",
+        "trial_order": 11,
+        "weight_mode": "none"
+      }
+    },
+    "LGBM-A-balanced": {
+      "mean_cv_ap": 0.09069479975127315,
+      "std_cv_ap": 0.021614487103195145,
+      "trial": {
+        "algorithm": "lightgbm",
+        "feature_set": "A",
+        "model_id": "LGBM-A",
+        "parameters": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "min_child_samples": 100,
+          "n_estimators": 100,
+          "num_leaves": 7,
+          "reg_alpha": 0.1,
+          "reg_lambda": 0.0,
+          "subsample": 0.8,
+          "subsample_freq": 1
+        },
+        "seed": 42,
+        "trial_id": "LGBM-A-balanced-05",
+        "trial_order": 5,
+        "weight_mode": "balanced"
+      }
+    },
+    "LGBM-A-none": {
+      "mean_cv_ap": 0.09015534675973474,
+      "std_cv_ap": 0.021907137408701594,
+      "trial": {
+        "algorithm": "lightgbm",
+        "feature_set": "A",
+        "model_id": "LGBM-A",
+        "parameters": {
+          "colsample_bytree": 0.8,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "min_child_samples": 100,
+          "n_estimators": 100,
+          "num_leaves": 31,
+          "reg_alpha": 0.0,
+          "reg_lambda": 1.0,
+          "subsample": 1.0,
+          "subsample_freq": 1
+        },
+        "seed": 42,
+        "trial_id": "LGBM-A-none-02",
+        "trial_order": 2,
+        "weight_mode": "none"
+      }
+    },
+    "LGBM-B-balanced": {
+      "mean_cv_ap": 0.11336885543369629,
+      "std_cv_ap": 0.02380048277129007,
+      "trial": {
+        "algorithm": "lightgbm",
+        "feature_set": "B",
+        "model_id": "LGBM-B",
+        "parameters": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "min_child_samples": 100,
+          "n_estimators": 100,
+          "num_leaves": 7,
+          "reg_alpha": 0.1,
+          "reg_lambda": 0.0,
+          "subsample": 0.8,
+          "subsample_freq": 1
+        },
+        "seed": 42,
+        "trial_id": "LGBM-B-balanced-05",
+        "trial_order": 5,
+        "weight_mode": "balanced"
+      }
+    },
+    "LGBM-B-none": {
+      "mean_cv_ap": 0.11187515739279041,
+      "std_cv_ap": 0.023865641175582857,
+      "trial": {
+        "algorithm": "lightgbm",
+        "feature_set": "B",
+        "model_id": "LGBM-B",
+        "parameters": {
+          "colsample_bytree": 1.0,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "min_child_samples": 100,
+          "n_estimators": 100,
+          "num_leaves": 7,
+          "reg_alpha": 0.1,
+          "reg_lambda": 0.0,
+          "subsample": 0.8,
+          "subsample_freq": 1
+        },
+        "seed": 42,
+        "trial_id": "LGBM-B-none-05",
+        "trial_order": 5,
+        "weight_mode": "none"
+      }
+    },
+    "LR-A-balanced": {
+      "mean_cv_ap": 0.0928441872493393,
+      "std_cv_ap": 0.024233411335103403,
+      "trial": {
+        "algorithm": "logistic",
+        "feature_set": "A",
+        "model_id": "LR-A",
+        "parameters": {
+          "C": 1.0,
+          "max_iter": 3000,
+          "penalty": "l2",
+          "solver": "liblinear"
+        },
+        "seed": 42,
+        "trial_id": "LR-A-balanced-02",
+        "trial_order": 2,
+        "weight_mode": "balanced"
+      }
+    },
+    "LR-A-none": {
+      "mean_cv_ap": 0.09285785123166689,
+      "std_cv_ap": 0.024218493709970566,
+      "trial": {
+        "algorithm": "logistic",
+        "feature_set": "A",
+        "model_id": "LR-A",
+        "parameters": {
+          "C": 0.1,
+          "max_iter": 1000,
+          "penalty": "l2",
+          "solver": "liblinear"
+        },
+        "seed": 42,
+        "trial_id": "LR-A-none-06",
+        "trial_order": 6,
+        "weight_mode": "none"
+      }
+    },
+    "LR-B-balanced": {
+      "mean_cv_ap": 0.11766058198594191,
+      "std_cv_ap": 0.024791429375743988,
+      "trial": {
+        "algorithm": "logistic",
+        "feature_set": "B",
+        "model_id": "LR-B",
+        "parameters": {
+          "C": 0.01,
+          "max_iter": 1000,
+          "penalty": "l1",
+          "solver": "liblinear"
+        },
+        "seed": 42,
+        "trial_id": "LR-B-balanced-07",
+        "trial_order": 7,
+        "weight_mode": "balanced"
+      }
+    },
+    "LR-B-none": {
+      "mean_cv_ap": 0.11777493940539058,
+      "std_cv_ap": 0.025411505605497705,
+      "trial": {
+        "algorithm": "logistic",
+        "feature_set": "B",
+        "model_id": "LR-B",
+        "parameters": {
+          "C": 1.0,
+          "max_iter": 3000,
+          "penalty": "l1",
+          "solver": "liblinear"
+        },
+        "seed": 42,
+        "trial_id": "LR-B-none-04",
+        "trial_order": 4,
+        "weight_mode": "none"
+      }
+    },
+    "RF-A-balanced": {
+      "mean_cv_ap": 0.09029257006112694,
+      "std_cv_ap": 0.021620656783078476,
+      "trial": {
+        "algorithm": "random_forest",
+        "feature_set": "A",
+        "model_id": "RF-A",
+        "parameters": {
+          "bootstrap": true,
+          "max_depth": 8,
+          "max_features": 1.0,
+          "min_samples_leaf": 3,
+          "min_samples_split": 10,
+          "n_estimators": 200
+        },
+        "seed": 42,
+        "trial_id": "RF-A-balanced-09",
+        "trial_order": 9,
+        "weight_mode": "balanced"
+      }
+    },
+    "RF-A-none": {
+      "mean_cv_ap": 0.08987738852916671,
+      "std_cv_ap": 0.021931783054625165,
+      "trial": {
+        "algorithm": "random_forest",
+        "feature_set": "A",
+        "model_id": "RF-A",
+        "parameters": {
+          "bootstrap": true,
+          "max_depth": 8,
+          "max_features": "sqrt",
+          "min_samples_leaf": 15,
+          "min_samples_split": 40,
+          "n_estimators": 300
+        },
+        "seed": 42,
+        "trial_id": "RF-A-none-07",
+        "trial_order": 7,
+        "weight_mode": "none"
+      }
+    },
+    "RF-B-balanced": {
+      "mean_cv_ap": 0.11249739750919907,
+      "std_cv_ap": 0.02455941855637463,
+      "trial": {
+        "algorithm": "random_forest",
+        "feature_set": "B",
+        "model_id": "RF-B",
+        "parameters": {
+          "bootstrap": true,
+          "max_depth": 8,
+          "max_features": "sqrt",
+          "min_samples_leaf": 15,
+          "min_samples_split": 40,
+          "n_estimators": 300
+        },
+        "seed": 42,
+        "trial_id": "RF-B-balanced-07",
+        "trial_order": 7,
+        "weight_mode": "balanced"
+      }
+    },
+    "RF-B-none": {
+      "mean_cv_ap": 0.10980642501284847,
+      "std_cv_ap": 0.02346064860246701,
+      "trial": {
+        "algorithm": "random_forest",
+        "feature_set": "B",
+        "model_id": "RF-B",
+        "parameters": {
+          "bootstrap": true,
+          "max_depth": 8,
+          "max_features": "sqrt",
+          "min_samples_leaf": 15,
+          "min_samples_split": 40,
+          "n_estimators": 300
+        },
+        "seed": 42,
+        "trial_id": "RF-B-none-07",
+        "trial_order": 7,
+        "weight_mode": "none"
+      }
+    }
+  }
+}

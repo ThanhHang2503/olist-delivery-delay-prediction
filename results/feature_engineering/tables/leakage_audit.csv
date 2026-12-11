@@ -1,0 +1,21 @@
+field_or_check,role,model_input_status,policy
+order_id,Identifier,NO,"Khóa, đối soát cohort và join"
+order_purchase_timestamp,Split Metadata,NO,Cutoff; chỉ dẫn xuất giờ và cuối tuần theo danh sách
+order_delivered_customer_date,Label Availability Metadata,NO,"Mốc giao quan sát, proxy cận dưới; thời điểm ghi nhãn chưa biết"
+is_delayed,Target,NO,"Label đầu ra, giữ nguyên theo DEC-035"
+purchase_hour,Approved Feature,SET_A_AND_B,CONFIRMED. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+is_weekend_order,Approved Feature,SET_A_AND_B,CONFIRMED. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+seller_customer_distance_km,Approved Feature,SET_B_CONDITIONAL,UNKNOWN. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+freight_value,Approved Feature,SET_B_CONDITIONAL,UNKNOWN. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+item_count,Approved Feature,SET_B_CONDITIONAL,ASSUMED. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+order_weight_g,Approved Feature,SET_B_CONDITIONAL,ASSUMED. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+order_volume_cm3,Approved Feature,SET_B_CONDITIONAL,ASSUMED. Set B chỉ là nghiên cứu snapshot khi chưa có bằng chứng đầy đủ tại cutoff.
+feature_set_A,Approved Feature Set,CONTROL,Chỉ hai biến đã xác nhận ở cutoff
+feature_set_B,Approved Feature Set,CONDITIONAL_MAIN_RESEARCH,Diễn giải trên snapshot khi đầu vào chưa được xác minh. Không kích hoạt tự động khi dự báo.
+fair_comparison,Audit Metadata,NO,"Cùng cohort, temporal split, quy tắc Label Availability và đánh giá. Giao thức cụ thể chờ TASK 06."
+order_status / order_approved_at / order_delivered_carrier_date,Forbidden Model Input,NO,Nguồn hậu cutoff
+seller_id / product_id / customer_id,Identifier,NO,Dùng khóa liên kết; không xuất sang Feature Dataset
+weekdays / distinct_product_count / method_deltas,Analysis-only,NO,Chỉ có bảng đối soát tổng hợp
+chronology / partial_coordinates / source_availability_flags,Audit Metadata,NO,Không dùng cờ snapshot làm chỉ báo X
+actual_delivery_duration / actual_delay_days / target_derivatives,Forbidden Model Input,NO,Dẫn xuất từ kết quả giao
+full_period_fitting / selection,Audit Metadata,NO,"Chỉ biến đổi xác định; không split, fit hoặc chọn bằng target"

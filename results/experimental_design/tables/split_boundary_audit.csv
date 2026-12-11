@@ -1,0 +1,3 @@
+boundary,timestamp,counterfactual_row_cut,actual_row_cut,move_to_later_partition,orders_at_boundary_timestamp,tie_policy
+train_to_validation,2018-04-15 20:17:11,67529,67529,0,1,whole_boundary_timestamp_to_later_partition
+validation_to_test,2018-06-21 08:41:07,81999,81999,0,1,whole_boundary_timestamp_to_later_partition

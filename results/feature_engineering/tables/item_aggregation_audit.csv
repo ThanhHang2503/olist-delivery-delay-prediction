@@ -1,0 +1,14 @@
+check,count
+freight_value_missing,0
+item_count_missing,0
+order_weight_g_missing,22
+order_volume_cm3_missing,16
+freight_value_mismatch_to_task04,0
+item_count_mismatch_to_task04,0
+order_weight_g_mismatch_to_task04,0
+order_volume_cm3_mismatch_to_task04,0
+approved_item_rows,110189
+orders_with_items,96470
+zero_freight_item_rows_retained,381
+order_rows_where_distinct_products_differs_from_item_count,6834
+order_rows_where_max_item_sequence_differs_from_item_count,0

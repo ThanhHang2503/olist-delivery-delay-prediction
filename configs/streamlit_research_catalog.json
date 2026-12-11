@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "key": "eda_overview",
+      "label": "EDA \u00b7 T\u1ed5ng quan giao h\u00e0ng",
+      "path": "results/eda/tables/overview_rules.csv",
+      "sha256": "39fac62203fad17a9ddafbd0c3e4e75ba7c65d2ad4ac02092286c6f5d4307bd5",
+      "size": 916
+    },
+    {
+      "key": "eda_time",
+      "label": "EDA \u00b7 Xu h\u01b0\u1edbng theo th\u1eddi gian",
+      "path": "results/eda/figures/02_time_patterns.png",
+      "sha256": "2f4814c0eca357da9348fa529bf2d91bdee784ad1a3915bf7ff164637b396ed8",
+      "size": 371441
+    },
+    {
+      "key": "test_metrics",
+      "label": "Final Test \u00b7 B\u1ea3ng metric",
+      "path": "results/final_test/tables/test_metrics.csv",
+      "sha256": "635a9c6f7378cb66d32f7f4d1d8708520ac3f6a84bb0c3b6f1d4a53cd5043b93",
+      "size": 3994
+    },
+    {
+      "key": "test_pr_roc",
+      "label": "Final Test \u00b7 \u0110\u01b0\u1eddng PR v\u00e0 ROC",
+      "path": "results/final_test/figures/03_pr_roc_curves.png",
+      "sha256": "d7ecb6e90040716f34e877693d5e3d61e9cb3d603f0e41f13e33d236455ceda8",
+      "size": 189368
+    },
+    {
+      "key": "test_comparison",
+      "label": "Final Test \u00b7 \u0110\u1ed1i chi\u1ebfu v\u1edbi Development",
+      "path": "results/final_test/tables/validation_test_comparison.csv",
+      "sha256": "1443abcacc5abf0695a4c8fd9c0b6295aecb4385d14f30eeafc8dba20075e18f",
+      "size": 10431
+    },
+    {
+      "key": "diagnostic_drift",
+      "label": "H\u1eadu ki\u1ec3m \u00b7 Thay \u0111\u1ed5i ph\u00e2n b\u1ed1",
+      "path": "results/error_analysis/tables/dec066_feature_drift.csv",
+      "sha256": "50e3e2bcac60c05be895db4773613521ad0893af370191ecad2f0ee4b8319878",
+      "size": 3581
+    },
+    {
+      "key": "diagnostic_shift",
+      "label": "H\u1eadu ki\u1ec3m \u00b7 Quan h\u1ec7 v\u1edbi nh\u00e3n tr\u1ec5",
+      "path": "results/error_analysis/figures/dec066_relationship_shift.png",
+      "sha256": "8b703debdfd59316dec4616a006e44f36a670dc417e877906abd8be1d4f7ca97",
+      "size": 90151
+    },
+    {
+      "key": "business_cost",
+      "label": "\u0110\u1ed9 nh\u1ea1y \u00b7 Chi ph\u00ed gi\u1ea3 \u0111\u1ecbnh",
+      "path": "results/sensitivity/tables/business_cost.csv",
+      "sha256": "1baf73e2270855ce4bf226d655474b792ff994599b2bbed6089a4a7356d37ab9",
+      "size": 1527
+    },
+    {
+      "key": "ablation",
+      "label": "Ablation \u00b7 So s\u00e1nh AP",
+      "path": "results/ablation/tables/delta_ap.csv",
+      "sha256": "f33638b7d9193c568d083c5218c21b07bbbeb9d180c2434ddb31478226f4b5c0",
+      "size": 272
+    },
+    {
+      "key": "what_if",
+      "label": "What-if \u00b7 Thay \u0111\u1ed5i \u0111i\u1ec3m r\u1ee7i ro",
+      "path": "results/ablation/figures/what_if_score_changes.png",
+      "sha256": "2dfc88f1b28586e6dfb8c25ad748e1377144f9663131f5cd1bd0d73136a3e0b4",
+      "size": 51737
+    },
+    {
+      "key": "coefficients",
+      "label": "Gi\u1ea3i th\u00edch \u00b7 H\u1ec7 s\u1ed1 Logistic Regression",
+      "path": "results/explainability/tables/coefficients.csv",
+      "sha256": "cc9853b4e8ee9b84371a7927a2e900fd2269cbdab94f6db747e2f3ae286a930a",
+      "size": 1264
+    },
+    {
+      "key": "permutation",
+      "label": "Gi\u1ea3i th\u00edch \u00b7 Permutation importance",
+      "path": "results/explainability/figures/permutation_importance.png",
+      "sha256": "0947cd5d8f6bdb4512627876a1588550bc2e0da3956b7bc0794d2dc8b079567a",
+      "size": 45085
+    }
+  ]
+}

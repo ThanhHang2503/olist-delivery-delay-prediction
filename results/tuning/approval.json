@@ -1,0 +1,61 @@
+{
+  "closure": "CLOSED_LOCAL",
+  "completed": 188,
+  "date": "2026-12-10",
+  "experiment_ids": [
+    "EXP-03",
+    "EXP-04",
+    "EXP-05"
+  ],
+  "fit_started": 766,
+  "folds_scored": 762,
+  "holdout_candidates": 16,
+  "journal_files": 2548,
+  "journal_hash_method": "sorted workspace-relative POSIX path, space, SHA-256, LF; JSON records in trials and holdout_runs",
+  "journal_sha256": "b8e8f7d0f5e9615c5d3b64b97dfbb855eb8b3ba88d5e1f01e836b42e648e7156",
+  "protected_evidence": {
+    "results/tuning/execution_interruptions.json": "562f077dca2ad82ecc62f1e8c6b18b29c54edfcd13363735b1838553de62ce2a",
+    "results/tuning/figures/01_cv_ap.png": "545b7c4e81c5e05b69eb8b85bf1ede5e51fc43ddb9baa5d2af6d7a05eafc0e79",
+    "results/tuning/figures/02_before_after.png": "487fe0f151b69404cfde70d82d3242e54e0349583b683d28fb2a7727312ba9fd",
+    "results/tuning/figures/03_class_weight.png": "7312275c8f30555b58defd308d4eed022579e46b6ad502edbea22d6fa58a294d",
+    "results/tuning/figures/04_holdout_metrics.png": "371cde439822bf6fc9c6f0ee3707752c508161e25340f55fd03499acbc135e49",
+    "results/tuning/figures/05_runtime.png": "6bf0f92dcccbfa6f7bef814c09498e46815d43eadc9c432fae834aafcb2fd10a",
+    "results/tuning/input_identity.json": "1c8f78b9a1d31c4461e01c98b8469fa33326d26a698667aed81e96f469a3eaf9",
+    "results/tuning/pilot_summary.json": "a2595865e459c50913ec0ff6926c2856d5bf80535b872f6e73cd655c0dfa59ac",
+    "results/tuning/runtime_environment.json": "373fca7d8377524bc487047dde5294fc744c1df500abab47aab8eeefd6be5c7d",
+    "results/tuning/shortlist.json": "54c6ae26ef00ed30f3a571a1b58a2d3d10b745a6d4f708a0cba54347e38c1893",
+    "results/tuning/tables/after_tuning_metrics.csv": "9163975f7c40bace3ae17960ca35a9daec1d4580a8f55a1dba479483a9ae5ff7",
+    "results/tuning/tables/artifact_manifest.csv": "967a13f75b1d65915049647d3d03f6adbbd4caaa316563d48ef36d05e3970c7d",
+    "results/tuning/tables/baseline_comparison.csv": "805edb8ac7e5fe347f69101da75afc6221cbf19f88dcbf9349206f5aac0e45d4",
+    "results/tuning/tables/before_after_comparison.csv": "4ce69fc2db7ac079afa2f2386e3da2e6a8cfe186cb46ac7f07b0c804dc742bb1",
+    "results/tuning/tables/best_hyperparameters.csv": "17ed0513028fc32911ea89fcdbcfe1e7e7dc563bbe9f43ba643e4edc98e842c8",
+    "results/tuning/tables/candidate_comparison_descriptive.csv": "2a83abd95a9bd0ac47a539ab9fc6c2ed6592de37680f231e357d780116c76ba5",
+    "results/tuning/tables/class_weight_comparison.csv": "7b8d76bac7ed913adbedc01d811658b31e300de572195ebdc28ef38bd3f56f32",
+    "results/tuning/tables/class_weight_paired_cv.csv": "854717d734e0dabac93133f12d1965698e664363695a7146d3d335dae13c7163",
+    "results/tuning/tables/confusion_matrix.csv": "68cbfa31f7ba1036b6cd34bee379dc963f86b83ecb3472bcdd0c8ff72f17eb2b",
+    "results/tuning/tables/failed_timeout_trials.csv": "62897bad2e3e22d9d5167599921a80187b70e1646625e841f58d31108143fd04",
+    "results/tuning/tables/fold_results.csv": "7e2c705e0a59ffc153e5a45da7b7fb971fc24621bf293a8a704acbad879e550e",
+    "results/tuning/tables/holdout_status.csv": "a43fcb962b67067de31cb185c40234e7ac4f10786cdc60789fcea98f68b5d9f1",
+    "results/tuning/tables/pr_curves.csv": "53fd7d163549f7750b9a20e942d3ec11a901fa3fa25ead71c969b0ac0906c4f9",
+    "results/tuning/tables/runtime_resource.csv": "e17d08b8f74711fe76240157174e03e6f8c399837d50998c69f712e8caeaad53",
+    "results/tuning/tables/set_ab_comparison.csv": "87180f30aafbd27c96b8603bc9a1a63ba9898a3881426c0c7db66911b0000586",
+    "results/tuning/tables/threshold_comparison.csv": "e9f23be6631a11eeb78aa1b790caad0973c791aea06cca16333c534cf9029775",
+    "results/tuning/tables/trial_results.csv": "cedf9e8e6d6a153e798613ec9236817a54cc7ad60b56e4d7d8a1e9728fa1d098",
+    "results/tuning/tables/trial_schedule.csv": "e6ebdb6910c9e9a2da3b87e5c66b3319c067664f6536302dfc92d71e7a58ceb5",
+    "results/tuning/trial_schedule.json": "917828827e3669262b306370c7c43b4b05885ff7950384706d9145ef95eab690",
+    "results/tuning/verification.json": "6c1d20996664cb1b2e3976cfe8afc72407ed4ac9a060cb753aea207efd990049"
+  },
+  "rf_b_valid": {
+    "balanced": 11,
+    "none": 9,
+    "scheduled_per_mode": 12
+  },
+  "status": "APPROVED",
+  "timeouts": [
+    "RF-B-none-06",
+    "RF-B-none-08",
+    "RF-B-none-11",
+    "RF-B-balanced-11"
+  ],
+  "trials_processed": 192
+}

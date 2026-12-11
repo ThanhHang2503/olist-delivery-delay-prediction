@@ -1,0 +1,34 @@
+{
+  "version": "task05-approved-1",
+  "status": "APPROVED",
+  "prediction_cutoff": "order_purchase_timestamp",
+  "earth_radius_km": 6371.0088,
+  "distance_method": "maximum",
+  "require_all_seller_distances": true,
+  "feature_sets": {
+    "confirmed": ["purchase_hour", "is_weekend_order"],
+    "extended": ["purchase_hour", "is_weekend_order", "seller_customer_distance_km", "freight_value", "item_count", "order_weight_g", "order_volume_cm3"]
+  },
+  "feature_set_policy": {
+    "confirmed": {
+      "label": "A",
+      "research_role": "control",
+      "use_condition": "confirmed_inputs_as_of_order_purchase_timestamp"
+    },
+    "extended": {
+      "label": "B",
+      "research_role": "conditional_main_research",
+      "use_condition": "snapshot_research_until_all_inputs_are_verified_as_of_cutoff",
+      "automatic_live_inference": false
+    }
+  },
+  "comparison_policy": {
+    "design_task": "TASK 06",
+    "same_cohort": true,
+    "same_temporal_split": true,
+    "same_label_availability_rules": true,
+    "same_evaluation_protocol": true,
+    "drop_orders_for_missing_extended_features": false,
+    "select_using_test_or_full_period_eda": false
+  }
+}

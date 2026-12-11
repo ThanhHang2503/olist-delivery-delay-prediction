@@ -1,0 +1,23 @@
+{
+  "access_log_sha256": "009c9fe416fafdf4adc8d13bd9a485a8d15b184a59fb7cc1ce442464ef6459ff",
+  "approved_analysis_scope": [
+    "EA-01",
+    "EA-02",
+    "EA-03",
+    "EA-04",
+    "EA-05",
+    "EA-06"
+  ],
+  "cleanup_bytes_freed": 0,
+  "cleanup_files_removed": 0,
+  "closure": "CLOSED_LOCAL",
+  "date": "2026-12-10",
+  "main_candidate": "LR-B-before",
+  "reference": "Student TASK 12 instruction and EXP-10 acceptance",
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "reviewed_artifacts": 28,
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "status": "APPROVED",
+  "task": "TASK 11",
+  "test_status": "EVALUATED_LOCKED"
+}

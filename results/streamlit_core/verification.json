@@ -1,0 +1,99 @@
+{
+  "catalog_artifacts_verified": 12,
+  "checks": {
+    "APP-01": {
+      "status": "PASS",
+      "tests": [
+        "test_app01_verified_artifacts_and_bound_threshold"
+      ]
+    },
+    "APP-02": {
+      "status": "PASS",
+      "tests": [
+        "test_app02_rejects_invalid_domains_and_units",
+        "test_app02_schema_accepts_reordering_but_rejects_extra_missing_or_duplicate"
+      ]
+    },
+    "APP-03": {
+      "status": "PASS",
+      "tests": [
+        "test_app03_single_matches_frozen_pipeline_and_threshold"
+      ]
+    },
+    "APP-04": {
+      "status": "PASS",
+      "tests": [
+        "test_app04_example_bom_order_and_single_batch_consistency",
+        "test_app04_rejects_malformed_csv_without_partial_predictions"
+      ]
+    },
+    "APP-05": {
+      "status": "PASS",
+      "tests": [
+        "test_app05_exact_local_explanation_and_directions"
+      ]
+    },
+    "APP-06": {
+      "status": "PASS",
+      "tests": [
+        "test_app06_loads_each_curated_aggregate_and_denies_private_paths"
+      ]
+    },
+    "APP-07": {
+      "status": "PASS",
+      "tests": [
+        "test_app07_csv_export_preserves_order_numeric_scores_and_flags"
+      ]
+    },
+    "APP-08": {
+      "status": "PASS",
+      "tests": [
+        "test_app08_missing_optional_uses_fitted_median_and_confirmed_is_required"
+      ]
+    },
+    "APP-09": {
+      "status": "PASS",
+      "tests": [
+        "test_app09_server_starts_on_loopback",
+        "test_app09_streamlit_session_renders_score_errors_and_research",
+        "test_app09_streamlit_session_uploads_batch_and_offers_csv_download"
+      ]
+    }
+  },
+  "command": ".venv/Scripts/python.exe -B -m unittest tests.test_streamlit_core -v",
+  "date": "2026-12-10",
+  "loopback": {
+    "health_body": "ok",
+    "health_http": 200,
+    "host": "127.0.0.1",
+    "root_http": 200,
+    "server_stopped_after_test": true
+  },
+  "runtime": {
+    "bits": 64,
+    "pins_verified": 46,
+    "pip_check": "No broken requirements found.",
+    "python": "3.12.10",
+    "streamlit": "1.68.0"
+  },
+  "sample_result": [
+    {
+      "flagged_at_official_threshold": false,
+      "risk_score": 0.0543014690965614,
+      "row_number": 1
+    },
+    {
+      "flagged_at_official_threshold": false,
+      "risk_score": 0.05774918137080876,
+      "row_number": 2
+    },
+    {
+      "flagged_at_official_threshold": true,
+      "risk_score": 0.08572184780690198,
+      "row_number": 3
+    }
+  ],
+  "status": "PASS",
+  "tests_failed": 0,
+  "tests_passed": 13
+}

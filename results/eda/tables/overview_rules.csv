@@ -1,0 +1,9 @@
+scope,rule,total_orders,labeled_orders,late_orders,on_time_orders,unlabeled_orders,coverage_pct,late_pct,minority_pct,majority_to_minority_ratio,flips
+all_orders,A_timestamp,99441,96470,7826,88644,2971,97.012299,8.1123665,8.1123665,11.326859,1292
+all_orders,B_calendar,99441,96470,6534,89936,2971,97.012299,6.7730901,6.7730901,13.76431,1292
+within_cohort_chronology_flag,A_timestamp,1373,1373,33,1340,0,100,2.403496,2.403496,40.606061,9
+within_cohort_chronology_flag,B_calendar,1373,1373,24,1349,0,100,1.7479971,1.7479971,56.208333,9
+excluding_any_chronology_flag,A_timestamp,98059,95097,7793,87304,2962,96.97937,8.1947906,8.1947906,11.202874,1283
+excluding_any_chronology_flag,B_calendar,98059,95097,6510,88587,2962,96.97937,6.8456418,6.8456418,13.607834,1283
+within_cohort_same_calendar_day,A_timestamp,1292,1292,1292,0,0,100,100,0,,1292
+within_cohort_same_calendar_day,B_calendar,1292,1292,0,1292,0,100,0,0,,1292

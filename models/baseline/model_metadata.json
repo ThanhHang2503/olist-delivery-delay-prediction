@@ -1,0 +1,75 @@
+{
+  "algorithm": "baseline",
+  "calibration": false,
+  "class_counts": [
+    60042,
+    4387
+  ],
+  "class_prior": [
+    0.9319095438389545,
+    0.06809045616104549
+  ],
+  "class_weight": null,
+  "classes": [
+    0,
+    1
+  ],
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "cv": "not_applicable",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "estimator": "sklearn.dummy.DummyClassifier",
+  "experiment_id": "EXP-01",
+  "feature_contract": {
+    "input_uses_order_id_timestamp_or_target": false,
+    "research_features": [],
+    "technical_input": "one all-zero uint8 column"
+  },
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "feature_set": "shared",
+  "fit_partition": "effective_train",
+  "fit_samples": 64429,
+  "hyperparameters": {
+    "strategy": "prior"
+  },
+  "library_versions": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.5.2",
+    "kiwisolver": "1.5.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "model_id": "BASELINE",
+  "model_sha256": "5545fd94c53045117984d2e6532b8034bf443c04859ea20beaea5208d17a556d",
+  "model_size_bytes": 418,
+  "positive_label": 1,
+  "preprocessing": {
+    "status": "not_applicable"
+  },
+  "python": "3.12.10",
+  "refit": false,
+  "scoring_partition": "effective_validation",
+  "seed": 42,
+  "shared_by": [
+    "A",
+    "B"
+  ],
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "APPROVED",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "threshold_sha256": "885e420dc22bc42bbd3e68cbe0e9b7b7a5bf52f916fea9cf183fccfc45ef78f0"
+}

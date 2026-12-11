@@ -1,0 +1,35 @@
+{
+  "task": "TASK 17",
+  "date": "2026-12-11",
+  "status": "PASS",
+  "unittest": {
+    "status": "PASS",
+    "command": ".venv/Scripts/python.exe -X utf8 -B -m unittest discover -s tests -p test_*.py",
+    "passed": 112,
+    "failed": 0,
+    "blocked": 0
+  },
+  "edge": {
+    "status": "PASS",
+    "command": ".venv/Scripts/python.exe -X utf8 -B tests/smoke_streamlit_ui_browser.py --app-url http://127.0.0.1:8501",
+    "viewport": [1440, 1000],
+    "pages": ["Tổng quan", "Phân tích", "Dự báo"],
+    "batch_vi_en_orders": 20,
+    "maximum_exported_score_difference": 0,
+    "evidence_manifest": "../../../results/streamlit_ui/manifest.json"
+  },
+  "isolated_environment": {
+    "status": "PASS",
+    "python": "3.12.10 x64",
+    "lock": "requirements-streamlit.txt",
+    "installation": "PASS",
+    "pip_check": "PASS",
+    "streamlit_unit_tests_passed": 34,
+    "streamlit_health_http": 200
+  },
+  "system_audit": {
+    "status": "PASS",
+    "command": ".venv/Scripts/python.exe -X utf8 -B tests/verify_system.py --output docs/task_reports/task_17/verification.json",
+    "evidence": "verification.json"
+  }
+}

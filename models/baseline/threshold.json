@@ -1,0 +1,26 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "final_test_selection_manifest": false,
+  "max_f1_development": {
+    "candidate_thresholds": [
+      0.06809045616104549,
+      0.5
+    ],
+    "objective": "f1",
+    "selection_partition": "effective_validation",
+    "threshold": 0.06809045616104549,
+    "tie_break": [
+      "higher_precision",
+      "higher_threshold"
+    ]
+  },
+  "model_id": "BASELINE",
+  "model_sha256": "5545fd94c53045117984d2e6532b8034bf443c04859ea20beaea5208d17a556d",
+  "preprocessing_sha256": null,
+  "selection_partition": "locked_baseline_default",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "APPROVED",
+  "threshold": 0.5
+}

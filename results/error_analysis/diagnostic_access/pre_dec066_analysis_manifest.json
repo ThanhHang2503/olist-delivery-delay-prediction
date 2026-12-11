@@ -1,0 +1,201 @@
+{
+  "artifacts": [
+    {
+      "bytes": 82418,
+      "file": "results/error_analysis/figures/01_monthly_error.png",
+      "sha256": "ca64eae8161c3fe77b9ef7ea6c65b2f04758dcb8cbe8e2a060a2f4ddc507996f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 47840,
+      "file": "results/error_analysis/figures/02_train_binned_drift.png",
+      "sha256": "1a6ba397003f5652cded396af73ceb0000ed2fbb7a4d727ba36bfe7c6b8d0607",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 52737,
+      "file": "results/error_analysis/figures/03_score_separation.png",
+      "sha256": "bf3efec656d2e904319c9185e6d885dd5af545bdc41b30519f13ac7a1b24a0a0",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 593,
+      "file": "results/error_analysis/tables/availability_scope.csv",
+      "sha256": "bef0193904b162bce93469f85813d022f17854ef73664c5d71d423dba563ef7d",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 26502,
+      "file": "results/error_analysis/tables/development_subgroup_metrics.csv",
+      "sha256": "9300252bbd7496ecd425758bede5c55c78b24caa78fc53cfb326d17d978e05a4",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 165,
+      "file": "results/error_analysis/tables/error_overlap.csv",
+      "sha256": "c422aef2a2b383ccfea5e4a386131de2462b0ff4f131688791c3e5a486ea075e",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 6947,
+      "file": "results/error_analysis/tables/feature_bin_distribution.csv",
+      "sha256": "2a2e252cd6e1951a7edb8dfc94b91590c14982847bfee7b33f58c8629ff9b0d0",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1924,
+      "file": "results/error_analysis/tables/feature_drift.csv",
+      "sha256": "a6a9e6fe3a34798724fd265234a09de98ba99d8f9195c25f93d1742d6628608d",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1435,
+      "file": "results/error_analysis/tables/feature_profile.csv",
+      "sha256": "69f45a16d5aa39b393ffd6a8748bca8afa1a937cd6e246f91f377090ce1f5065",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 639,
+      "file": "results/error_analysis/tables/illustrative_errors.csv",
+      "sha256": "37a69e7f400be3dbbf34f2aaca9d9aed620fd961ba42f4ec2c93288be881a568",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 755,
+      "file": "results/error_analysis/tables/official_error_counts.csv",
+      "sha256": "e1d0b2f08f89d26060f6d3581465063305e7736ef87e9953457c469c06408b90",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 13223,
+      "file": "results/error_analysis/tables/relationship_by_bin.csv",
+      "sha256": "713dad24086703d87c8048314aed23107f438315043eb47edba0390b4dc0186a",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1942,
+      "file": "results/error_analysis/tables/relationship_direction.csv",
+      "sha256": "380a78a82a241ec69bebc0c167cb1f7266632fb73cd651388529c2be181daa11",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 690,
+      "file": "results/error_analysis/tables/score_separation.csv",
+      "sha256": "c780d1f9f977faae2b2b81794beebcf82ca8ea71cb65aeebe46b4d094a88ce49",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 15253,
+      "file": "results/error_analysis/tables/test_subgroup_metrics.csv",
+      "sha256": "5a120a23033d88c4c1a2d98919676164296804333fd5726a1ac3a7fa9d13d3cd",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 519,
+      "file": "results/error_analysis/tables/train_bins.csv",
+      "sha256": "e4580ef63a9ed632f3da81996653710bcad8fa9df0fa1ac4479d1f261416ce16",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 59061,
+      "file": "results/sensitivity/figures/01_threshold_development.png",
+      "sha256": "57f564b95f16bb0aa87e0988770665663c989e6b0adb0cd24eb302ba24b81569",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 68026,
+      "file": "results/sensitivity/figures/02_business_cost.png",
+      "sha256": "f952fbe8a432e8e97090a20b01554b174a40cbcbe7ee41ef4bff780171da3530",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1527,
+      "file": "results/sensitivity/tables/business_cost.csv",
+      "sha256": "1baf73e2270855ce4bf226d655474b792ff994599b2bbed6089a4a7356d37ab9",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 35360,
+      "file": "results/sensitivity/tables/class_weight_paired_cv.csv",
+      "sha256": "854717d734e0dabac93133f12d1965698e664363695a7146d3d335dae13c7163",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 10742,
+      "file": "results/sensitivity/tables/class_weight_validation.csv",
+      "sha256": "7b8d76bac7ed913adbedc01d811658b31e300de572195ebdc28ef38bd3f56f32",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2016,
+      "file": "results/sensitivity/tables/development_chronology.csv",
+      "sha256": "5b7c6dee0949a865bbc2cfea0a9d0cbc99231a4fe8dcd1e008c866de1db63945",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 992,
+      "file": "results/sensitivity/tables/development_purge.csv",
+      "sha256": "0b94e3a1a0f819103e749cc37c8c871b99cef069f898b2da3e59924e9e566efc",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1342,
+      "file": "results/sensitivity/tables/hyperparameter_cv_range.csv",
+      "sha256": "4a8164b31c91c3911a5e82e2d146ea754914003f8b80d4e2cd1d6802af2ba2ce",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 12434,
+      "file": "results/sensitivity/tables/hyperparameter_matched_cv.csv",
+      "sha256": "7b59726537697c4cb32e7070f2353dfa9fa1c1c8ed8a82190c8370567841dd4d",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 3309,
+      "file": "results/sensitivity/tables/label_delay_fixed_scores.csv",
+      "sha256": "6a5645e0e6b503cdd11131de7119a3188760a45b1446d3e31d892f2526e918bb",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 629,
+      "file": "results/sensitivity/tables/label_delay_membership.csv",
+      "sha256": "77e84bff61ccc0cdac2a4dcb0872d449428fdabe1bcc9c91eff8bb5c00ceaa53",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 5027,
+      "file": "results/sensitivity/tables/threshold_development.csv",
+      "sha256": "4c5b05075b8ca8f6a9d6942ed0be6e5244d15dead22816f11e083ebdb6411fff",
+      "visibility": "aggregate"
+    }
+  ],
+  "blocked": {
+    "EA-02": [
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "EA-03": [
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "EA-04": [
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ]
+  },
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "status": "BLOCKED",
+  "task": "TASK 12",
+  "test_access": "EVALUATED_LOCKED",
+  "test_sources": "Saved EXP-10 predictions and cohort only"
+}

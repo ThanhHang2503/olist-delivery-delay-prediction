@@ -1,0 +1,5 @@
+scope,orders,all_pairs_usable,partly_usable_pairs,no_usable_pair,customer_geo_missing,no_seller_geo_available,at_least_one_seller_geo_missing,distinct_seller_order_pairs,usable_seller_order_pairs
+all,96470,95342,20,1108,337,773,793,97811,96677
+single_seller,95195,94093,0,1102,331,773,773,95195,94093
+multiple_sellers,1275,1249,20,6,6,0,20,2616,2584
+no_seller,0,0,0,0,0,0,0,0,0

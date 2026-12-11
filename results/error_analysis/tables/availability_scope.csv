@@ -1,0 +1,8 @@
+feature,effective_train,effective_validation,test,test_reason
+purchase_hour,AVAILABLE,AVAILABLE,DERIVED_FROM_SAVED_TIMESTAMP,separate EXP-10 timestamp
+is_weekend_order,AVAILABLE,AVAILABLE,DERIVED_FROM_SAVED_TIMESTAMP,separate EXP-10 timestamp
+seller_customer_distance_km,AVAILABLE,AVAILABLE,BLOCKED,absent from saved cohort
+freight_value,AVAILABLE,AVAILABLE,BLOCKED,absent from saved cohort
+item_count,AVAILABLE,AVAILABLE,BLOCKED,absent from saved cohort
+order_weight_g,AVAILABLE,AVAILABLE,BLOCKED,absent from saved cohort
+order_volume_cm3,AVAILABLE,AVAILABLE,BLOCKED,absent from saved cohort

@@ -1,0 +1,7 @@
+status,margin,metric_mode,representatives,best_a_candidate,best_a_criterion,main_b_candidate,main_b_criterion,ap_leader_a
+DRAFT,0.002,default_0_5,LR-A-balanced|DT-A-balanced|RF-A-balanced|LGBM-A-balanced|LR-B-balanced|DT-B-balanced|RF-B-none|LGBM-B-balanced,DT-A-balanced,cv_ap_std,LR-B-balanced,only_candidate_in_near_tie,LGBM-A-balanced
+DRAFT,0.002,max_f1_validation,LR-A-before|DT-A-before|RF-A-balanced|LGBM-A-balanced|LR-B-before|DT-B-balanced|RF-B-none|LGBM-B-balanced,LR-A-before,f1,LR-B-before,only_candidate_in_near_tie,LGBM-A-balanced
+DRAFT,0.005,default_0_5,LR-A-balanced|DT-A-balanced|RF-A-balanced|LGBM-A-balanced|LR-B-balanced|DT-B-balanced|RF-B-none|LGBM-B-balanced,DT-A-balanced,cv_ap_std,LGBM-B-balanced,cv_ap_std,LGBM-A-balanced
+DRAFT,0.005,max_f1_validation,LR-A-before|DT-A-before|RF-A-balanced|LGBM-A-balanced|LR-B-before|DT-B-balanced|RF-B-none|LGBM-B-balanced,LR-A-before,f1,LR-B-before,only_candidate_in_near_tie,LGBM-A-balanced
+DRAFT,0.01,default_0_5,LR-A-balanced|DT-A-balanced|RF-A-balanced|LGBM-A-balanced|LR-B-balanced|DT-B-balanced|RF-B-none|LGBM-B-balanced,DT-A-balanced,cv_ap_std,RF-B-none,cv_ap_std,LGBM-A-balanced
+DRAFT,0.01,max_f1_validation,LR-A-before|DT-A-before|RF-A-balanced|LGBM-A-balanced|LR-B-before|DT-B-balanced|RF-B-none|LGBM-B-balanced,LR-A-before,f1,LR-B-before,f1,LGBM-A-balanced

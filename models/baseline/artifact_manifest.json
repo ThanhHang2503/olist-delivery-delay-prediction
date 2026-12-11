@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "metadata": {
+      "bytes": 2306,
+      "file": "model_metadata.json",
+      "sha256": "180831d82c43c00dfb9ca7114ac17082cbe0e5acb8acbdc5687fd4dd003ff495"
+    },
+    "model": {
+      "bytes": 418,
+      "file": "baseline.joblib",
+      "sha256": "5545fd94c53045117984d2e6532b8034bf443c04859ea20beaea5208d17a556d"
+    },
+    "preprocessing": {
+      "status": "not_applicable"
+    },
+    "threshold": {
+      "bytes": 903,
+      "file": "threshold.json",
+      "sha256": "885e420dc22bc42bbd3e68cbe0e9b7b7a5bf52f916fea9cf183fccfc45ef78f0"
+    }
+  },
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "experiment_id": "EXP-01",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "final_test_selection_manifest": false,
+  "model_id": "BASELINE",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "APPROVED",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67"
+}

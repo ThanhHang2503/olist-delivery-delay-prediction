@@ -1,0 +1,8 @@
+{
+  "elapsed_worker_seconds": 7.434856100007892,
+  "error": "",
+  "model_id": "LGBM-A",
+  "output": "LGBM-A: AP=0.045450383328 fit=0.160s",
+  "peak_rss_bytes": 6774784,
+  "status": "SUCCESS"
+}

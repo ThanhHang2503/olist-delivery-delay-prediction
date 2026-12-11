@@ -1,0 +1,8 @@
+{
+  "elapsed_worker_seconds": 5.224037100037094,
+  "error": "",
+  "model_id": "DT-A",
+  "output": "DT-A: AP=0.045447752202 fit=0.016s",
+  "peak_rss_bytes": 6770688,
+  "status": "SUCCESS"
+}

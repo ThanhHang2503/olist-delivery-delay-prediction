@@ -1,0 +1,488 @@
+{
+  "W16": "RESOLVED",
+  "analysis_insights": {
+    "analysis_scopes": [
+      "overview",
+      "selected_bar"
+    ],
+    "desktop_browser": "Edge 1440x1000",
+    "engine": "Python rules on verified aggregates",
+    "group_bins": {
+      "closed": "right",
+      "overrides": {
+        "freight_value": [
+          14,
+          17,
+          24
+        ],
+        "order_volume_cm3": [
+          3000,
+          7700,
+          20000
+        ],
+        "order_weight_g": [
+          300,
+          800,
+          2100
+        ],
+        "seller_customer_distance_km": [
+          200,
+          450,
+          800
+        ]
+      },
+      "source": "results/error_analysis/tables/train_bins.csv"
+    },
+    "group_combinations": 28,
+    "group_rate_comparison": {
+      "empty_reference": "no orders",
+      "overview": "above-average and at-or-below-average forecast groups with at least 30 orders versus full cohort",
+      "paired_selection_rows": 4,
+      "rate_denominator": "flagged orders / total orders within each comparison",
+      "selected_cell_excluded_from_peer_slices": true,
+      "single_selection_rows": 3,
+      "visualization": "restored single-series and grouped columns with compact horizontal comparison bars",
+      "weighted_forecast_reference": {
+        "flagged": 1722,
+        "total": 12541
+      }
+    },
+    "model_topic_charts": {
+      "ablation": {
+        "metric": "AP change versus full Set B",
+        "scope": "effective_validation"
+      },
+      "confusion_matrix": {
+        "FN": 524,
+        "FP": 2186,
+        "TN": 11665,
+        "TP": 96,
+        "scope": "test"
+      },
+      "monthly_performance": {
+        "metrics": [
+          "AP",
+          "recall"
+        ],
+        "scope": "test"
+      },
+      "permutation_importance": {
+        "interval": "mean AP decrease ± one standard deviation",
+        "scope": "effective_validation"
+      },
+      "threshold_sensitivity": {
+        "metrics": [
+          "F1",
+          "recall"
+        ],
+        "scope": "effective_validation"
+      },
+      "what_if": {
+        "metric": "median score change, P10–P90",
+        "scope": "effective_validation"
+      }
+    },
+    "model_topics": 6,
+    "selected_bar_dims_others": true,
+    "status": "PASS",
+    "suppress_action_on_groups_under_30": true
+  },
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "artifacts": [
+    {
+      "bytes": 40011,
+      "file": "streamlit_ui.py",
+      "sha256": "9feb0ddb42ae1b19a35caa8840ea5ab6eb4f07004841eab7408fbce10ed33eba",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 191,
+      "file": ".streamlit/config.toml",
+      "sha256": "a5755232998da6da1b2c0f2e4dc304931a90f55e362c2c2fa973d9b17d1dea5c",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 10445,
+      "file": "src/streamlit_core/ui_data.py",
+      "sha256": "9ebdeb92f96790b4423325fc0ed18f11071c8882a4235ead91827f87d9f14209",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 10672,
+      "file": "src/experimental_design/build_streamlit_ui_data.py",
+      "sha256": "889bded12088918ddbea38d433d4bb252b7c718587f92b5833b79d49f725c3f2",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 26590,
+      "file": "tests/test_streamlit_ui.py",
+      "sha256": "e577af23142a13017faa54f51629b2cc419cf10918746307f4741fe20f360312",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 33333,
+      "file": "tests/smoke_streamlit_ui_browser.py",
+      "sha256": "9f965732759fb99313f076df89d52ba7747763df3e5063dee74ea0d813c3df95",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 937,
+      "file": "docs/task_reports/task_15/approval.json",
+      "sha256": "f5180a07e12d811f16270b80e3d875dea4c3684ee8dde88ce7eb09d73266a973",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 18105,
+      "file": "docs/task_reports/task_16/TASK_16_REPORT.md",
+      "sha256": "ab30199b7d9ebcd65df1c075c0b5ffba3ad8f121f5ca5423f7e60e7a16c84c4d",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 9741,
+      "file": "results/streamlit_ui/verification.json",
+      "sha256": "3c9aeb903420c747a17a2fb74cd0f73b83e56c6ac454007a7da4a4622eb83977",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 5887,
+      "file": "results/streamlit_ui/data_manifest.json",
+      "sha256": "b522a23dd2ebadae366a739eb4cb0e9853859ecb3b6f315584e103929e2be022",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 57695,
+      "file": "results/streamlit_ui/development_groups.csv",
+      "sha256": "89fca968b6b216c877713571c559b4b74dfa1bbae83b422fbd0a71b9698e2b79",
+      "usage": "historical",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2759147,
+      "file": "results/streamlit_ui/private/effective_train_features.csv",
+      "sha256": "65aa9c87c05b29a61695e0702e30e7635402ca11bc83ef65100fe12fbfa79f43",
+      "visibility": "local"
+    },
+    {
+      "bytes": 232,
+      "file": "examples/prediction_input_vi.csv",
+      "sha256": "95fd07b464d7d1cd54afe66e48d891858fb43282ac87cdf800365582893d98aa",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 9413,
+      "file": "src/streamlit_core/ui_locale.py",
+      "sha256": "9a735e550467c3709dd247948f887012c99cd9e967f471e56987272a75513ad5",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 230164,
+      "file": "results/streamlit_ui/screenshots/01_tong_quan.png",
+      "sha256": "b1b62a48e72bd4c7bb6d4ab2e33b7113ff02e78004bb6245be3480ffbb495181",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 237567,
+      "file": "results/streamlit_ui/screenshots/02_tong_quan_chi_tiet.png",
+      "sha256": "614e6a225c3844b8ef3ed57ad62c1d0d6a077087e2de2edeb0cd36fbd94d5afd",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 124076,
+      "file": "results/streamlit_ui/screenshots/03_phan_tich_du_lieu.png",
+      "sha256": "18b25c25bab8948ea64ec827fb5ccf6bb29fd28feb67a7177f81228de29d09ce",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 117111,
+      "file": "results/streamlit_ui/screenshots/04_phan_tich_nhom.png",
+      "sha256": "34aca7427463e0fa14bc6e9663d27728561ca61f118846daa1f739de0ead9156",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 136698,
+      "file": "results/streamlit_ui/screenshots/04b_phan_tich_ket_hop.png",
+      "sha256": "28afbfd39c8fc43844000267502b02f0723f01a061ed29620b512562ed310a79",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 96752,
+      "file": "results/streamlit_ui/screenshots/05_phan_tich_mo_hinh.png",
+      "sha256": "bc17eb16a4907bb2ad39d9aaa545170fa42c80af89178d022987f58f88a9e23e",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 115546,
+      "file": "results/streamlit_ui/screenshots/05b_hieu_suat_theo_thang.png",
+      "sha256": "40863b0d90a732fe4f697286d0a60807eabafe6cd7930b7aa21d3ba70482fd53",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 59143,
+      "file": "results/streamlit_ui/screenshots/06_du_bao_random.png",
+      "sha256": "7313eb4bf0fe62ab7f6126f97715f18ca2d959090d22e3301fe0740d2cb155b4",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 124129,
+      "file": "results/streamlit_ui/screenshots/07_du_bao_mot_don.png",
+      "sha256": "f9db075967a0037dda008982b3febca21de758c635e09d18ecb4135daf5d8c7e",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 52436,
+      "file": "results/streamlit_ui/screenshots/07b_du_bao_chon_tep.png",
+      "sha256": "4a49ab2414d485d93fa286f094be1c1b919e602e6c021084fa6f1a11814cae05",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 111208,
+      "file": "results/streamlit_ui/screenshots/08_du_bao_csv.png",
+      "sha256": "f87e60dfb0a94883e96b61b0f8231d7bf52f426679e0acb167500d9834603373",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 140461,
+      "file": "results/streamlit_ui/screenshots/09_giai_thich_dong_csv.png",
+      "sha256": "d6b41f98e54a4f44e5304e843543589d2f0e89d45cee11970f7a7d82bebd15ff",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1280,
+      "file": "examples/du_bao_mau_vi.csv",
+      "sha256": "f2bd1698b37a61d481d511d98e02151d625c60999d183419ae6b3a8e5c2dc5d3",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1246,
+      "file": "examples/prediction_sample_en.csv",
+      "sha256": "bc93deeaebd24cf7d9c2de1a011570d65974d24b95e528612897fcbfd264ed90",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 111154,
+      "file": "results/streamlit_ui/screenshots/08b_du_bao_csv_tieng_anh.png",
+      "sha256": "67d868f9575d5eef2b8f3469b49d38f19af72865894ebd9aa477a30403816202",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 137846,
+      "file": "results/streamlit_ui/screenshots/07c_du_bao_co_nguy_co.png",
+      "sha256": "46bd650ce0f16067bcce9dbd7c2c98ab092f2b1281b88bda3d50ee547b94870a",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 17095,
+      "file": "src/streamlit_core/ui_insights.py",
+      "sha256": "2800f5649f86c5d16fa1c351c297a2148b65bcc0c9e946609be538fa80d3a3f2",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 138817,
+      "file": "results/streamlit_ui/screenshots/04c_phan_tich_ket_hop_da_chon.png",
+      "sha256": "24e1c4f052b9d0a8bdf40ac47c4d260690db3330133b8be3dddfd772063cb372",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 96056,
+      "file": "results/streamlit_ui/validation_model_groups.csv",
+      "sha256": "b05f26cbe905f1c4101678aaa8432b2cc3a6926ba2f46cd4aa541be3e4ae6e0b",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 106434,
+      "file": "results/streamlit_ui/screenshots/05c_tam_quan_trong.png",
+      "sha256": "89da9381c69e4da974bff9f3b6cc8b3578bdf177cdba19a383a5395422a056ce",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 102041,
+      "file": "results/streamlit_ui/screenshots/05d_ablation.png",
+      "sha256": "08b7641d53d2e1c65af5b92a87e9d7c6e3963d5cb58671139f0bf031284395bc",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 126695,
+      "file": "results/streamlit_ui/screenshots/05e_what_if.png",
+      "sha256": "7585a364998a269877bd59b6a9ef5c7c082d27f501051e424175c2c6d5da1f9e",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 118512,
+      "file": "results/streamlit_ui/screenshots/05f_do_nhay_nguong.png",
+      "sha256": "4cfdfb8a869cfad9ad77e17fa188fc0fc0ea0c65d7855834c991fa372f127211",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 230250,
+      "file": "results/streamlit_ui/screenshots/01b_tong_quan_thu_gon.png",
+      "sha256": "6e6661f00d9855e24f2355f4f58cf1375a3b60a19b2c554d9153f4138e762b5f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 13076,
+      "file": "assets/olist_dashboard.html",
+      "sha256": "ae844cb574f1a639362c0ca087cf974012aa00664ecf7bc46da1546b27f47d30",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 6195,
+      "file": "src/streamlit_core/ui_explanation.py",
+      "sha256": "47fbaee6098217a104190edce254883a2eac4759da96caea4979bf21c966ef67",
+      "visibility": "aggregate"
+    }
+  ],
+  "batch_csv": {
+    "decimal_separators": [
+      "comma",
+      "dot"
+    ],
+    "delimiters": [
+      "comma",
+      "semicolon",
+      "tab",
+      "pipe"
+    ],
+    "export_encoding": "UTF-8 BOM",
+    "export_language": "Vietnamese",
+    "input_language": [
+      "Vietnamese",
+      "English"
+    ],
+    "matched_alerts": 20,
+    "matched_rows": 20,
+    "max_observed_score_difference": 0,
+    "rows_per_template": 20,
+    "status": "PASS",
+    "template_source": "Same 20 Effective Train samples with observed dates and times matched by the seven inputs",
+    "templates": [
+      "examples/du_bao_mau_vi.csv",
+      "examples/prediction_sample_en.csv"
+    ],
+    "verified_in": "Edge localhost"
+  },
+  "core_manifest_sha256": "f1311966c08403ded5e1f7771b9b6dac49ceaa105bc0c11d8745434c710b9dd1",
+  "dashboard_review": {
+    "active_navigation_checked_on": 3,
+    "brand": "Olist Analytics",
+    "final_ui_review": {
+      "browser_full_workflow": "PASS",
+      "csv_max_score_difference": 0,
+      "csv_template_matching_rows": 20,
+      "desktop_viewport": [
+        1440,
+        1000
+      ],
+      "pages": 3,
+      "python_tests": 31,
+      "stylesheet": "assets/olist_dashboard.html",
+      "theme": "forest green, light surfaces and clay accents"
+    },
+    "mode_controls": "segmented",
+    "navigation": "fixed left sidebar with three page icons and active-page state",
+    "overview_feature_set_explanation": {
+      "A": 2,
+      "B": 7
+    },
+    "overview_intro": "research task, objective and Olist Kaggle Version 2 data source",
+    "overview_kpis": {
+      "algorithms": 4,
+      "input_features": 7,
+      "main_algorithm": "Logistic Regression",
+      "study_orders": 96470
+    },
+    "prediction_explanation": {
+      "batch_selection": "direct single-row selection or numeric row input",
+      "directions": {
+        "decrease": "green",
+        "increase": "red-orange"
+      },
+      "follow_up": {
+        "clear": "routine progress tracking",
+        "flagged": "action based on strongest observed prominent positive factor",
+        "imputed_positive": "confirm the missing original value",
+        "no_prominent_positive": "review current process and handover"
+      },
+      "imputation": "explicitly label fitted medians in original units",
+      "max_feature_count_per_direction": 2,
+      "source": "locked Logistic Regression log-odds and original risk score"
+    },
+    "prediction_input_policy": {
+      "imputation": "existing fitted pipeline median",
+      "maximum_missing_physical_per_order": 2,
+      "required": [
+        "purchase_date",
+        "purchase_hour"
+      ],
+      "result_invalidation": "form edits, new random data, or changed CSV",
+      "warning": "missing feature names and supplied count per order"
+    },
+    "prediction_layout": "single mode selector row, no scope panel in single or batch view",
+    "prediction_outcomes": {
+      "bilingual_batch_rows_checked": 20,
+      "preview_score_rounding_independent": true,
+      "single_browser_cases": [
+        "Không giao trễ",
+        "Có nguy cơ giao trễ"
+      ],
+      "source": "flagged_at_official_threshold",
+      "table_and_csv_column": "Kết quả dự báo"
+    },
+    "sidebar_default": "expanded",
+    "sidebar_toggle": "verified that collapsing widens the chart and expanding restores layout",
+    "status": "PASS"
+  },
+  "decision": "DEC-070",
+  "diagnostic_access": "CLOSED",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "entrypoint": "streamlit_ui.py",
+  "final_decision": "DEC-071",
+  "localization": {
+    "csv_export": {
+      "decimal": ",",
+      "delimiter": ";",
+      "encoding": "UTF-8 BOM"
+    },
+    "date": "DD/MM/YYYY",
+    "input_support": [
+      "Vietnamese",
+      "legacy English"
+    ],
+    "language": "vi",
+    "localized_pages": 3,
+    "same_scores_and_flags": true,
+    "time": "HH:MM (24h)"
+  },
+  "pages": [
+    "Tổng quan",
+    "Phân tích và nhận xét",
+    "Dự báo"
+  ],
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "selection": "LOCKED",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "source_audit": {
+    "analysis": {
+      "candidate": "LR-B-before",
+      "flagged": 1722,
+      "group_input": "fitted_imputation_in_original_units",
+      "kind": "archived_validation_predictions",
+      "mean_score": 0.06663099756796745,
+      "model_sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+      "preprocessing_sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+      "sha256": "1e7b91a16d7d393a52f0208b031b3b9e7f9fd895f6f2ffbb211a91efd1df193e",
+      "source_manifest_sha256": "c5e1f1a79e16846e6134f555aa4f57d9c01fe622dede93d95fe656b4b123d9c2",
+      "threshold": 0.07923154557075505,
+      "true_positive": 176
+    },
+    "group_rows": 687,
+    "overview": "verified archived experiment and runtime aggregates",
+    "prediction": "locked Streamlit Core predictor",
+    "validation_late": 537,
+    "validation_orders": 12541
+  },
+  "status": "CLOSED_LOCAL",
+  "task": "TASK 16",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "test_status": "EVALUATED_LOCKED",
+  "threshold": 0.07923154557075505
+}

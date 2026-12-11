@@ -1,0 +1,4 @@
+purchase_hour,is_weekend_order,seller_customer_distance_km,freight_value,item_count,order_weight_g,order_volume_cm3
+14,0,420.5,18.40,2,950,6800
+10,1,,23.70,1,380,3900
+19,0,1200,29.10,,,

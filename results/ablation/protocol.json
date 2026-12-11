@@ -1,0 +1,143 @@
+{
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "approval": "2026-12-10 TASK 13 student instruction",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "configurations": {
+    "AB-01": [
+      "purchase_hour",
+      "is_weekend_order",
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "AB-02": [
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "AB-03": [
+      "purchase_hour",
+      "is_weekend_order",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "AB-04": [
+      "purchase_hour",
+      "is_weekend_order",
+      "seller_customer_distance_km",
+      "freight_value"
+    ],
+    "AB-05": [
+      "purchase_hour",
+      "is_weekend_order"
+    ]
+  },
+  "decisions": [
+    "DEC-058",
+    "DEC-067"
+  ],
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "groups": {
+    "product": [
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "time": [
+      "purchase_hour",
+      "is_weekend_order"
+    ],
+    "transport": [
+      "seller_customer_distance_km",
+      "freight_value"
+    ]
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "phase": "development_only",
+  "preprocessing": {
+    "imputation": "median",
+    "scale": [
+      "purchase_hour",
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ]
+  },
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "seed": 42,
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "threshold_policies": [
+    "0.5",
+    "max_f1_development"
+  ],
+  "train_rows": 64429,
+  "validation_rows": 12541,
+  "what_if": {
+    "basket_match": "observed item count/weight/volume/freight tuple; distance within max(5 km, 10%)",
+    "bounds": "Train complete cases P01\u2013P99",
+    "calendar": "9h/19h same date or Monday/Saturday in same week; observed hour/weekend pairs",
+    "min_change": {
+      "freight_value": 1.0,
+      "item_count": 1.0,
+      "seller_customer_distance_km": 25.0
+    },
+    "relative_distance_match": 0.1,
+    "scenarios": {
+      "basket_and_freight": [
+        "item_count",
+        "order_weight_g",
+        "order_volume_cm3",
+        "freight_value"
+      ],
+      "distance": [
+        "seller_customer_distance_km"
+      ],
+      "freight": [
+        "freight_value"
+      ],
+      "hour": [
+        "purchase_hour"
+      ],
+      "transport": [
+        "seller_customer_distance_km",
+        "freight_value"
+      ],
+      "weekday_weekend": [
+        "is_weekend_order"
+      ]
+    },
+    "single_distance_match": "exact observed freight plus same item count and weight/volume quartiles",
+    "single_freight_match": "observed distance within max(5 km, 10%); same cart context",
+    "transport_context": "same item count and weight/volume quartiles",
+    "validation_anchor_limit": 400
+  }
+}

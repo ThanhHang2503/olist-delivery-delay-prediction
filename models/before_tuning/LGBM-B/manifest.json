@@ -1,0 +1,138 @@
+{
+  "algorithm": "lightgbm",
+  "artifacts": {
+    "metrics": {
+      "bytes": 639,
+      "file": "metrics.csv",
+      "sha256": "e85570d473cc16b760069e635993183e7f4ee886fd031177e16d67a26636ad2d",
+      "visibility": "aggregate"
+    },
+    "model": {
+      "bytes": 150198,
+      "file": "model.joblib",
+      "sha256": "1391a37114d774dd03513f0ea2926fcd2e57c7d1b97558d9b9fb9b75e40d8f0b",
+      "visibility": "local"
+    },
+    "pr_curve": {
+      "bytes": 710925,
+      "file": "pr_curve.csv",
+      "sha256": "c4583ea8d336126bf8a889b1114a31de6b44974023f6f3ca5f10f21f4b7cb416",
+      "visibility": "aggregate"
+    },
+    "predictions": {
+      "bytes": 741033,
+      "file": "validation_predictions.csv",
+      "sha256": "5ff298d32ab5c67c52cab08c756bd724bd0f195dd2ae0be053de5d844ec8cb58",
+      "visibility": "local"
+    },
+    "preprocessing": {
+      "bytes": 825,
+      "file": "preprocessing.joblib",
+      "sha256": "d7570787ddb450599665635270219cc7cac76ce7f236501eceaa478ec7525cca",
+      "visibility": "local"
+    },
+    "roc_curve": {
+      "bytes": 101575,
+      "file": "roc_curve.csv",
+      "sha256": "52ee7476d7f9b24bdacd10d3e7abf5ca7e17b6c7447ce249cc5e77aa3cbaec9b",
+      "visibility": "aggregate"
+    },
+    "threshold": {
+      "bytes": 673,
+      "file": "threshold.json",
+      "sha256": "70aab80b9b2eea641728f16d51560df8c0b50b0912bb2adeb0de6181b6a8614f",
+      "visibility": "aggregate"
+    }
+  },
+  "class_order": [
+    0,
+    1
+  ],
+  "class_weight": null,
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "experiment_id": "EXP-02",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "feature_set": "B",
+  "features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "fit_count": 1,
+  "fit_partition": "effective_train",
+  "fit_rows": 64429,
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "deterministic": true,
+    "force_col_wise": true,
+    "importance_type": "split",
+    "learning_rate": 0.1,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "num_leaves": 31,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "verbosity": -1
+  },
+  "interpretation": "conditional_snapshot_research",
+  "library_versions": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.5.2",
+    "kiwisolver": "1.5.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "model_id": "LGBM-B",
+  "preprocessing_contract": {
+    "comparison_imputation": "median",
+    "imputation": "native",
+    "scale": []
+  },
+  "python": "3.12.10",
+  "seed": 42,
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "BEFORE_TUNING",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "transformed_features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "validation_partition": "effective_validation",
+  "validation_rows": 12541
+}

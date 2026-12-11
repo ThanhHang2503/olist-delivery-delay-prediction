@@ -1,0 +1,128 @@
+{
+  "algorithm": "decision_tree",
+  "artifacts": {
+    "metrics": {
+      "bytes": 674,
+      "file": "metrics.csv",
+      "sha256": "1da6b28605509fd7a4d313ddcdc4c5854b64041da0f53b67944d39350a0bb849",
+      "visibility": "aggregate"
+    },
+    "model": {
+      "bytes": 187682,
+      "file": "model.joblib",
+      "sha256": "82c8034b97474c282aa4671cb4c1b06ea8b86b8c14e08bfbc8c4a4354cc64b84",
+      "visibility": "local"
+    },
+    "pr_curve": {
+      "bytes": 153,
+      "file": "pr_curve.csv",
+      "sha256": "54a92adb4c0d3615f6fc72aa6d74d98484c2d36b8ee688a8e4051ed537bf2066",
+      "visibility": "aggregate"
+    },
+    "predictions": {
+      "bytes": 539341,
+      "file": "validation_predictions.csv",
+      "sha256": "4bef412bfe52c57bd3820c1fbacae4d614af8bbf8ce81ca3d40c8f124922a883",
+      "visibility": "local"
+    },
+    "preprocessing": {
+      "bytes": 905,
+      "file": "preprocessing.joblib",
+      "sha256": "3e0d48e98f97095bcd449360b0909b957b34310ff51551286b14c02a739c0ea6",
+      "visibility": "local"
+    },
+    "roc_curve": {
+      "bytes": 129,
+      "file": "roc_curve.csv",
+      "sha256": "6379ba263798cfb8e1dcc5ec658f58154735b70caa8e1278052ab22ff06c11dd",
+      "visibility": "aggregate"
+    },
+    "threshold": {
+      "bytes": 655,
+      "file": "threshold.json",
+      "sha256": "a84a04bec66d37c421498f7b34a845e527c3f2c9d9aca4e7316e1dd13c256b59",
+      "visibility": "aggregate"
+    }
+  },
+  "class_order": [
+    0,
+    1
+  ],
+  "class_weight": null,
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "experiment_id": "EXP-02",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "feature_set": "B",
+  "features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "fit_count": 1,
+  "fit_partition": "effective_train",
+  "fit_rows": 64429,
+  "hyperparameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  },
+  "interpretation": "conditional_snapshot_research",
+  "library_versions": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.5.2",
+    "kiwisolver": "1.5.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "model_id": "DT-B",
+  "preprocessing_contract": {
+    "imputation": "median",
+    "scale": []
+  },
+  "python": "3.12.10",
+  "seed": 42,
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "BEFORE_TUNING",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "transformed_features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "validation_partition": "effective_validation",
+  "validation_rows": 12541
+}

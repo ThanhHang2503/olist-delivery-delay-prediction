@@ -1,0 +1,33 @@
+{
+  "approval": "2026-12-10 TASK 11 instruction: one official EXP-10 Final Test session",
+  "authorized_sessions": 1,
+  "closure_cleanup": {
+    "bytes_freed": 0,
+    "files_removed": 0
+  },
+  "configuration_ids": [
+    "BASELINE",
+    "LR-A",
+    "DT-A",
+    "RF-A",
+    "LGBM-A",
+    "LR-B",
+    "DT-B",
+    "RF-B",
+    "LGBM-B"
+  ],
+  "date": "2026-12-10",
+  "decision": "DEC-059",
+  "evidence_reused": {
+    "near_tie_scenarios": 6,
+    "task10_manifest_checks": 3,
+    "task10_review_checks": 26
+  },
+  "scope": "one_final_evaluation_after_approved_release",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "task10_approval": "2026-12-10 TASK 11 instruction section 1: TASK 10 APPROVED and CLOSED_LOCAL",
+  "task10_status": "CLOSED_LOCAL",
+  "test_membership_sha256": "900762d2546eb2d35b80409879b7251966f19a841a1624e4cff6868580efd564",
+  "test_orders": 14471
+}

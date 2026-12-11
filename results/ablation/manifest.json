@@ -1,0 +1,135 @@
+{
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "artifacts": [
+    {
+      "bytes": 1595,
+      "file": "results/ablation/artifacts/AB-02.joblib",
+      "sha256": "477ec50032b6360ece0ac7ea8448b513926f0914b7634291d137ebf9bc1098fa",
+      "visibility": "local"
+    },
+    {
+      "bytes": 1646,
+      "file": "results/ablation/artifacts/AB-03.joblib",
+      "sha256": "6657406d8bf426f180c46697fbbbc327a46a98cbe38a8ff2817a5b0f6e24bfca",
+      "visibility": "local"
+    },
+    {
+      "bytes": 1609,
+      "file": "results/ablation/artifacts/AB-04.joblib",
+      "sha256": "cab46d39573b092f9ff356d253252485208145270156b6fef62a7168154f7dfd",
+      "visibility": "local"
+    },
+    {
+      "bytes": 6243,
+      "file": "results/ablation/experiment_log.json",
+      "sha256": "737fc32af228c0647324ef089f75d45ce4534d0eb1eccf69acdb9e64c92e5fe7",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 34690,
+      "file": "results/ablation/figures/delta_ap.png",
+      "sha256": "33aff98036746403fc85b51f5fec20a0ac6991e50215239d58d14339be9ca2e3",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 51737,
+      "file": "results/ablation/figures/what_if_score_changes.png",
+      "sha256": "2dfc88f1b28586e6dfb8c25ad748e1377144f9663131f5cd1bd0d73136a3e0b4",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 690243,
+      "file": "results/ablation/private/AB-01_validation_scores.csv",
+      "sha256": "d68c46baa55d076ba2244c974c3361ca1dafb87abfc7194beebc6f1fa1c86967",
+      "visibility": "local"
+    },
+    {
+      "bytes": 690371,
+      "file": "results/ablation/private/AB-02_validation_scores.csv",
+      "sha256": "2260b0fdf3816955e305640553a9a99d4629f1c68bd67e2dd5445ecd1b363be4",
+      "visibility": "local"
+    },
+    {
+      "bytes": 688544,
+      "file": "results/ablation/private/AB-03_validation_scores.csv",
+      "sha256": "f402c14fb41196f28f5a96be1a269a043e4c1d83f8e60a231347540b4512016c",
+      "visibility": "local"
+    },
+    {
+      "bytes": 690176,
+      "file": "results/ablation/private/AB-04_validation_scores.csv",
+      "sha256": "6b4b175a48482f4e8c3b617f8574df1ed046816732abf1e9af08794472df3836",
+      "visibility": "local"
+    },
+    {
+      "bytes": 688205,
+      "file": "results/ablation/private/AB-05_validation_scores.csv",
+      "sha256": "542919b60263f6f1a411f94b04dfbc61831bf34e51d35cff195b633abe53844a",
+      "visibility": "local"
+    },
+    {
+      "bytes": 585484,
+      "file": "results/ablation/private/what_if_cases.csv",
+      "sha256": "9fb1ba8f082280ddc1e77e8f4d1aca3abb284278e1bd838d4a1daa92ce45c7ff",
+      "visibility": "local"
+    },
+    {
+      "bytes": 4167,
+      "file": "results/ablation/protocol.json",
+      "sha256": "68064601b645806cf6578d0efe33e31e0425f8ffceb4d75450cc673a5eca4ecd",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 272,
+      "file": "results/ablation/tables/delta_ap.csv",
+      "sha256": "f33638b7d9193c568d083c5218c21b07bbbeb9d180c2434ddb31478226f4b5c0",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2292,
+      "file": "results/ablation/tables/metrics.csv",
+      "sha256": "cd171e16869b0cd6f5bf7c0b609232ba6f242ea10615738027246fb9eca3f929",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1469,
+      "file": "results/ablation/tables/what_if_input_changes.csv",
+      "sha256": "edf48fca2271c11597af05d96f33335795d78898ab1c98531896f4302f669f5b",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 1715,
+      "file": "results/ablation/tables/what_if_summary.csv",
+      "sha256": "8d155eb0e8dcc3cf432826c27fa88def1065fb2a1447070e8dafce8266a2c10f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 347,
+      "file": "results/ablation/tables/what_if_train_bounds.csv",
+      "sha256": "26e7ad6a75722e2f6b348ba515b23a7b6fc879eb6d3c9db1c449544d990ac253",
+      "visibility": "aggregate"
+    }
+  ],
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "diagnostic_access": "CLOSED",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "experiments": [
+    "EXP-06",
+    "EXP-08"
+  ],
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "new_fits": 3,
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "selection": "LOCKED",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "PASS_PENDING_APPROVAL",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "test_status": "EVALUATED_LOCKED",
+  "train_rows": 64429,
+  "validation_rows": 12541,
+  "what_if_cases": 3256
+}

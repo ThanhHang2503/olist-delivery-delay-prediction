@@ -1,0 +1,4 @@
+label_group,samples,both_correct,only_main_error,only_control_error,both_error
+all,14471,4828,1098,6933,1612
+late,620,62,358,34,166
+on_time,13851,4766,740,6899,1446

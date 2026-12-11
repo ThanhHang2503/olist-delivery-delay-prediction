@@ -1,0 +1,78 @@
+{
+  "folds": [
+    {
+      "ap": 0.06755789983446688,
+      "expected_balanced_train_weights": {
+        "0": 0.5159469858914065,
+        "1": 16.176943699731904
+      },
+      "fit_seconds": 0.1214429999999993,
+      "fold": 1,
+      "fold_seconds": 0.1368849999998929,
+      "train_positives": 746,
+      "train_rows": 24136,
+      "train_sha256": "2051f2f76d74595ff39a8165f3a5c47ba3e6ad148f7bff674b6aade82832fb89",
+      "validation_positives": 626,
+      "validation_rows": 9664,
+      "validation_sha256": "6427d4bff029b1e684d2a715b5ff6506bdde3f28b0a253e9e0620981730f2fc4",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 157167616
+    },
+    {
+      "ap": 0.10019547050730458,
+      "expected_balanced_train_weights": {
+        "0": 0.5171816940324578,
+        "1": 15.050369685767098
+      },
+      "fit_seconds": 0.11585760000002665,
+      "fold": 2,
+      "fold_seconds": 0.12851839999984804,
+      "train_positives": 1082,
+      "train_rows": 32569,
+      "train_sha256": "9c0088f5ed2cc67ae878f043b9d2cb68039a44b222b61b373e1fd067e538044e",
+      "validation_positives": 932,
+      "validation_rows": 9665,
+      "validation_sha256": "953cf03b30d0ff2f9c582d69a2aad0c89f210d35ccbcdf0bd3ff61d93796cf2d",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 157319168
+    },
+    {
+      "ap": 0.07387794878747178,
+      "expected_balanced_train_weights": {
+        "0": 0.5241309148656361,
+        "1": 10.860154241645244
+      },
+      "fit_seconds": 0.11968750000005457,
+      "fold": 3,
+      "fold_seconds": 0.13241080000011607,
+      "train_positives": 1945,
+      "train_rows": 42246,
+      "train_sha256": "4c5b198da883092d13cbaa3272fa142423357ca1169c2673466c0689ea6c746c",
+      "validation_positives": 721,
+      "validation_rows": 9664,
+      "validation_sha256": "02c2c1423e3816b7216d4525dae2ad8037b97a27703fcfdfcc932cb97a0c58f9",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 159756288
+    },
+    {
+      "ap": 0.12201012230533223,
+      "expected_balanced_train_weights": {
+        "0": 0.5261362465216943,
+        "1": 10.065260252365931
+      },
+      "fit_seconds": 0.1433859000001121,
+      "fold": 4,
+      "fold_seconds": 0.15819600000008904,
+      "train_positives": 2536,
+      "train_rows": 51051,
+      "train_sha256": "928b9c655836f6226005d77ba8e894d357e5347e1e38e2a4d35d79a28a9cf3d4",
+      "validation_positives": 1171,
+      "validation_rows": 9665,
+      "validation_sha256": "a97bc2e2487b73b3b2fec2f174b2a70e5f63c3796c0991dd73c5c33883b82e21",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 162983936
+    }
+  ],
+  "mean_cv_ap": 0.09091036035864386,
+  "std_cv_ap": 0.02173044477269442
+}

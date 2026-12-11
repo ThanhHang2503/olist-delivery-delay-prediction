@@ -1,0 +1,1101 @@
+{
+  "availability_caveat": "Set B conditional: 2 CONFIRMED, 3 ASSUMED, 2 UNKNOWN",
+  "before_tuning_approval_sha256": "93463ea1847b2fe6e895869d9a7775ea0e2dca3a0ff1384b469b9a7a9bd0b3fb",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "configurations": {
+    "BASELINE": {
+      "algorithm": "baseline",
+      "artifacts": {
+        "model": {
+          "bytes": 418,
+          "file": "models/baseline/baseline.joblib",
+          "sha256": "5545fd94c53045117984d2e6532b8034bf443c04859ea20beaea5208d17a556d"
+        },
+        "preprocessing": {
+          "status": "not_applicable"
+        },
+        "threshold": {
+          "bytes": 903,
+          "file": "models/baseline/threshold.json",
+          "sha256": "885e420dc22bc42bbd3e68cbe0e9b7b7a5bf52f916fea9cf183fccfc45ef78f0"
+        }
+      },
+      "class_weight": null,
+      "comparison_threshold": 0.06809045616104549,
+      "feature_set": "shared",
+      "features": [],
+      "hyperparameters": {
+        "strategy": "prior"
+      },
+      "interpretation": "shared_prior",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "status": "not_applicable"
+      },
+      "proposed_operating_threshold": 0.5,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "Shared approved prior",
+      "source_candidate_id": "BASELINE",
+      "source_manifest": "models/baseline/artifact_manifest.json",
+      "source_manifest_sha256": "13119f96d514050175b4013786dae28ddbdff40e64c94675aebd0aaf0b033933",
+      "stage": "BASELINE",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.9571804481301331,
+          "ap": 0.042819551869866836,
+          "brier": 0.04162465645122453,
+          "f1": 0.0,
+          "fn": 537,
+          "fp": 0,
+          "pr_auc_trapezoidal": 0.5214097759349334,
+          "precision": 0.0,
+          "precision_defined": false,
+          "recall": 0.0,
+          "roc_auc": 0.5,
+          "threshold": 0.5,
+          "tn": 12004,
+          "tp": 0
+        },
+        "max_f1_validation": {
+          "accuracy": 0.042819551869866836,
+          "ap": 0.042819551869866836,
+          "brier": 0.04162465645122453,
+          "f1": 0.08212264872304634,
+          "fn": 0,
+          "fp": 12004,
+          "pr_auc_trapezoidal": 0.5214097759349334,
+          "precision": 0.042819551869866836,
+          "precision_defined": true,
+          "recall": 1.0,
+          "roc_auc": 0.5,
+          "threshold": 0.06809045616104549,
+          "tn": 0,
+          "tp": 537
+        }
+      }
+    },
+    "DT-A": {
+      "algorithm": "decision_tree",
+      "artifacts": {
+        "model": {
+          "bytes": 4109,
+          "file": "models/before_tuning/DT-A/model.joblib",
+          "sha256": "bcd9593c0344bc862102f9b9e7ef5e5aa9924c230ea238ff593af554677ae19d",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 795,
+          "file": "models/before_tuning/DT-A/preprocessing.joblib",
+          "sha256": "e2903b3db6a14d574775ef2acf44509dd49a61593e9074030f47d45ae50a6872",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 671,
+          "file": "models/before_tuning/DT-A/threshold.json",
+          "sha256": "7e83575f4f9766073bbb57bdf9d2be1134c9c09469a75cc33fa20d2783b91a8b",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": null,
+      "comparison_threshold": 0.5,
+      "feature_set": "A",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order"
+      ],
+      "hyperparameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "interpretation": "confirmed_control",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.06670550538887271,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "f1",
+      "source_candidate_id": "DT-A-before",
+      "source_manifest": "models/before_tuning/DT-A/manifest.json",
+      "source_manifest_sha256": "fcd9f8ff3bf49fb6ff2df19445f093015aabc0cfdef78fa60d4d558e4f8a8c46",
+      "stage": "BEFORE_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.9571804481301331,
+          "ap": 0.04544775220162331,
+          "brier": 0.04162512602522862,
+          "f1": 0.0,
+          "fn": 537,
+          "fp": 0,
+          "pr_auc_trapezoidal": 0.046472242769770994,
+          "precision": 0.0,
+          "precision_defined": false,
+          "recall": 0.0,
+          "roc_auc": 0.5196250535979006,
+          "threshold": 0.5,
+          "tn": 12004,
+          "tp": 0
+        },
+        "max_f1_validation": {
+          "accuracy": 0.33896818435531456,
+          "ap": 0.04544775220162331,
+          "brier": 0.04162512602522862,
+          "f1": 0.08599779492833518,
+          "fn": 147,
+          "fp": 8143,
+          "pr_auc_trapezoidal": 0.046472242769770994,
+          "precision": 0.04570491034806047,
+          "precision_defined": true,
+          "recall": 0.7262569832402235,
+          "roc_auc": 0.5196250535979006,
+          "threshold": 0.06670550538887271,
+          "tn": 3861,
+          "tp": 390
+        }
+      }
+    },
+    "DT-B": {
+      "algorithm": "decision_tree",
+      "artifacts": {
+        "model": {
+          "bytes": 2156,
+          "file": "models/after_tuning/DT-B-balanced/model.joblib",
+          "sha256": "64d916f46cfe6c2c12e3fc58a65473c441baeeca6d6bf1ce68fc69c29d9b551f",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 905,
+          "file": "models/after_tuning/DT-B-balanced/preprocessing.joblib",
+          "sha256": "3e0d48e98f97095bcd449360b0909b957b34310ff51551286b14c02a739c0ea6",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 678,
+          "file": "models/after_tuning/DT-B-balanced/threshold.json",
+          "sha256": "60235feb44c2109c150893b58c8e8216cc46dbd3fa3eea2811712fceed20bb3a",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": "balanced",
+      "comparison_threshold": 0.5,
+      "feature_set": "B",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order",
+        "seller_customer_distance_km",
+        "freight_value",
+        "item_count",
+        "order_weight_g",
+        "order_volume_cm3"
+      ],
+      "hyperparameters": {
+        "ccp_alpha": 0.0001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 4,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 50,
+        "min_samples_split": 20,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "interpretation": "conditional_snapshot_research",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.5503803471862144,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "only_candidate_in_near_tie",
+      "source_candidate_id": "DT-B-balanced",
+      "source_manifest": "models/after_tuning/DT-B-balanced/manifest.json",
+      "source_manifest_sha256": "935c50cfe53fff75ca182d54cae3f1ff34c62ea877e3775296d88b77c3f26173",
+      "stage": "AFTER_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.47659676261861095,
+          "ap": 0.0647069230202029,
+          "brier": 0.22910471809377367,
+          "f1": 0.09686296092460099,
+          "fn": 185,
+          "fp": 6379,
+          "pr_auc_trapezoidal": 0.16056322731287614,
+          "precision": 0.052295349873718616,
+          "precision_defined": true,
+          "recall": 0.6554934823091247,
+          "roc_auc": 0.6002677102666585,
+          "threshold": 0.5,
+          "tn": 5625,
+          "tp": 352
+        },
+        "max_f1_validation": {
+          "accuracy": 0.8819870823698269,
+          "ap": 0.0647069230202029,
+          "brier": 0.22910471809377367,
+          "f1": 0.14549653579676675,
+          "fn": 411,
+          "fp": 1069,
+          "pr_auc_trapezoidal": 0.16056322731287614,
+          "precision": 0.10543933054393305,
+          "precision_defined": true,
+          "recall": 0.2346368715083799,
+          "roc_auc": 0.6002677102666585,
+          "threshold": 0.5503803471862144,
+          "tn": 10935,
+          "tp": 126
+        }
+      }
+    },
+    "LGBM-A": {
+      "algorithm": "lightgbm",
+      "artifacts": {
+        "model": {
+          "bytes": 35684,
+          "file": "models/after_tuning/LGBM-A-balanced/model.joblib",
+          "sha256": "fb34b07b1b96fcbd2e7a80429ed4e5ba6c31674e6ee5343d11b96a85b5e88799",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 758,
+          "file": "models/after_tuning/LGBM-A-balanced/preprocessing.joblib",
+          "sha256": "d6f4226347f951b8d56b2330ba53b91cf5f5aff7bd8d89aa708f39a7b028a8bb",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 680,
+          "file": "models/after_tuning/LGBM-A-balanced/threshold.json",
+          "sha256": "256c34b8e6641c93babaf78427d01f0daebe708e8e8a1b1ab5555c335bec5a77",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": "balanced",
+      "comparison_threshold": 0.5,
+      "feature_set": "A",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order"
+      ],
+      "hyperparameters": {
+        "boosting_type": "gbdt",
+        "class_weight": "balanced",
+        "colsample_bytree": 1.0,
+        "deterministic": true,
+        "force_col_wise": true,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "num_leaves": 7,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 1,
+        "verbosity": -1
+      },
+      "interpretation": "confirmed_control",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "comparison_imputation": "median",
+        "imputation": "native",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.4970027404698579,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "f1",
+      "source_candidate_id": "LGBM-A-balanced",
+      "source_manifest": "models/after_tuning/LGBM-A-balanced/manifest.json",
+      "source_manifest_sha256": "d8fcba5c2f18f33e8709cf2d8aac6a61fdb98d90a374ad9304112091cc5ab425",
+      "stage": "AFTER_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.5274698987321585,
+          "ap": 0.0466815352045816,
+          "brier": 0.24907708341510088,
+          "f1": 0.08605798889574337,
+          "fn": 258,
+          "fp": 5668,
+          "pr_auc_trapezoidal": 0.04789309351353992,
+          "precision": 0.046914410627207,
+          "precision_defined": true,
+          "recall": 0.5195530726256983,
+          "roc_auc": 0.5307790016611471,
+          "threshold": 0.5,
+          "tn": 6336,
+          "tp": 279
+        },
+        "max_f1_validation": {
+          "accuracy": 0.43832230284666296,
+          "ap": 0.0466815352045816,
+          "brier": 0.24907708341510088,
+          "f1": 0.08803728638011393,
+          "fn": 197,
+          "fp": 6847,
+          "pr_auc_trapezoidal": 0.04789309351353992,
+          "precision": 0.04730763879226381,
+          "precision_defined": true,
+          "recall": 0.633147113594041,
+          "roc_auc": 0.5307790016611471,
+          "threshold": 0.4970027404698579,
+          "tn": 5157,
+          "tp": 340
+        }
+      }
+    },
+    "LGBM-B": {
+      "algorithm": "lightgbm",
+      "artifacts": {
+        "model": {
+          "bytes": 38094,
+          "file": "models/after_tuning/LGBM-B-balanced/model.joblib",
+          "sha256": "e627d3587f654295819fa4338e1110fa5c55ce50839fa692f9240a14162b4b57",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 825,
+          "file": "models/after_tuning/LGBM-B-balanced/preprocessing.joblib",
+          "sha256": "d7570787ddb450599665635270219cc7cac76ce7f236501eceaa478ec7525cca",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 680,
+          "file": "models/after_tuning/LGBM-B-balanced/threshold.json",
+          "sha256": "5cbf0473ace1a831339d587e3cfd584b7a562e0e7e33ffdf03d6d58fee3100b3",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": "balanced",
+      "comparison_threshold": 0.5,
+      "feature_set": "B",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order",
+        "seller_customer_distance_km",
+        "freight_value",
+        "item_count",
+        "order_weight_g",
+        "order_volume_cm3"
+      ],
+      "hyperparameters": {
+        "boosting_type": "gbdt",
+        "class_weight": "balanced",
+        "colsample_bytree": 1.0,
+        "deterministic": true,
+        "force_col_wise": true,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "num_leaves": 7,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 1,
+        "verbosity": -1
+      },
+      "interpretation": "conditional_snapshot_research",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "comparison_imputation": "median",
+        "imputation": "native",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.5842907365043857,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "cv_ap_std",
+      "source_candidate_id": "LGBM-B-balanced",
+      "source_manifest": "models/after_tuning/LGBM-B-balanced/manifest.json",
+      "source_manifest_sha256": "6f539b0231ce3dfb73228b3ff18f2813e4cef4ebd264af872ac46ec0cfc6f0b8",
+      "stage": "AFTER_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.5009169922653696,
+          "ap": 0.06922502792062582,
+          "brier": 0.22950535869045166,
+          "f1": 0.09903555491579098,
+          "fn": 193,
+          "fp": 6066,
+          "pr_auc_trapezoidal": 0.068520803023494,
+          "precision": 0.05366614664586584,
+          "precision_defined": true,
+          "recall": 0.6405959031657356,
+          "roc_auc": 0.601763487279535,
+          "threshold": 0.5,
+          "tn": 5938,
+          "tp": 344
+        },
+        "max_f1_validation": {
+          "accuracy": 0.8709034367275337,
+          "ap": 0.06922502792062582,
+          "brier": 0.22950535869045166,
+          "f1": 0.1374533830580714,
+          "fn": 408,
+          "fp": 1211,
+          "pr_auc_trapezoidal": 0.068520803023494,
+          "precision": 0.0962686567164179,
+          "precision_defined": true,
+          "recall": 0.24022346368715083,
+          "roc_auc": 0.601763487279535,
+          "threshold": 0.5842907365043857,
+          "tn": 10793,
+          "tp": 129
+        }
+      }
+    },
+    "LR-A": {
+      "algorithm": "logistic",
+      "artifacts": {
+        "model": {
+          "bytes": 581,
+          "file": "models/before_tuning/LR-A/model.joblib",
+          "sha256": "50f400b5e0f735805d652887de6c8738957fa6f25c8f002ba6f6ea823e954d58",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 1137,
+          "file": "models/before_tuning/LR-A/preprocessing.joblib",
+          "sha256": "682da0147b1ddb0034b701fa9cdb2bbf3ba6d2f1d911b18fd69aa5e6ab773410",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 670,
+          "file": "models/before_tuning/LR-A/threshold.json",
+          "sha256": "b66b956a513e5d4aa8a70f8f64a61c69fddfcff00b0b39383e622650a3e1f614",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": null,
+      "comparison_threshold": 0.5,
+      "feature_set": "A",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order"
+      ],
+      "hyperparameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 1000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "liblinear",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "interpretation": "confirmed_control",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": [
+          "purchase_hour",
+          "seller_customer_distance_km",
+          "freight_value",
+          "item_count",
+          "order_weight_g",
+          "order_volume_cm3"
+        ]
+      },
+      "proposed_operating_threshold": 0.0682172411590179,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "brier",
+      "source_candidate_id": "LR-A-before",
+      "source_manifest": "models/before_tuning/LR-A/manifest.json",
+      "source_manifest_sha256": "7e2d3202d12858af88564f1a77228f0c5278a6ee0b254a8a89a550b6586aeb10",
+      "stage": "BEFORE_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.9571804481301331,
+          "ap": 0.04621113965278148,
+          "brier": 0.041619016920097104,
+          "f1": 0.0,
+          "fn": 537,
+          "fp": 0,
+          "pr_auc_trapezoidal": 0.05661723842200271,
+          "precision": 0.0,
+          "precision_defined": false,
+          "recall": 0.0,
+          "roc_auc": 0.5326698983641083,
+          "threshold": 0.5,
+          "tn": 12004,
+          "tp": 0
+        },
+        "max_f1_validation": {
+          "accuracy": 0.40291842755761104,
+          "ap": 0.04621113965278148,
+          "brier": 0.041619016920097104,
+          "f1": 0.08838568298027757,
+          "fn": 174,
+          "fp": 7314,
+          "pr_auc_trapezoidal": 0.05661723842200271,
+          "precision": 0.047284095349745994,
+          "precision_defined": true,
+          "recall": 0.6759776536312849,
+          "roc_auc": 0.5326698983641083,
+          "threshold": 0.0682172411590179,
+          "tn": 4690,
+          "tp": 363
+        }
+      }
+    },
+    "LR-B": {
+      "algorithm": "logistic",
+      "artifacts": {
+        "model": {
+          "bytes": 630,
+          "file": "models/before_tuning/LR-B/model.joblib",
+          "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 1406,
+          "file": "models/before_tuning/LR-B/preprocessing.joblib",
+          "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 671,
+          "file": "models/before_tuning/LR-B/threshold.json",
+          "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": null,
+      "comparison_threshold": 0.5,
+      "feature_set": "B",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order",
+        "seller_customer_distance_km",
+        "freight_value",
+        "item_count",
+        "order_weight_g",
+        "order_volume_cm3"
+      ],
+      "hyperparameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 1000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "liblinear",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "interpretation": "conditional_snapshot_research",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": [
+          "purchase_hour",
+          "seller_customer_distance_km",
+          "freight_value",
+          "item_count",
+          "order_weight_g",
+          "order_volume_cm3"
+        ]
+      },
+      "proposed_operating_threshold": 0.07923154557075505,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "f1",
+      "source_candidate_id": "LR-B-before",
+      "source_manifest": "models/before_tuning/LR-B/manifest.json",
+      "source_manifest_sha256": "c5e1f1a79e16846e6134f555aa4f57d9c01fe622dede93d95fe656b4b123d9c2",
+      "stage": "BEFORE_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.9571804481301331,
+          "ap": 0.07534945093908305,
+          "brier": 0.041107994918791045,
+          "f1": 0.0,
+          "fn": 537,
+          "fp": 0,
+          "pr_auc_trapezoidal": 0.07474923261234583,
+          "precision": 0.0,
+          "precision_defined": false,
+          "recall": 0.0,
+          "roc_auc": 0.6292525396562411,
+          "threshold": 0.5,
+          "tn": 12004,
+          "tp": 0
+        },
+        "max_f1_validation": {
+          "accuracy": 0.8479387608643649,
+          "ap": 0.07534945093908305,
+          "brier": 0.041107994918791045,
+          "f1": 0.15582115980522354,
+          "fn": 361,
+          "fp": 1546,
+          "pr_auc_trapezoidal": 0.07474923261234583,
+          "precision": 0.10220673635307782,
+          "precision_defined": true,
+          "recall": 0.32774674115456237,
+          "roc_auc": 0.6292525396562411,
+          "threshold": 0.07923154557075505,
+          "tn": 10458,
+          "tp": 176
+        }
+      }
+    },
+    "RF-A": {
+      "algorithm": "random_forest",
+      "artifacts": {
+        "model": {
+          "bytes": 649966,
+          "file": "models/after_tuning/RF-A-balanced/model.joblib",
+          "sha256": "738be1a3bd2bcea1ba98e25ed04f5b7a39afb2ffc6c78a0ef4451810ce5211b2",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 795,
+          "file": "models/after_tuning/RF-A-balanced/preprocessing.joblib",
+          "sha256": "e2903b3db6a14d574775ef2acf44509dd49a61593e9074030f47d45ae50a6872",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 678,
+          "file": "models/after_tuning/RF-A-balanced/threshold.json",
+          "sha256": "8ce4d9813d2924cc1d22b1a755a0cac54cb4389996b4fccffdbac70c96f8cd40",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": "balanced",
+      "comparison_threshold": 0.5,
+      "feature_set": "A",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order"
+      ],
+      "hyperparameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 3,
+        "min_samples_split": 10,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "interpretation": "confirmed_control",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.4890308346164792,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "f1",
+      "source_candidate_id": "RF-A-balanced",
+      "source_manifest": "models/after_tuning/RF-A-balanced/manifest.json",
+      "source_manifest_sha256": "dcad3f66b679cb2e1eb5224c4a32d098d7c38d0d13a50c17d64b07fa3bdba163",
+      "stage": "AFTER_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.4691013475799378,
+          "ap": 0.04576896088942277,
+          "brier": 0.24843152689774783,
+          "f1": 0.08569074430101621,
+          "fn": 225,
+          "fp": 6433,
+          "pr_auc_trapezoidal": 0.04679826373734225,
+          "precision": 0.04625648628613788,
+          "precision_defined": true,
+          "recall": 0.5810055865921788,
+          "roc_auc": 0.5229130637397714,
+          "threshold": 0.5,
+          "tn": 5571,
+          "tp": 312
+        },
+        "max_f1_validation": {
+          "accuracy": 0.340881907343912,
+          "ap": 0.04576896088942277,
+          "brier": 0.24843152689774783,
+          "f1": 0.0862259562237453,
+          "fn": 147,
+          "fp": 8119,
+          "pr_auc_trapezoidal": 0.04679826373734225,
+          "precision": 0.04583382301092961,
+          "precision_defined": true,
+          "recall": 0.7262569832402235,
+          "roc_auc": 0.5229130637397714,
+          "threshold": 0.4890308346164792,
+          "tn": 3885,
+          "tp": 390
+        }
+      }
+    },
+    "RF-B": {
+      "algorithm": "random_forest",
+      "artifacts": {
+        "model": {
+          "bytes": 2297065,
+          "file": "models/after_tuning/RF-B-none/model.joblib",
+          "sha256": "be1d14e817615583ee3e83d243094e338da79d86ddc27b66e46ae45b64edf3bf",
+          "visibility": "local"
+        },
+        "preprocessing": {
+          "bytes": 905,
+          "file": "models/after_tuning/RF-B-none/preprocessing.joblib",
+          "sha256": "3e0d48e98f97095bcd449360b0909b957b34310ff51551286b14c02a739c0ea6",
+          "visibility": "local"
+        },
+        "threshold": {
+          "bytes": 675,
+          "file": "models/after_tuning/RF-B-none/threshold.json",
+          "sha256": "1296013517f8de5d9fac44fd1bd205cfd5d9b9cad871674c96a53ec9b5eec323",
+          "visibility": "aggregate"
+        }
+      },
+      "class_weight": null,
+      "comparison_threshold": 0.5,
+      "feature_set": "B",
+      "features": [
+        "purchase_hour",
+        "is_weekend_order",
+        "seller_customer_distance_km",
+        "freight_value",
+        "item_count",
+        "order_weight_g",
+        "order_volume_cm3"
+      ],
+      "hyperparameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 15,
+        "min_samples_split": 40,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 2,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "interpretation": "conditional_snapshot_research",
+      "library_versions": {
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "fonttools": "4.69.1",
+        "joblib": "1.5.2",
+        "kiwisolver": "1.5.1",
+        "lightgbm": "4.6.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.2.6",
+        "packaging": "26.4",
+        "pandas": "2.3.3",
+        "pillow": "13.0.0",
+        "pyparsing": "3.3.3",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.16.3",
+        "threadpoolctl": "3.6.0",
+        "tzdata": "2026.6"
+      },
+      "preprocessing_contract": {
+        "imputation": "median",
+        "scale": []
+      },
+      "proposed_operating_threshold": 0.09035783659936925,
+      "python": "3.12.10",
+      "seed": 42,
+      "selection_rationale": "cv_ap_std",
+      "source_candidate_id": "RF-B-none",
+      "source_manifest": "models/after_tuning/RF-B-none/manifest.json",
+      "source_manifest_sha256": "8d47fbbb0400394f44e5ec54aecf57913f357807fc37c55266e26a10fe45b6b8",
+      "stage": "AFTER_TUNING",
+      "status": "DRAFT",
+      "validation_metrics": {
+        "default_0_5": {
+          "accuracy": 0.9571804481301331,
+          "ap": 0.06840332560726659,
+          "brier": 0.04136260634804847,
+          "f1": 0.0,
+          "fn": 537,
+          "fp": 0,
+          "pr_auc_trapezoidal": 0.06792616897080364,
+          "precision": 0.0,
+          "precision_defined": false,
+          "recall": 0.0,
+          "roc_auc": 0.6041451421841385,
+          "threshold": 0.5,
+          "tn": 12004,
+          "tp": 0
+        },
+        "max_f1_validation": {
+          "accuracy": 0.8707439598118173,
+          "ap": 0.06840332560726659,
+          "brier": 0.04136260634804847,
+          "f1": 0.1373070782331027,
+          "fn": 408,
+          "fp": 1213,
+          "pr_auc_trapezoidal": 0.06792616897080364,
+          "precision": 0.09612518628912071,
+          "precision_defined": true,
+          "recall": 0.24022346368715083,
+          "roc_auc": 0.6041451421841385,
+          "threshold": 0.09035783659936925,
+          "tn": 10791,
+          "tp": 129
+        }
+      }
+    }
+  },
+  "cv_membership_sha256": "d41a051dbb491d5da32d206d65b5a3c8b374da388873a716c2f4295b840312dd",
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "nominal_membership_sha256": "bcfa06eaccaeb0b656a6361d7aff6cc09257e984dc59c14143cedeec80d9b216",
+  "pending_decisions": [
+    "DEC-065"
+  ],
+  "proposed_control_model_id": "LR-A",
+  "proposed_main_model_id": "LR-B",
+  "proposed_policy": {
+    "margin": 0.005,
+    "metric_mode": "max_f1_validation",
+    "minimum_b_ap": "strictly_greater_than_baseline_and_chosen_a",
+    "missing_cv_std": "skip_for_entire_near_tie_scope",
+    "sensitivity_margins": [
+      0.002,
+      0.005,
+      0.01
+    ],
+    "within_group_then_set": true
+  },
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "DRAFT",
+  "test_access": "LOCKED",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "test_membership_sha256": "900762d2546eb2d35b80409879b7251966f19a841a1624e4cff6868580efd564"
+}

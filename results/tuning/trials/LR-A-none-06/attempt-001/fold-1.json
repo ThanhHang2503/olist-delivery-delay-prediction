@@ -1,0 +1,15 @@
+{
+  "ap": 0.06677357731154536,
+  "expected_balanced_train_weights": null,
+  "fit_seconds": 0.15930780000007871,
+  "fold": 1,
+  "fold_seconds": 0.18245939999997063,
+  "train_positives": 746,
+  "train_rows": 24136,
+  "train_sha256": "2051f2f76d74595ff39a8165f3a5c47ba3e6ad148f7bff674b6aade82832fb89",
+  "validation_positives": 626,
+  "validation_rows": 9664,
+  "validation_sha256": "6427d4bff029b1e684d2a715b5ff6506bdde3f28b0a253e9e0620981730f2fc4",
+  "warnings": [],
+  "worker_peak_rss_through_fold_bytes": 156848128
+}

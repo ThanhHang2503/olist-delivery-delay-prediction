@@ -1,0 +1,21 @@
+{
+  "deterministic_files": {
+    "manifest.json": true,
+    "metrics.csv": true,
+    "model.joblib": true,
+    "pr_curve.csv": true,
+    "preprocessing.joblib": true,
+    "roc_curve.csv": true,
+    "threshold.json": true,
+    "validation_predictions.csv": true
+  },
+  "elapsed_worker_seconds": 30.690963200002443,
+  "error": "",
+  "model_id": "RF-B",
+  "official_artifacts_unchanged": true,
+  "output": "RF-B: AP=0.053846903744 fit=8.672s",
+  "peak_rss_bytes": 450248704,
+  "rss_scope": "python_worker_process",
+  "status": "SUCCESS",
+  "verification_only": true
+}

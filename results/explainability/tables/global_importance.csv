@@ -1,0 +1,15 @@
+stage,feature,samples,mean_abs_log_odds_contribution,mean_signed_log_odds_contribution,rank_mean_abs_contribution,rank_abs_coefficient
+effective_train,purchase_hour,64429,0.02254940680004598,2.515832336296898e-18,6,6
+effective_train,seller_customer_distance_km,64429,0.14358531554110238,2.1174347772887868e-17,1,1
+effective_train,freight_value,64429,0.033284836816980884,-3.473916431489416e-18,3,4
+effective_train,item_count,64429,0.043323678095050284,5.734719188490464e-18,2,3
+effective_train,order_weight_g,64429,0.02816277036239754,-1.5715336237690213e-18,4,5
+effective_train,order_volume_cm3,64429,0.0010293907024959477,-6.892691332320269e-20,7,7
+effective_train,is_weekend_order,64429,0.02371045902286462,-0.02371045902286462,5,2
+effective_validation,purchase_hour,12541,0.022471050697941693,-0.00028962666107680584,5,6
+effective_validation,seller_customer_distance_km,12541,0.1417579678357506,-0.02277319481249671,1,1
+effective_validation,freight_value,12541,0.03760628432454531,0.001617384814808093,3,4
+effective_validation,item_count,12541,0.04574799972971056,-0.002862106838462325,2,3
+effective_validation,order_weight_g,12541,0.027807204662511575,-0.0008028834453445776,4,5
+effective_validation,order_volume_cm3,12541,0.000993935694286559,8.571735398935609e-05,7,7
+effective_validation,is_weekend_order,12541,0.021508122476605586,-0.021508122476605586,6,2

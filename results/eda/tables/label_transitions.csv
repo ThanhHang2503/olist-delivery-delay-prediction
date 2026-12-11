@@ -1,0 +1,145 @@
+dimension,group,total_orders,labeled_orders,coverage_pct,late_a_class,late_b_class,transition_count,share_labeled_pct,small_labeled_group,low_label_coverage
+all,Toàn bộ,99441,96470,97.012299,0,0,88644,91.887633,False,False
+all,Toàn bộ,99441,96470,97.012299,0,1,0,0,False,False
+all,Toàn bộ,99441,96470,97.012299,1,0,1292,1.3392765,False,False
+all,Toàn bộ,99441,96470,97.012299,1,1,6534,6.7730901,False,False
+year,2016,329,267,81.155015,0,0,263,98.501873,False,True
+year,2016,329,267,81.155015,0,1,0,0,False,True
+year,2016,329,267,81.155015,1,0,1,0.37453184,False,True
+year,2016,329,267,81.155015,1,1,3,1.1235955,False,True
+year,2017,45101,43426,96.286113,0,0,40548,93.372634,False,False
+year,2017,45101,43426,96.286113,0,1,0,0,False,False
+year,2017,45101,43426,96.286113,1,0,425,0.97867637,False,False
+year,2017,45101,43426,96.286113,1,1,2453,5.6486897,False,False
+year,2018,54011,52777,97.71528,0,0,47833,90.632283,False,False
+year,2018,54011,52777,97.71528,0,1,0,0,False,False
+year,2018,54011,52777,97.71528,1,0,866,1.6408663,False,False
+year,2018,54011,52777,97.71528,1,1,4078,7.7268507,False,False
+customer_state,AC,81,80,98.765432,0,0,77,96.25,True,False
+customer_state,AC,81,80,98.765432,0,1,0,0,True,False
+customer_state,AC,81,80,98.765432,1,0,0,0,True,False
+customer_state,AC,81,80,98.765432,1,1,3,3.75,True,False
+customer_state,AL,413,397,96.125908,0,0,302,76.070529,False,False
+customer_state,AL,413,397,96.125908,0,1,0,0,False,False
+customer_state,AL,413,397,96.125908,1,0,10,2.5188917,False,False
+customer_state,AL,413,397,96.125908,1,1,85,21.410579,False,False
+customer_state,AM,148,145,97.972973,0,0,139,95.862069,False,False
+customer_state,AM,148,145,97.972973,0,1,0,0,False,False
+customer_state,AM,148,145,97.972973,1,0,2,1.3793103,False,False
+customer_state,AM,148,145,97.972973,1,1,4,2.7586207,False,False
+customer_state,AP,68,67,98.529412,0,0,64,95.522388,True,False
+customer_state,AP,68,67,98.529412,0,1,0,0,True,False
+customer_state,AP,68,67,98.529412,1,0,1,1.4925373,True,False
+customer_state,AP,68,67,98.529412,1,1,2,2.9850746,True,False
+customer_state,BA,3380,3256,96.331361,0,0,2799,85.964373,False,False
+customer_state,BA,3380,3256,96.331361,0,1,0,0,False,False
+customer_state,BA,3380,3256,96.331361,1,0,61,1.8734644,False,False
+customer_state,BA,3380,3256,96.331361,1,1,396,12.162162,False,False
+customer_state,CE,1336,1279,95.733533,0,0,1083,84.675528,False,False
+customer_state,CE,1336,1279,95.733533,0,1,0,0,False,False
+customer_state,CE,1336,1279,95.733533,1,0,20,1.5637217,False,False
+customer_state,CE,1336,1279,95.733533,1,1,176,13.760751,False,False
+customer_state,DF,2140,2080,97.196262,0,0,1933,92.932692,False,False
+customer_state,DF,2140,2080,97.196262,0,1,0,0,False,False
+customer_state,DF,2140,2080,97.196262,1,0,29,1.3942308,False,False
+customer_state,DF,2140,2080,97.196262,1,1,118,5.6730769,False,False
+customer_state,ES,2033,1995,98.130841,0,0,1751,87.769424,False,False
+customer_state,ES,2033,1995,98.130841,0,1,0,0,False,False
+customer_state,ES,2033,1995,98.130841,1,0,30,1.5037594,False,False
+customer_state,ES,2033,1995,98.130841,1,1,214,10.726817,False,False
+customer_state,GO,2020,1957,96.881188,0,0,1797,91.824221,False,False
+customer_state,GO,2020,1957,96.881188,0,1,0,0,False,False
+customer_state,GO,2020,1957,96.881188,1,0,32,1.6351559,False,False
+customer_state,GO,2020,1957,96.881188,1,1,128,6.5406234,False,False
+customer_state,MA,747,717,95.983936,0,0,576,80.334728,False,False
+customer_state,MA,747,717,95.983936,0,1,0,0,False,False
+customer_state,MA,747,717,95.983936,1,0,16,2.2315202,False,False
+customer_state,MA,747,717,95.983936,1,1,125,17.433752,False,False
+customer_state,MG,11635,11354,97.584873,0,0,10717,94.389642,False,False
+customer_state,MG,11635,11354,97.584873,0,1,0,0,False,False
+customer_state,MG,11635,11354,97.584873,1,0,118,1.0392813,False,False
+customer_state,MG,11635,11354,97.584873,1,1,519,4.5710763,False,False
+customer_state,MS,715,701,98.041958,0,0,620,88.445078,False,False
+customer_state,MS,715,701,98.041958,0,1,0,0,False,False
+customer_state,MS,715,701,98.041958,1,0,13,1.8544936,False,False
+customer_state,MS,715,701,98.041958,1,1,68,9.700428,False,False
+customer_state,MT,907,886,97.684675,0,0,826,93.227991,False,False
+customer_state,MT,907,886,97.684675,0,1,0,0,False,False
+customer_state,MT,907,886,97.684675,1,0,7,0.79006772,False,False
+customer_state,MT,907,886,97.684675,1,1,53,5.9819413,False,False
+customer_state,PA,975,946,97.025641,0,0,829,87.632135,False,False
+customer_state,PA,975,946,97.025641,0,1,0,0,False,False
+customer_state,PA,975,946,97.025641,1,0,11,1.1627907,False,False
+customer_state,PA,975,946,97.025641,1,1,106,11.205074,False,False
+customer_state,PB,536,517,96.455224,0,0,460,88.974855,False,False
+customer_state,PB,536,517,96.455224,0,1,0,0,False,False
+customer_state,PB,536,517,96.455224,1,0,3,0.58027079,False,False
+customer_state,PB,536,517,96.455224,1,1,54,10.444874,False,False
+customer_state,PE,1652,1593,96.428571,0,0,1421,89.202762,False,False
+customer_state,PE,1652,1593,96.428571,0,1,0,0,False,False
+customer_state,PE,1652,1593,96.428571,1,0,19,1.1927181,False,False
+customer_state,PE,1652,1593,96.428571,1,1,153,9.6045198,False,False
+customer_state,PI,495,476,96.161616,0,0,400,84.033613,False,False
+customer_state,PI,495,476,96.161616,0,1,0,0,False,False
+customer_state,PI,495,476,96.161616,1,0,10,2.1008403,False,False
+customer_state,PI,495,476,96.161616,1,1,66,13.865546,False,False
+customer_state,PR,5045,4923,97.581764,0,0,4677,95.003047,False,False
+customer_state,PR,5045,4923,97.581764,0,1,0,0,False,False
+customer_state,PR,5045,4923,97.581764,1,0,47,0.95470242,False,False
+customer_state,PR,5045,4923,97.581764,1,1,199,4.0422507,False,False
+customer_state,RJ,12852,12350,96.093993,0,0,10686,86.526316,False,False
+customer_state,RJ,12852,12350,96.093993,0,1,0,0,False,False
+customer_state,RJ,12852,12350,96.093993,1,0,169,1.3684211,False,False
+customer_state,RJ,12852,12350,96.093993,1,1,1495,12.105263,False,False
+customer_state,RN,485,474,97.731959,0,0,423,89.240506,False,False
+customer_state,RN,485,474,97.731959,0,1,0,0,False,False
+customer_state,RN,485,474,97.731959,1,0,7,1.4767932,False,False
+customer_state,RN,485,474,97.731959,1,1,44,9.2827004,False,False
+customer_state,RO,253,243,96.047431,0,0,236,97.119342,False,False
+customer_state,RO,253,243,96.047431,0,1,0,0,False,False
+customer_state,RO,253,243,96.047431,1,0,0,0,False,False
+customer_state,RO,253,243,96.047431,1,1,7,2.8806584,False,False
+customer_state,RR,46,41,89.130435,0,0,36,87.804878,True,True
+customer_state,RR,46,41,89.130435,0,1,0,0,True,True
+customer_state,RR,46,41,89.130435,1,0,0,0,True,True
+customer_state,RR,46,41,89.130435,1,1,5,12.195122,True,True
+customer_state,RS,5466,5344,97.76802,0,0,4962,92.851796,False,False
+customer_state,RS,5466,5344,97.76802,0,1,0,0,False,False
+customer_state,RS,5466,5344,97.76802,1,0,57,1.0666168,False,False
+customer_state,RS,5466,5344,97.76802,1,1,325,6.0815868,False,False
+customer_state,SC,3637,3546,97.497938,0,0,3200,90.242527,False,False
+customer_state,SC,3637,3546,97.497938,0,1,0,0,False,False
+customer_state,SC,3637,3546,97.497938,1,0,55,1.5510434,False,False
+customer_state,SC,3637,3546,97.497938,1,1,291,8.2064298,False,False
+customer_state,SE,350,335,95.714286,0,0,284,84.776119,False,False
+customer_state,SE,350,335,95.714286,0,1,0,0,False,False
+customer_state,SE,350,335,95.714286,1,0,0,0,False,False
+customer_state,SE,350,335,95.714286,1,1,51,15.223881,False,False
+customer_state,SP,41746,40494,97.00091,0,0,38107,94.1053,False,False
+customer_state,SP,41746,40494,97.00091,0,1,0,0,False,False
+customer_state,SP,41746,40494,97.00091,1,0,567,1.4002074,False,False
+customer_state,SP,41746,40494,97.00091,1,1,1820,4.494493,False,False
+customer_state,TO,280,274,97.857143,0,0,239,87.226277,False,False
+customer_state,TO,280,274,97.857143,0,1,0,0,False,False
+customer_state,TO,280,274,97.857143,1,0,8,2.919708,False,False
+customer_state,TO,280,274,97.857143,1,1,27,9.8540146,False,False
+route,Hỗn hợp,247,247,100,0,0,246,99.595142,False,False
+route,Hỗn hợp,247,247,100,0,1,0,0,False,False
+route,Hỗn hợp,247,247,100,1,0,0,0,False,False
+route,Hỗn hợp,247,247,100,1,1,1,0.4048583,False,False
+route,Liên bang,63066,61648,97.751562,0,0,55926,90.718271,False,False
+route,Liên bang,63066,61648,97.751562,0,1,0,0,False,False
+route,Liên bang,63066,61648,97.751562,1,0,752,1.2198287,False,False
+route,Liên bang,63066,61648,97.751562,1,1,4970,8.0618998,False,False
+route,Nội bang,35353,34575,97.799338,0,0,32472,93.91757,False,False
+route,Nội bang,35353,34575,97.799338,0,1,0,0,False,False
+route,Nội bang,35353,34575,97.799338,1,0,540,1.5618221,False,False
+route,Nội bang,35353,34575,97.799338,1,1,1563,4.5206074,False,False
+chronology,Có cờ,1382,1373,99.34877,0,0,1340,97.596504,False,False
+chronology,Có cờ,1382,1373,99.34877,0,1,0,0,False,False
+chronology,Có cờ,1382,1373,99.34877,1,0,9,0.65549891,False,False
+chronology,Có cờ,1382,1373,99.34877,1,1,24,1.7479971,False,False
+chronology,Không cờ,98059,95097,96.97937,0,0,87304,91.805209,False,False
+chronology,Không cờ,98059,95097,96.97937,0,1,0,0,False,False
+chronology,Không cờ,98059,95097,96.97937,1,0,1283,1.3491488,False,False
+chronology,Không cờ,98059,95097,96.97937,1,1,6510,6.8456418,False,False

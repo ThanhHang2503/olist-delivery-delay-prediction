@@ -1,0 +1,351 @@
+scope,group,event,total_orders,group_labeled_orders,group_coverage_pct,affected_orders,affected_pct_group,affected_labeled_orders,affected_coverage_pct,affected_late_a,affected_late_b,affected_late_a_pct,affected_late_b_pct,affected_small_labeled_group,affected_low_label_coverage
+all_orders,Toàn bộ,unlabeled,99441,96470,97.012299,2971,2.9877012,0,0,0,0,,,True,True
+all_orders,Toàn bộ,missing_actual,99441,96470,97.012299,2965,2.9816675,0,0,0,0,,,True,True
+all_orders,Toàn bộ,missing_estimate,99441,96470,97.012299,0,0,0,,0,0,,,True,False
+all_orders,Toàn bộ,missing_purchase,99441,96470,97.012299,0,0,0,,0,0,,,True,False
+all_orders,Toàn bộ,chronology_flag,99441,96470,97.012299,1382,1.3897688,1373,99.34877,33,24,2.403496,1.7479971,False,False
+all_orders,Toàn bộ,no_items,99441,96470,97.012299,775,0.7793566,0,0,0,0,,,True,True
+all_orders,Toàn bộ,multi_item,99441,96470,97.012299,9803,9.8581068,9635,98.286239,629,510,6.5282823,5.2932019,False,False
+all_orders,Toàn bộ,multi_seller,99441,96470,97.012299,1278,1.2851842,1275,99.765258,18,13,1.4117647,1.0196078,False,False
+all_orders,Toàn bộ,any_zero_weight_item,99441,96470,97.012299,6,0.0060337285,6,100,0,0,0,0,True,False
+all_orders,Toàn bộ,any_missing_weight_item,99441,96470,97.012299,16,0.016089943,16,100,0,0,0,0,True,False
+all_orders,Toàn bộ,any_missing_item_dimension,99441,96470,97.012299,16,0.016089943,16,100,0,0,0,0,True,False
+all_orders,Toàn bộ,any_zero_freight_item,99441,96470,97.012299,339,0.34090566,337,99.410029,14,10,4.1543027,2.9673591,False,False
+all_orders,Toàn bộ,total_freight_zero,99441,96470,97.012299,338,0.33990004,336,99.408284,14,10,4.1666667,2.9761905,False,False
+all_orders,Toàn bộ,distance_missing,99441,96470,97.012299,1269,1.2761336,481,37.903861,51,45,10.602911,9.3555094,False,True
+all_orders,Toàn bộ,distance_zero,99441,96470,97.012299,23,0.023129293,23,100,2,1,8.6956522,4.3478261,True,False
+all_orders,Toàn bộ,raw_customer_zip_unmatched,99441,96470,97.012299,278,0.27956276,264,94.964029,29,24,10.984848,9.0909091,False,False
+all_orders,Toàn bộ,raw_seller_zip_unmatched,99441,96470,97.012299,220,0.22123671,217,98.636364,21,20,9.6774194,9.2165899,False,False
+all_orders,Toàn bộ,zip_has_screened_geo_point,99441,96470,97.012299,51,0.051286693,50,98.039216,11,11,22,22,True,False
+all_orders,Toàn bộ,any_candidate_missing,99441,96470,97.012299,1285,1.2922235,497,38.677043,51,45,10.261569,9.054326,False,True
+all_orders,Toàn bộ,labeled_complete_candidate_hypothetical,99441,96470,97.012299,95973,96.512505,95973,100,7775,6489,8.1012368,6.7612766,False,False
+all_orders,Toàn bộ,tukey_candidate:seller_customer_distance_km,99441,96470,97.012299,7651,7.6940095,7422,97.006927,1005,893,13.540825,12.031797,False,False
+all_orders,Toàn bộ,tukey_candidate:freight_value,99441,96470,97.012299,9941,9.9968826,9667,97.243738,940,820,9.7238026,8.4824661,False,False
+all_orders,Toàn bộ,tukey_candidate:order_weight_g,99441,96470,97.012299,13804,13.881598,13481,97.660099,1206,1036,8.9459239,7.6848898,False,False
+all_orders,Toàn bộ,tukey_candidate:order_volume_cm3,99441,96470,97.012299,9164,9.2155147,8929,97.435618,831,729,9.3067533,8.1644081,False,False
+all_orders,Toàn bộ,tukey_candidate:item_count,99441,96470,97.012299,9803,9.8581068,9635,98.286239,629,510,6.5282823,5.2932019,False,False
+by_year,2016,unlabeled,329,267,81.155015,62,18.844985,0,0,0,0,,,True,True
+by_year,2016,missing_actual,329,267,81.155015,57,17.325228,0,0,0,0,,,True,True
+by_year,2016,missing_estimate,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,missing_purchase,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,chronology_flag,329,267,81.155015,4,1.2158055,4,100,0,0,0,0,True,False
+by_year,2016,no_items,329,267,81.155015,17,5.1671733,0,0,0,0,,,True,True
+by_year,2016,multi_item,329,267,81.155015,36,10.942249,30,83.333333,1,1,3.3333333,3.3333333,True,True
+by_year,2016,multi_seller,329,267,81.155015,4,1.2158055,3,75,0,0,0,0,True,True
+by_year,2016,any_zero_weight_item,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,any_missing_weight_item,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,any_missing_item_dimension,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,any_zero_freight_item,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,total_freight_zero,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,distance_missing,329,267,81.155015,17,5.1671733,0,0,0,0,,,True,True
+by_year,2016,distance_zero,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,raw_customer_zip_unmatched,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,raw_seller_zip_unmatched,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,zip_has_screened_geo_point,329,267,81.155015,0,0,0,,0,0,,,True,False
+by_year,2016,any_candidate_missing,329,267,81.155015,17,5.1671733,0,0,0,0,,,True,True
+by_year,2016,labeled_complete_candidate_hypothetical,329,267,81.155015,267,81.155015,267,100,4,3,1.4981273,1.1235955,False,False
+by_year,2016,tukey_candidate:seller_customer_distance_km,329,267,81.155015,34,10.334347,27,79.411765,1,0,3.7037037,0,True,True
+by_year,2016,tukey_candidate:freight_value,329,267,81.155015,30,9.118541,23,76.666667,1,0,4.3478261,0,True,True
+by_year,2016,tukey_candidate:order_weight_g,329,267,81.155015,48,14.589666,42,87.5,1,0,2.3809524,0,True,True
+by_year,2016,tukey_candidate:order_volume_cm3,329,267,81.155015,40,12.158055,35,87.5,1,0,2.8571429,0,True,True
+by_year,2016,tukey_candidate:item_count,329,267,81.155015,36,10.942249,30,83.333333,1,1,3.3333333,3.3333333,True,True
+by_year,2017,unlabeled,45101,43426,96.286113,1675,3.7138866,0,0,0,0,,,True,True
+by_year,2017,missing_actual,45101,43426,96.286113,1675,3.7138866,0,0,0,0,,,True,True
+by_year,2017,missing_estimate,45101,43426,96.286113,0,0,0,,0,0,,,True,False
+by_year,2017,missing_purchase,45101,43426,96.286113,0,0,0,,0,0,,,True,False
+by_year,2017,chronology_flag,45101,43426,96.286113,103,0.22837631,102,99.029126,6,5,5.8823529,4.9019608,False,False
+by_year,2017,no_items,45101,43426,96.286113,522,1.1574023,0,0,0,0,,,True,True
+by_year,2017,multi_item,45101,43426,96.286113,4444,9.8534401,4356,98.019802,248,212,5.6932966,4.8668503,False,False
+by_year,2017,multi_seller,45101,43426,96.286113,478,1.0598435,478,100,9,7,1.8828452,1.4644351,False,False
+by_year,2017,any_zero_weight_item,45101,43426,96.286113,0,0,0,,0,0,,,True,False
+by_year,2017,any_missing_weight_item,45101,43426,96.286113,16,0.035475932,16,100,0,0,0,0,True,False
+by_year,2017,any_missing_item_dimension,45101,43426,96.286113,16,0.035475932,16,100,0,0,0,0,True,False
+by_year,2017,any_zero_freight_item,45101,43426,96.286113,11,0.024389703,11,100,0,0,0,0,True,False
+by_year,2017,total_freight_zero,45101,43426,96.286113,10,0.022172457,10,100,0,0,0,0,True,False
+by_year,2017,distance_missing,45101,43426,96.286113,759,1.6828895,226,29.776021,19,15,8.4070796,6.6371681,False,True
+by_year,2017,distance_zero,45101,43426,96.286113,9,0.019955212,9,100,0,0,0,0,True,False
+by_year,2017,raw_customer_zip_unmatched,45101,43426,96.286113,125,0.27715572,114,91.2,12,8,10.526316,7.0175439,False,False
+by_year,2017,raw_seller_zip_unmatched,45101,43426,96.286113,116,0.25720051,113,97.413793,7,7,6.1946903,6.1946903,False,False
+by_year,2017,zip_has_screened_geo_point,45101,43426,96.286113,17,0.037693178,17,100,2,2,11.764706,11.764706,True,False
+by_year,2017,any_candidate_missing,45101,43426,96.286113,775,1.7183654,242,31.225806,19,15,7.8512397,6.1983471,False,True
+by_year,2017,labeled_complete_candidate_hypothetical,45101,43426,96.286113,43184,95.74954,43184,100,2859,2438,6.6205076,5.6456095,False,False
+by_year,2017,tukey_candidate:seller_customer_distance_km,45101,43426,96.286113,3632,8.0530365,3519,96.888767,395,353,11.22478,10.031259,False,False
+by_year,2017,tukey_candidate:freight_value,45101,43426,96.286113,3919,8.689386,3782,96.50421,328,296,8.67266,7.8265468,False,False
+by_year,2017,tukey_candidate:order_weight_g,45101,43426,96.286113,6423,14.241369,6250,97.306555,481,428,7.696,6.848,False,False
+by_year,2017,tukey_candidate:order_volume_cm3,45101,43426,96.286113,4565,10.121727,4432,97.086528,364,328,8.2129964,7.400722,False,False
+by_year,2017,tukey_candidate:item_count,45101,43426,96.286113,4444,9.8534401,4356,98.019802,248,212,5.6932966,4.8668503,False,False
+by_year,2018,unlabeled,54011,52777,97.71528,1234,2.2847198,0,0,0,0,,,True,True
+by_year,2018,missing_actual,54011,52777,97.71528,1233,2.2828683,0,0,0,0,,,True,True
+by_year,2018,missing_estimate,54011,52777,97.71528,0,0,0,,0,0,,,True,False
+by_year,2018,missing_purchase,54011,52777,97.71528,0,0,0,,0,0,,,True,False
+by_year,2018,chronology_flag,54011,52777,97.71528,1275,2.3606302,1267,99.372549,27,19,2.1310182,1.4996054,False,False
+by_year,2018,no_items,54011,52777,97.71528,236,0.43694803,0,0,0,0,,,True,True
+by_year,2018,multi_item,54011,52777,97.71528,5323,9.8553998,5249,98.609807,380,297,7.2394742,5.6582206,False,False
+by_year,2018,multi_seller,54011,52777,97.71528,796,1.4737739,794,99.748744,9,6,1.1335013,0.75566751,False,False
+by_year,2018,any_zero_weight_item,54011,52777,97.71528,6,0.011108848,6,100,0,0,0,0,True,False
+by_year,2018,any_missing_weight_item,54011,52777,97.71528,0,0,0,,0,0,,,True,False
+by_year,2018,any_missing_item_dimension,54011,52777,97.71528,0,0,0,,0,0,,,True,False
+by_year,2018,any_zero_freight_item,54011,52777,97.71528,328,0.6072837,326,99.390244,14,10,4.2944785,3.0674847,False,False
+by_year,2018,total_freight_zero,54011,52777,97.71528,328,0.6072837,326,99.390244,14,10,4.2944785,3.0674847,False,False
+by_year,2018,distance_missing,54011,52777,97.71528,493,0.91277703,255,51.724138,32,30,12.54902,11.764706,False,True
+by_year,2018,distance_zero,54011,52777,97.71528,14,0.025920646,14,100,2,1,14.285714,7.1428571,True,False
+by_year,2018,raw_customer_zip_unmatched,54011,52777,97.71528,153,0.28327563,150,98.039216,17,16,11.333333,10.666667,False,False
+by_year,2018,raw_seller_zip_unmatched,54011,52777,97.71528,104,0.19255337,104,100,14,13,13.461538,12.5,False,False
+by_year,2018,zip_has_screened_geo_point,54011,52777,97.71528,34,0.06295014,33,97.058824,9,9,27.272727,27.272727,True,False
+by_year,2018,any_candidate_missing,54011,52777,97.71528,493,0.91277703,255,51.724138,32,30,12.54902,11.764706,False,True
+by_year,2018,labeled_complete_candidate_hypothetical,54011,52777,97.71528,52522,97.243154,52522,100,4912,4048,9.3522714,7.7072465,False,False
+by_year,2018,tukey_candidate:seller_customer_distance_km,54011,52777,97.71528,3985,7.3781267,3876,97.264743,609,540,15.712074,13.931889,False,False
+by_year,2018,tukey_candidate:freight_value,54011,52777,97.71528,5992,11.094036,5862,97.830441,611,524,10.423064,8.9389287,False,False
+by_year,2018,tukey_candidate:order_weight_g,54011,52777,97.71528,7333,13.576864,7189,98.036274,724,608,10.070942,8.4573654,False,False
+by_year,2018,tukey_candidate:order_volume_cm3,54011,52777,97.71528,4559,8.4408732,4462,97.87234,466,401,10.443747,8.9870013,False,False
+by_year,2018,tukey_candidate:item_count,54011,52777,97.71528,5323,9.8553998,5249,98.609807,380,297,7.2394742,5.6582206,False,False
+by_status,approved,unlabeled,2,0,0,2,100,0,0,0,0,,,True,True
+by_status,approved,missing_actual,2,0,0,2,100,0,0,0,0,,,True,True
+by_status,approved,missing_estimate,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,missing_purchase,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,chronology_flag,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,no_items,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,multi_item,2,0,0,1,50,0,0,0,0,,,True,True
+by_status,approved,multi_seller,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,any_zero_weight_item,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,any_missing_weight_item,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,any_missing_item_dimension,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,any_zero_freight_item,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,total_freight_zero,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,distance_missing,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,distance_zero,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,raw_customer_zip_unmatched,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,raw_seller_zip_unmatched,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,zip_has_screened_geo_point,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,any_candidate_missing,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,labeled_complete_candidate_hypothetical,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,tukey_candidate:seller_customer_distance_km,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,tukey_candidate:freight_value,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,tukey_candidate:order_weight_g,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,tukey_candidate:order_volume_cm3,2,0,0,0,0,0,,0,0,,,True,False
+by_status,approved,tukey_candidate:item_count,2,0,0,1,50,0,0,0,0,,,True,True
+by_status,canceled,unlabeled,625,0,0,625,100,0,0,0,0,,,True,True
+by_status,canceled,missing_actual,625,0,0,619,99.04,0,0,0,0,,,True,True
+by_status,canceled,missing_estimate,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,missing_purchase,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,chronology_flag,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,no_items,625,0,0,164,26.24,0,0,0,0,,,True,True
+by_status,canceled,multi_item,625,0,0,41,6.56,0,0,0,0,,,True,True
+by_status,canceled,multi_seller,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,any_zero_weight_item,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,any_missing_weight_item,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,any_missing_item_dimension,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,any_zero_freight_item,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,total_freight_zero,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,distance_missing,625,0,0,166,26.56,0,0,0,0,,,True,True
+by_status,canceled,distance_zero,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,raw_customer_zip_unmatched,625,0,0,2,0.32,0,0,0,0,,,True,True
+by_status,canceled,raw_seller_zip_unmatched,625,0,0,1,0.16,0,0,0,0,,,True,True
+by_status,canceled,zip_has_screened_geo_point,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,any_candidate_missing,625,0,0,166,26.56,0,0,0,0,,,True,True
+by_status,canceled,labeled_complete_candidate_hypothetical,625,0,0,0,0,0,,0,0,,,True,False
+by_status,canceled,tukey_candidate:seller_customer_distance_km,625,0,0,23,3.68,0,0,0,0,,,True,True
+by_status,canceled,tukey_candidate:freight_value,625,0,0,60,9.6,0,0,0,0,,,True,True
+by_status,canceled,tukey_candidate:order_weight_g,625,0,0,67,10.72,0,0,0,0,,,True,True
+by_status,canceled,tukey_candidate:order_volume_cm3,625,0,0,50,8,0,0,0,0,,,True,True
+by_status,canceled,tukey_candidate:item_count,625,0,0,41,6.56,0,0,0,0,,,True,True
+by_status,created,unlabeled,5,0,0,5,100,0,0,0,0,,,True,True
+by_status,created,missing_actual,5,0,0,5,100,0,0,0,0,,,True,True
+by_status,created,missing_estimate,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,missing_purchase,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,chronology_flag,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,no_items,5,0,0,5,100,0,0,0,0,,,True,True
+by_status,created,multi_item,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,multi_seller,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,any_zero_weight_item,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,any_missing_weight_item,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,any_missing_item_dimension,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,any_zero_freight_item,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,total_freight_zero,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,distance_missing,5,0,0,5,100,0,0,0,0,,,True,True
+by_status,created,distance_zero,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,raw_customer_zip_unmatched,5,0,0,1,20,0,0,0,0,,,True,True
+by_status,created,raw_seller_zip_unmatched,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,zip_has_screened_geo_point,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,any_candidate_missing,5,0,0,5,100,0,0,0,0,,,True,True
+by_status,created,labeled_complete_candidate_hypothetical,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,tukey_candidate:seller_customer_distance_km,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,tukey_candidate:freight_value,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,tukey_candidate:order_weight_g,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,tukey_candidate:order_volume_cm3,5,0,0,0,0,0,,0,0,,,True,False
+by_status,created,tukey_candidate:item_count,5,0,0,0,0,0,,0,0,,,True,False
+by_status,delivered,unlabeled,96478,96470,99.991708,8,0.0082920459,0,0,0,0,,,True,True
+by_status,delivered,missing_actual,96478,96470,99.991708,8,0.0082920459,0,0,0,0,,,True,True
+by_status,delivered,missing_estimate,96478,96470,99.991708,0,0,0,,0,0,,,True,False
+by_status,delivered,missing_purchase,96478,96470,99.991708,0,0,0,,0,0,,,True,False
+by_status,delivered,chronology_flag,96478,96470,99.991708,1373,1.4231224,1373,100,33,24,2.403496,1.7479971,False,False
+by_status,delivered,no_items,96478,96470,99.991708,0,0,0,,0,0,,,True,False
+by_status,delivered,multi_item,96478,96470,99.991708,9635,9.9867327,9635,100,629,510,6.5282823,5.2932019,False,False
+by_status,delivered,multi_seller,96478,96470,99.991708,1275,1.3215448,1275,100,18,13,1.4117647,1.0196078,False,False
+by_status,delivered,any_zero_weight_item,96478,96470,99.991708,6,0.0062190344,6,100,0,0,0,0,True,False
+by_status,delivered,any_missing_weight_item,96478,96470,99.991708,16,0.016584092,16,100,0,0,0,0,True,False
+by_status,delivered,any_missing_item_dimension,96478,96470,99.991708,16,0.016584092,16,100,0,0,0,0,True,False
+by_status,delivered,any_zero_freight_item,96478,96470,99.991708,337,0.34930243,337,100,14,10,4.1543027,2.9673591,False,False
+by_status,delivered,total_freight_zero,96478,96470,99.991708,336,0.34826593,336,100,14,10,4.1666667,2.9761905,False,False
+by_status,delivered,distance_missing,96478,96470,99.991708,481,0.49855926,481,100,51,45,10.602911,9.3555094,False,False
+by_status,delivered,distance_zero,96478,96470,99.991708,23,0.023839632,23,100,2,1,8.6956522,4.3478261,True,False
+by_status,delivered,raw_customer_zip_unmatched,96478,96470,99.991708,264,0.27363751,264,100,29,24,10.984848,9.0909091,False,False
+by_status,delivered,raw_seller_zip_unmatched,96478,96470,99.991708,217,0.22492174,217,100,21,20,9.6774194,9.2165899,False,False
+by_status,delivered,zip_has_screened_geo_point,96478,96470,99.991708,50,0.051825287,50,100,11,11,22,22,True,False
+by_status,delivered,any_candidate_missing,96478,96470,99.991708,497,0.51514335,497,100,51,45,10.261569,9.054326,False,False
+by_status,delivered,labeled_complete_candidate_hypothetical,96478,96470,99.991708,95973,99.476565,95973,100,7775,6489,8.1012368,6.7612766,False,False
+by_status,delivered,tukey_candidate:seller_customer_distance_km,96478,96470,99.991708,7422,7.6929455,7422,100,1005,893,13.540825,12.031797,False,False
+by_status,delivered,tukey_candidate:freight_value,96478,96470,99.991708,9667,10.019901,9667,100,940,820,9.7238026,8.4824661,False,False
+by_status,delivered,tukey_candidate:order_weight_g,96478,96470,99.991708,13482,13.97417,13481,99.992583,1206,1036,8.9459239,7.6848898,False,False
+by_status,delivered,tukey_candidate:order_volume_cm3,96478,96470,99.991708,8929,9.2549597,8929,100,831,729,9.3067533,8.1644081,False,False
+by_status,delivered,tukey_candidate:item_count,96478,96470,99.991708,9635,9.9867327,9635,100,629,510,6.5282823,5.2932019,False,False
+by_status,invoiced,unlabeled,314,0,0,314,100,0,0,0,0,,,True,True
+by_status,invoiced,missing_actual,314,0,0,314,100,0,0,0,0,,,True,True
+by_status,invoiced,missing_estimate,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,missing_purchase,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,chronology_flag,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,no_items,314,0,0,2,0.63694268,0,0,0,0,,,True,True
+by_status,invoiced,multi_item,314,0,0,30,9.5541401,0,0,0,0,,,True,True
+by_status,invoiced,multi_seller,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,any_zero_weight_item,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,any_missing_weight_item,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,any_missing_item_dimension,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,any_zero_freight_item,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,total_freight_zero,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,distance_missing,314,0,0,5,1.5923567,0,0,0,0,,,True,True
+by_status,invoiced,distance_zero,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,raw_customer_zip_unmatched,314,0,0,1,0.31847134,0,0,0,0,,,True,True
+by_status,invoiced,raw_seller_zip_unmatched,314,0,0,2,0.63694268,0,0,0,0,,,True,True
+by_status,invoiced,zip_has_screened_geo_point,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,any_candidate_missing,314,0,0,5,1.5923567,0,0,0,0,,,True,True
+by_status,invoiced,labeled_complete_candidate_hypothetical,314,0,0,0,0,0,,0,0,,,True,False
+by_status,invoiced,tukey_candidate:seller_customer_distance_km,314,0,0,18,5.7324841,0,0,0,0,,,True,True
+by_status,invoiced,tukey_candidate:freight_value,314,0,0,39,12.420382,0,0,0,0,,,True,True
+by_status,invoiced,tukey_candidate:order_weight_g,314,0,0,43,13.694268,0,0,0,0,,,True,True
+by_status,invoiced,tukey_candidate:order_volume_cm3,314,0,0,34,10.828025,0,0,0,0,,,True,True
+by_status,invoiced,tukey_candidate:item_count,314,0,0,30,9.5541401,0,0,0,0,,,True,True
+by_status,processing,unlabeled,301,0,0,301,100,0,0,0,0,,,True,True
+by_status,processing,missing_actual,301,0,0,301,100,0,0,0,0,,,True,True
+by_status,processing,missing_estimate,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,missing_purchase,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,chronology_flag,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,no_items,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,multi_item,301,0,0,33,10.963455,0,0,0,0,,,True,True
+by_status,processing,multi_seller,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,any_zero_weight_item,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,any_missing_weight_item,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,any_missing_item_dimension,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,any_zero_freight_item,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,total_freight_zero,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,distance_missing,301,0,0,1,0.33222591,0,0,0,0,,,True,True
+by_status,processing,distance_zero,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,raw_customer_zip_unmatched,301,0,0,1,0.33222591,0,0,0,0,,,True,True
+by_status,processing,raw_seller_zip_unmatched,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,zip_has_screened_geo_point,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,any_candidate_missing,301,0,0,1,0.33222591,0,0,0,0,,,True,True
+by_status,processing,labeled_complete_candidate_hypothetical,301,0,0,0,0,0,,0,0,,,True,False
+by_status,processing,tukey_candidate:seller_customer_distance_km,301,0,0,35,11.627907,0,0,0,0,,,True,True
+by_status,processing,tukey_candidate:freight_value,301,0,0,45,14.950166,0,0,0,0,,,True,True
+by_status,processing,tukey_candidate:order_weight_g,301,0,0,43,14.285714,0,0,0,0,,,True,True
+by_status,processing,tukey_candidate:order_volume_cm3,301,0,0,46,15.282392,0,0,0,0,,,True,True
+by_status,processing,tukey_candidate:item_count,301,0,0,33,10.963455,0,0,0,0,,,True,True
+by_status,shipped,unlabeled,1107,0,0,1107,100,0,0,0,0,,,True,True
+by_status,shipped,missing_actual,1107,0,0,1107,100,0,0,0,0,,,True,True
+by_status,shipped,missing_estimate,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,missing_purchase,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,chronology_flag,1107,0,0,9,0.81300813,0,0,0,0,,,True,True
+by_status,shipped,no_items,1107,0,0,1,0.090334237,0,0,0,0,,,True,True
+by_status,shipped,multi_item,1107,0,0,62,5.6007227,0,0,0,0,,,True,True
+by_status,shipped,multi_seller,1107,0,0,2,0.18066847,0,0,0,0,,,True,True
+by_status,shipped,any_zero_weight_item,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,any_missing_weight_item,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,any_missing_item_dimension,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,any_zero_freight_item,1107,0,0,2,0.18066847,0,0,0,0,,,True,True
+by_status,shipped,total_freight_zero,1107,0,0,2,0.18066847,0,0,0,0,,,True,True
+by_status,shipped,distance_missing,1107,0,0,8,0.72267389,0,0,0,0,,,True,True
+by_status,shipped,distance_zero,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,raw_customer_zip_unmatched,1107,0,0,7,0.63233966,0,0,0,0,,,True,True
+by_status,shipped,raw_seller_zip_unmatched,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,zip_has_screened_geo_point,1107,0,0,1,0.090334237,0,0,0,0,,,True,True
+by_status,shipped,any_candidate_missing,1107,0,0,8,0.72267389,0,0,0,0,,,True,True
+by_status,shipped,labeled_complete_candidate_hypothetical,1107,0,0,0,0,0,,0,0,,,True,False
+by_status,shipped,tukey_candidate:seller_customer_distance_km,1107,0,0,152,13.730804,0,0,0,0,,,True,True
+by_status,shipped,tukey_candidate:freight_value,1107,0,0,130,11.743451,0,0,0,0,,,True,True
+by_status,shipped,tukey_candidate:order_weight_g,1107,0,0,169,15.266486,0,0,0,0,,,True,True
+by_status,shipped,tukey_candidate:order_volume_cm3,1107,0,0,104,9.3947606,0,0,0,0,,,True,True
+by_status,shipped,tukey_candidate:item_count,1107,0,0,62,5.6007227,0,0,0,0,,,True,True
+by_status,unavailable,unlabeled,609,0,0,609,100,0,0,0,0,,,True,True
+by_status,unavailable,missing_actual,609,0,0,609,100,0,0,0,0,,,True,True
+by_status,unavailable,missing_estimate,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,missing_purchase,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,chronology_flag,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,no_items,609,0,0,603,99.014778,0,0,0,0,,,True,True
+by_status,unavailable,multi_item,609,0,0,1,0.16420361,0,0,0,0,,,True,True
+by_status,unavailable,multi_seller,609,0,0,1,0.16420361,0,0,0,0,,,True,True
+by_status,unavailable,any_zero_weight_item,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,any_missing_weight_item,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,any_missing_item_dimension,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,any_zero_freight_item,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,total_freight_zero,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,distance_missing,609,0,0,603,99.014778,0,0,0,0,,,True,True
+by_status,unavailable,distance_zero,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,raw_customer_zip_unmatched,609,0,0,2,0.32840722,0,0,0,0,,,True,True
+by_status,unavailable,raw_seller_zip_unmatched,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,zip_has_screened_geo_point,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,any_candidate_missing,609,0,0,603,99.014778,0,0,0,0,,,True,True
+by_status,unavailable,labeled_complete_candidate_hypothetical,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,tukey_candidate:seller_customer_distance_km,609,0,0,1,0.16420361,0,0,0,0,,,True,True
+by_status,unavailable,tukey_candidate:freight_value,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,tukey_candidate:order_weight_g,609,0,0,0,0,0,,0,0,,,True,False
+by_status,unavailable,tukey_candidate:order_volume_cm3,609,0,0,1,0.16420361,0,0,0,0,,,True,True
+by_status,unavailable,tukey_candidate:item_count,609,0,0,1,0.16420361,0,0,0,0,,,True,True
+label_availability,Có nhãn tạm,unlabeled,96470,96470,100,0,0,0,,0,0,,,True,False
+label_availability,Có nhãn tạm,missing_actual,96470,96470,100,0,0,0,,0,0,,,True,False
+label_availability,Có nhãn tạm,missing_estimate,96470,96470,100,0,0,0,,0,0,,,True,False
+label_availability,Có nhãn tạm,missing_purchase,96470,96470,100,0,0,0,,0,0,,,True,False
+label_availability,Có nhãn tạm,chronology_flag,96470,96470,100,1373,1.4232404,1373,100,33,24,2.403496,1.7479971,False,False
+label_availability,Có nhãn tạm,no_items,96470,96470,100,0,0,0,,0,0,,,True,False
+label_availability,Có nhãn tạm,multi_item,96470,96470,100,9635,9.9875609,9635,100,629,510,6.5282823,5.2932019,False,False
+label_availability,Có nhãn tạm,multi_seller,96470,96470,100,1275,1.3216544,1275,100,18,13,1.4117647,1.0196078,False,False
+label_availability,Có nhãn tạm,any_zero_weight_item,96470,96470,100,6,0.0062195501,6,100,0,0,0,0,True,False
+label_availability,Có nhãn tạm,any_missing_weight_item,96470,96470,100,16,0.016585467,16,100,0,0,0,0,True,False
+label_availability,Có nhãn tạm,any_missing_item_dimension,96470,96470,100,16,0.016585467,16,100,0,0,0,0,True,False
+label_availability,Có nhãn tạm,any_zero_freight_item,96470,96470,100,337,0.3493314,337,100,14,10,4.1543027,2.9673591,False,False
+label_availability,Có nhãn tạm,total_freight_zero,96470,96470,100,336,0.34829481,336,100,14,10,4.1666667,2.9761905,False,False
+label_availability,Có nhãn tạm,distance_missing,96470,96470,100,481,0.4986006,481,100,51,45,10.602911,9.3555094,False,False
+label_availability,Có nhãn tạm,distance_zero,96470,96470,100,23,0.023841609,23,100,2,1,8.6956522,4.3478261,True,False
+label_availability,Có nhãn tạm,raw_customer_zip_unmatched,96470,96470,100,264,0.27366021,264,100,29,24,10.984848,9.0909091,False,False
+label_availability,Có nhãn tạm,raw_seller_zip_unmatched,96470,96470,100,217,0.2249404,217,100,21,20,9.6774194,9.2165899,False,False
+label_availability,Có nhãn tạm,zip_has_screened_geo_point,96470,96470,100,50,0.051829584,50,100,11,11,22,22,True,False
+label_availability,Có nhãn tạm,any_candidate_missing,96470,96470,100,497,0.51518607,497,100,51,45,10.261569,9.054326,False,False
+label_availability,Có nhãn tạm,labeled_complete_candidate_hypothetical,96470,96470,100,95973,99.484814,95973,100,7775,6489,8.1012368,6.7612766,False,False
+label_availability,Có nhãn tạm,tukey_candidate:seller_customer_distance_km,96470,96470,100,7422,7.6935835,7422,100,1005,893,13.540825,12.031797,False,False
+label_availability,Có nhãn tạm,tukey_candidate:freight_value,96470,96470,100,9667,10.020732,9667,100,940,820,9.7238026,8.4824661,False,False
+label_availability,Có nhãn tạm,tukey_candidate:order_weight_g,96470,96470,100,13481,13.974293,13481,100,1206,1036,8.9459239,7.6848898,False,False
+label_availability,Có nhãn tạm,tukey_candidate:order_volume_cm3,96470,96470,100,8929,9.2557272,8929,100,831,729,9.3067533,8.1644081,False,False
+label_availability,Có nhãn tạm,tukey_candidate:item_count,96470,96470,100,9635,9.9875609,9635,100,629,510,6.5282823,5.2932019,False,False
+label_availability,Thiếu nhãn tạm,unlabeled,2971,0,0,2971,100,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,missing_actual,2971,0,0,2965,99.798048,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,missing_estimate,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,missing_purchase,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,chronology_flag,2971,0,0,9,0.30292831,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,no_items,2971,0,0,775,26.085493,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,multi_item,2971,0,0,168,5.6546617,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,multi_seller,2971,0,0,3,0.1009761,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,any_zero_weight_item,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,any_missing_weight_item,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,any_missing_item_dimension,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,any_zero_freight_item,2971,0,0,2,0.067317402,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,total_freight_zero,2971,0,0,2,0.067317402,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,distance_missing,2971,0,0,788,26.523056,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,distance_zero,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,raw_customer_zip_unmatched,2971,0,0,14,0.47122181,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,raw_seller_zip_unmatched,2971,0,0,3,0.1009761,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,zip_has_screened_geo_point,2971,0,0,1,0.033658701,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,any_candidate_missing,2971,0,0,788,26.523056,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,labeled_complete_candidate_hypothetical,2971,0,0,0,0,0,,0,0,,,True,False
+label_availability,Thiếu nhãn tạm,tukey_candidate:seller_customer_distance_km,2971,0,0,229,7.7078425,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,tukey_candidate:freight_value,2971,0,0,274,9.222484,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,tukey_candidate:order_weight_g,2971,0,0,323,10.87176,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,tukey_candidate:order_volume_cm3,2971,0,0,235,7.9097947,0,0,0,0,,,True,True
+label_availability,Thiếu nhãn tạm,tukey_candidate:item_count,2971,0,0,168,5.6546617,0,0,0,0,,,True,True

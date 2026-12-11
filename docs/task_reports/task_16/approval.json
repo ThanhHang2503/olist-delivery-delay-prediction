@@ -1,0 +1,19 @@
+{
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "approval_reference": "ĐÓNG TASK 16 VÀ TRIỂN KHAI TASK 17, mục A",
+  "cleanup_files_removed": 10,
+  "closure": "CLOSED_LOCAL",
+  "date": "2026-12-11",
+  "diagnostic_access": "CLOSED",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "final_ui_decision": "DEC-071",
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "reused_checks": "34/34",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "status": "APPROVED",
+  "streamlit_ui_manifest_sha256": "40a3f6fe39c7b78cd16739cf4f2f3de3d6866869a32dd7b92934cd8d273f6c48",
+  "task": "TASK 16",
+  "test": "EVALUATED_LOCKED",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "verified_artifacts": 40
+}

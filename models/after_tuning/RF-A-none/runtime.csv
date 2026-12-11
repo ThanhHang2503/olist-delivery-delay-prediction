@@ -1,0 +1,6 @@
+operation,samples,batch_size,repetitions,warmups,aggregation,seconds,seconds_per_order
+fit_preprocessing,64429,64429,1,0,single,0.03234820000034233,5.020751524987557e-07
+fit_model,64429,64429,1,0,single,6.324962900000173,9.816950286362001e-05
+fit_total,64429,64429,1,0,single,6.357311100000516,9.867157801611876e-05
+inference_preprocess_and_predict_proba,12541,12541,31,3,median,0.321278400000665,2.5618244159210988e-05
+inference_model_only_predict_proba,12541,12541,31,3,median,0.3135290999998688,2.5000326927666756e-05

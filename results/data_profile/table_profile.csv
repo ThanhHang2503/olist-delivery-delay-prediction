@@ -1,0 +1,10 @@
+table,file,rows,columns,bytes,observational_unit,candidate_key,scope,role,research_questions,exact_duplicate_rows
+orders,olist_orders_dataset.csv,99441,8,17654914,Đơn hàng,order_id,in_scope,Nguồn mốc và trạng thái đơn,RQ-01–RQ-07,0
+order_items,olist_order_items_dataset.csv,112650,7,15438671,Dòng mặt hàng của đơn,order_id + order_item_id,in_scope,"Nguồn dòng hàng, phí, người bán và sản phẩm",RQ-03–RQ-07,0
+products,olist_products_dataset.csv,32951,9,2379446,Sản phẩm,product_id,in_scope,Danh mục và thuộc tính sản phẩm,RQ-03–RQ-07,0
+sellers,olist_sellers_dataset.csv,3095,4,174703,Người bán,seller_id,in_scope,Liên kết người bán với vị trí,RQ-03–RQ-07,0
+customers,olist_customers_dataset.csv,99441,5,9033957,Mã khách hàng gắn với đơn,customer_id,in_scope,Vùng và vị trí giao theo mã bưu chính,"RQ-01, RQ-03–RQ-07",0
+geolocation,olist_geolocation_dataset.csv,1000163,5,61273883,Bản ghi tọa độ theo mã bưu chính,ZIP prefix (không duy nhất),in_scope,Nguồn tọa độ đại diện dự kiến,RQ-03–RQ-07,261831
+order_payments,olist_order_payments_dataset.csv,103886,5,5777138,Lần thanh toán trong đơn,order_id + payment_sequential (dự kiến),inventory_only,"Kiểm kê; ngoài sáu bảng đăng ký, mốc thanh toán cần xác minh",Không dùng,0
+order_reviews,olist_order_reviews_dataset.csv,99224,7,14451670,Bản ghi đánh giá,review_id và order_id (tham chiếu),inventory_only,Kiểm kê; phát sinh sau thời điểm dự báo,Không dùng,0
+category_translation,product_category_name_translation.csv,71,2,2613,Ánh xạ tên ngành hàng,product_category_name (dự kiến),inventory_only,"Kiểm kê; bản dịch nhãn, không cần cho bảy biến dự kiến",Không dùng,0

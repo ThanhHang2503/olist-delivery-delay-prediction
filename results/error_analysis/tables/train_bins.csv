@@ -1,0 +1,8 @@
+feature,method,cutoffs_or_levels,missing_bin
+purchase_hour,levels,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]",missing
+is_weekend_order,levels,"[0, 1]",missing
+seller_customer_distance_km,quartiles,"[207.203026497749, 444.009202699305, 805.7873293441223]",missing
+freight_value,quartiles,"[13.93, 16.6, 23.48]",missing
+item_count,quartiles,[1.0],missing
+order_weight_g,quartiles,"[300.0, 800.0, 2133.0]",missing
+order_volume_cm3,quartiles,"[3024.0, 7744.0, 20020.0]",missing

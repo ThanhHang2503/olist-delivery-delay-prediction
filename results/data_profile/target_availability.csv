@@ -1,0 +1,35 @@
+scope,check,count,denominator,rate_pct,classification,note
+orders,status:approved,2,99441,0.002011,status,
+orders,status:canceled,625,99441,0.628513,status,
+orders,status:created,5,99441,0.005028,status,
+orders,status:delivered,96478,99441,97.020344,status,
+orders,status:invoiced,314,99441,0.315765,status,
+orders,status:processing,301,99441,0.302692,status,
+orders,status:shipped,1107,99441,1.113223,status,
+orders,status:unavailable,609,99441,0.612423,status,
+orders,status:non_delivered,2963,99441,2.979656,status,"Toàn bộ trạng thái khác delivered, bao gồm canceled"
+orders,order_purchase_timestamp:missing,0,99441,0.0,coverage,
+orders,order_purchase_timestamp:nonparseable,0,99441,0.0,coverage,
+orders,order_purchase_timestamp:missing_in_delivered,0,96478,0.0,coverage,
+orders,order_approved_at:missing,160,99441,0.160899,coverage,
+orders,order_approved_at:nonparseable,0,99441,0.0,coverage,
+orders,order_approved_at:missing_in_delivered,14,96478,0.014511,coverage,
+orders,order_delivered_carrier_date:missing,1783,99441,1.793023,coverage,
+orders,order_delivered_carrier_date:nonparseable,0,99441,0.0,coverage,
+orders,order_delivered_carrier_date:missing_in_delivered,2,96478,0.002073,coverage,
+orders,order_delivered_customer_date:missing,2965,99441,2.981668,coverage,
+orders,order_delivered_customer_date:nonparseable,0,99441,0.0,coverage,
+orders,order_delivered_customer_date:missing_in_delivered,8,96478,0.008292,coverage,
+orders,order_estimated_delivery_date:missing,0,99441,0.0,coverage,
+orders,order_estimated_delivery_date:nonparseable,0,99441,0.0,coverage,
+orders,order_estimated_delivery_date:missing_in_delivered,0,96478,0.0,coverage,
+orders,both_target_timestamps_parseable,96476,99441,97.018332,coverage,Có cả hai mốc parse được; chưa lọc trạng thái hoặc cờ chronology
+orders,both_target_timestamps_parseable_in_delivered,96470,96478,99.991708,coverage,
+orders,estimated_time_midnight,99441,99441,100.0,coverage,Độ chính xác giờ của mốc dự kiến cần xác minh
+orders,delivery_on_estimated_calendar_day,1292,96476,1.339193,comparison_boundary,Không gán nhãn trễ
+orders,at_least_one_chronology_flag,1382,99441,1.389769,chronology_flag,
+orders,carrier_timestamp_observed,97658,99441,98.206977,coverage,
+orders,purchase_min,2016-09-04 21:15:19,,,scope,"Giờ theo snapshot, không khai báo múi giờ"
+orders,purchase_max,2018-10-17 17:30:18,,,scope,"Giờ theo snapshot, không khai báo múi giờ"
+orders,observed_nonnegative_purchase_to_delivery_pairs,96476,99441,97.018332,label_availability_proxy,
+orders,observed_purchase_to_delivery_max_days,209.628611,,,label_availability_proxy,Chỉ đo thời gian đến giao thực tế; không xác nhận thời điểm nhập nhãn

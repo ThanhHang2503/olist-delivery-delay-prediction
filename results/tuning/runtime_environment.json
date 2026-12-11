@@ -1,0 +1,17 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "inference": {
+    "aggregation": "median",
+    "batch_size": 12541,
+    "repetitions": 31,
+    "warmups": 3
+  },
+  "parallel_trials": 1,
+  "python": "3.12.10",
+  "ram_limit_gib": 8,
+  "rss_scope": "Sampled Python worker peak working set plus peaks of observed concurrent descendants",
+  "system": "Windows-11-10.0.26300-SP0",
+  "timing": "time.perf_counter",
+  "trial_timeout_seconds": 300,
+  "worker_threads_max": 2
+}

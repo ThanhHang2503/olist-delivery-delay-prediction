@@ -1,0 +1,12 @@
+{
+  "access_log_sha256": "009c9fe416fafdf4adc8d13bd9a485a8d15b184a59fb7cc1ce442464ef6459ff",
+  "candidates": 9,
+  "closed_utc": "2026-12-10T08:02:55.557125+00:00",
+  "ordered_prediction_ids_sha256": "6994b58adf95648528ef79993f7fae888eb03e2a364794d53961a4a9f5096aa5",
+  "samples": 14471,
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "session_claimed": true,
+  "started_utc": "2026-12-10T08:02:44.446316+00:00",
+  "status": "EVALUATED_LOCKED",
+  "test_membership_sha256": "900762d2546eb2d35b80409879b7251966f19a841a1624e4cff6868580efd564"
+}

@@ -1,0 +1,15 @@
+{
+  "completed": 5,
+  "estimated_total_search_seconds": 9881.978782399994,
+  "estimator": "Mean pilot worker duration by algorithm times its scheduled trial count",
+  "failed": 0,
+  "pilot_ids": [
+    "LR-B-none-01",
+    "DT-B-none-01",
+    "RF-B-none-01",
+    "LGBM-B-none-01",
+    "RF-B-balanced-01"
+  ],
+  "status": "PILOT_COMPLETE",
+  "timeouts": 0
+}

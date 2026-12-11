@@ -1,0 +1,54 @@
+{
+  "bytes_released": 135156,
+  "count": 10,
+  "files": [
+    {
+      "bytes": 4873,
+      "file": "src/data_processing/__pycache__/build_target.cpython-312.pyc"
+    },
+    {
+      "bytes": 10843,
+      "file": "src/data_processing/__pycache__/clean_data.cpython-312.pyc"
+    },
+    {
+      "bytes": 55821,
+      "file": "src/data_processing/__pycache__/profile_raw_data.cpython-312.pyc"
+    },
+    {
+      "bytes": 19611,
+      "file": "src/eda/__pycache__/data.cpython-312.pyc"
+    },
+    {
+      "bytes": 4421,
+      "file": "src/experimental_design/__pycache__/logistic_explanation.cpython-312.pyc"
+    },
+    {
+      "bytes": 17064,
+      "file": "src/feature_engineering/__pycache__/features.cpython-312.pyc"
+    },
+    {
+      "bytes": 238,
+      "file": "src/streamlit_core/__pycache__/__init__.cpython-312.pyc"
+    },
+    {
+      "bytes": 7725,
+      "file": "src/streamlit_core/__pycache__/inputs.cpython-312.pyc"
+    },
+    {
+      "bytes": 9486,
+      "file": "src/streamlit_core/__pycache__/model.cpython-312.pyc"
+    },
+    {
+      "bytes": 5074,
+      "file": "src/streamlit_core/__pycache__/research.cpython-312.pyc"
+    }
+  ],
+  "retained": [
+    "source datasets and environment",
+    "models and preprocessing",
+    "aggregate and private research evidence",
+    "failed trials and duplicate bytes with separate provenance",
+    "task reports and logs"
+  ],
+  "scope": "Ignored Python bytecode in project source and test directories"
+}

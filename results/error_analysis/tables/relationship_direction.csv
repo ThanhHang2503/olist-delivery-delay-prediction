@@ -1,0 +1,22 @@
+feature,stage,status,samples_nonmissing,late_rate,spearman_nonmissing,direction,reason
+purchase_hour,train,OBSERVED,64429.0,0.06809045616104549,0.008043461554333702,positive,
+purchase_hour,validation,OBSERVED,12541.0,0.042819551869866836,0.01729086823428145,positive,
+purchase_hour,test,OBSERVED,14471.0,0.04284430930827172,0.00900593228941712,positive,
+is_weekend_order,train,OBSERVED,64429.0,0.06809045616104549,-0.009372849360947722,negative,
+is_weekend_order,validation,OBSERVED,12541.0,0.042819551869866836,-0.009178485325359424,negative,
+is_weekend_order,test,OBSERVED,14471.0,0.04284430930827172,-0.032658612111677816,negative,
+seller_customer_distance_km,train,OBSERVED,63648.0,0.06809045616104549,0.06826866852595656,positive,
+seller_customer_distance_km,validation,OBSERVED,12416.0,0.042819551869866836,0.09351987945286587,positive,
+seller_customer_distance_km,test,BLOCKED,,,,,feature absent from saved EXP-10 cohort
+freight_value,train,OBSERVED,64429.0,0.06809045616104549,0.06614173223461221,positive,
+freight_value,validation,OBSERVED,12541.0,0.042819551869866836,0.04703573090057688,positive,
+freight_value,test,BLOCKED,,,,,feature absent from saved EXP-10 cohort
+item_count,train,OBSERVED,64429.0,0.06809045616104549,-0.01308511654361606,negative,
+item_count,validation,OBSERVED,12541.0,0.042819551869866836,-0.021775930599163145,negative,
+item_count,test,BLOCKED,,,,,feature absent from saved EXP-10 cohort
+order_weight_g,train,OBSERVED,64413.0,0.06809045616104549,0.01971802935415395,positive,
+order_weight_g,validation,OBSERVED,12541.0,0.042819551869866836,0.005046986966963939,positive,
+order_weight_g,test,BLOCKED,,,,,feature absent from saved EXP-10 cohort
+order_volume_cm3,train,OBSERVED,64413.0,0.06809045616104549,0.016327096786983596,positive,
+order_volume_cm3,validation,OBSERVED,12541.0,0.042819551869866836,-0.010570974560590177,negative,
+order_volume_cm3,test,BLOCKED,,,,,feature absent from saved EXP-10 cohort

@@ -1,0 +1,123 @@
+{
+  "W16": "DEFERRED",
+  "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+  "artifacts": [
+    {
+      "bytes": 3851,
+      "file": "streamlit_app.py",
+      "sha256": "d2756bbf78dfd4c639a6729af8d6849865e94ce02460e184b21e6735d2e77599",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 68,
+      "file": "src/streamlit_core/__init__.py",
+      "sha256": "57a4072f0a6c9881cf0802cca92ba1193a057314db5c057598fea98522f3c064",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 4810,
+      "file": "src/streamlit_core/inputs.py",
+      "sha256": "a13e86473441568d6a2bf229a6a0372a25efe426c05ef8d6e39a5ecd604b6620",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 5722,
+      "file": "src/streamlit_core/model.py",
+      "sha256": "187485e457cbabc0a8ba1a1a9c333430b3124563188a9285bbf3ba8b2d8985df",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2627,
+      "file": "src/streamlit_core/research.py",
+      "sha256": "b7f8cfed678a47bff6d4e64ce3e8ca5bdc5943759aa1e8bcc5ffe68e679033a3",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2605,
+      "file": "src/experimental_design/logistic_explanation.py",
+      "sha256": "ae5de0197b7bab1d1309d578ae43fc7b1524b2e8c9486862818b0e8015506671",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 365,
+      "file": "requirements.txt",
+      "sha256": "76b899ec5d257ed2406aa53e5a6f1b6bdaea686526897b4681b6d0f8400160f9",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 582,
+      "file": "requirements-streamlit.txt",
+      "sha256": "0ace5264cb0d413addab5c8a54cacf9064dd920714b92fcb858c686d170a59e6",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 186,
+      "file": "examples/prediction_input.csv",
+      "sha256": "c34ca3b718bd851d8deff52d0ecaf9d3795d26f813a77424712d8c23a2992dc3",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 3417,
+      "file": "configs/streamlit_research_catalog.json",
+      "sha256": "f992cc4f2c2535991f5bff26660308f28ee73085a2d540d22cfd7c2b81b0161c",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 13523,
+      "file": "tests/test_streamlit_core.py",
+      "sha256": "18deddeacf0edb56bf615651a67d6a04321aa864f2c40c38767d2c66a207858a",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 5320,
+      "file": "docs/task_reports/task_15/TASK_15_REPORT.md",
+      "sha256": "7436719528cb8b73af80da96a0716d0b05695c92ba8a627cddfd6b2a7a7ff78f",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 934,
+      "file": "docs/task_reports/task_14/approval.json",
+      "sha256": "395748faf19035e62e7fb59d617a32a2e0d03db24e71ac5e83b9e98e5588731a",
+      "visibility": "aggregate"
+    },
+    {
+      "bytes": 2481,
+      "file": "results/streamlit_core/verification.json",
+      "sha256": "3d116a4354f8c4889352325bfb35ea8515a307c87f96fe4926dfb621796d6e76",
+      "visibility": "aggregate"
+    }
+  ],
+  "candidate": "LR-B-before",
+  "decision": "DEC-069",
+  "diagnostic_access": "CLOSED",
+  "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f",
+  "explainability_manifest_sha256": "e2aa79b12682432e61392911cef05d81070b1e85949ae1e61008bf61ad7acf5d",
+  "model_refs": {
+    "model": {
+      "bytes": 630,
+      "file": "models/before_tuning/LR-B/model.joblib",
+      "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+      "visibility": "local"
+    },
+    "preprocessing": {
+      "bytes": 1406,
+      "file": "models/before_tuning/LR-B/preprocessing.joblib",
+      "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+      "visibility": "local"
+    },
+    "threshold": {
+      "bytes": 671,
+      "file": "models/before_tuning/LR-B/threshold.json",
+      "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+      "visibility": "aggregate"
+    }
+  },
+  "official_threshold": 0.07923154557075505,
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "selection": "LOCKED",
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "status": "PASS_PENDING_APPROVAL",
+  "task": "TASK 15",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+  "test_status": "EVALUATED_LOCKED"
+}

@@ -1,0 +1,22 @@
+feature,reference,compared,status,psi,ks_statistic_nonmissing,missing_rate_delta,reason
+purchase_hour,train,validation,OBSERVED,0.004125406240774432,0.012078849764335764,0.0,
+purchase_hour,train,test,OBSERVED,0.00532611593076849,0.010185256640270812,0.0,
+purchase_hour,validation,test,OBSERVED,0.00400832012404961,0.014672614615988233,0.0,
+is_weekend_order,train,validation,OBSERVED,0.002760104494459976,0.02164505754128676,0.0,
+is_weekend_order,train,test,OBSERVED,0.00020384103106358325,0.005404040192075077,0.0,
+is_weekend_order,validation,test,OBSERVED,0.0015399672362060824,0.016241017349211684,0.0,
+seller_customer_distance_km,train,validation,OBSERVED,0.02142754679946689,0.06271356183234594,-0.002154563353948572,
+seller_customer_distance_km,train,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+seller_customer_distance_km,validation,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+freight_value,train,validation,OBSERVED,0.10851538880265432,0.13074922693862756,0.0,
+freight_value,train,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+freight_value,validation,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+item_count,train,validation,OBSERVED,0.0009337799914436874,0.00908647381857497,0.0,
+item_count,train,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+item_count,validation,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+order_weight_g,train,validation,OBSERVED,0.0035543988397404415,0.025218609091996802,-0.00024833537692653927,
+order_weight_g,train,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+order_weight_g,validation,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+order_volume_cm3,train,validation,OBSERVED,0.006603686974555582,0.03641549391632759,-0.00024833537692653927,
+order_volume_cm3,train,test,BLOCKED,,,,feature absent from saved EXP-10 cohort
+order_volume_cm3,validation,test,BLOCKED,,,,feature absent from saved EXP-10 cohort

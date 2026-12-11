@@ -1,0 +1,11 @@
+{
+  "clock": "time.perf_counter (wall-clock seconds)",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "fit_scope": "DummyClassifier.fit only; official fit count 1; no warm-up",
+  "inference_scope": "Positive probability extraction and/or vectorized threshold application",
+  "model_bytes": 418,
+  "python": "3.12.10",
+  "scope": "In-memory full batch; excludes loading, synthetic input creation, I/O and preprocessing",
+  "system": "Windows-11-10.0.26300-SP0",
+  "worker_threads_max": 2
+}

@@ -1,0 +1,76 @@
+{
+  "version": "task06-final-selection-1",
+  "status_required": "LOCKED",
+  "authorizations": [
+    "task10_approval",
+    "approval (student's TASK 11 Test release)"
+  ],
+  "configurations": {
+    "BASELINE": {
+      "algorithm": "baseline",
+      "feature_set": "shared"
+    },
+    "LR-A": {
+      "algorithm": "logistic",
+      "feature_set": "A"
+    },
+    "DT-A": {
+      "algorithm": "decision_tree",
+      "feature_set": "A"
+    },
+    "RF-A": {
+      "algorithm": "random_forest",
+      "feature_set": "A"
+    },
+    "LGBM-A": {
+      "algorithm": "lightgbm",
+      "feature_set": "A"
+    },
+    "LR-B": {
+      "algorithm": "logistic",
+      "feature_set": "B"
+    },
+    "DT-B": {
+      "algorithm": "decision_tree",
+      "feature_set": "B"
+    },
+    "RF-B": {
+      "algorithm": "random_forest",
+      "feature_set": "B"
+    },
+    "LGBM-B": {
+      "algorithm": "lightgbm",
+      "feature_set": "B"
+    }
+  },
+  "required_shared_hashes": [
+    "feature_dataset_sha256",
+    "config_sha256",
+    "split_manifest_sha256",
+    "nominal_membership_sha256",
+    "test_membership_sha256"
+  ],
+  "required_selection_keys": [
+    "main_model_id (Set B)",
+    "control_model_id (Set A)",
+    "configurations"
+  ],
+  "required_configuration_keys": [
+    "status",
+    "algorithm",
+    "feature_set",
+    "features",
+    "hyperparameters",
+    "class_weight",
+    "seed",
+    "interpretation (required for B)",
+    "artifacts"
+  ],
+  "artifact_record": {
+    "model": "file + sha256",
+    "preprocessing": "file + sha256 or baseline not_applicable",
+    "threshold": "file + sha256; JSON binds model/preprocessing hashes and selected partition"
+  },
+  "scope_exception": "Only recorded failed configurations, with separately approved exception and reasons",
+  "access": "One final_evaluation session, no reselection, retuning, calibration or refitting"
+}

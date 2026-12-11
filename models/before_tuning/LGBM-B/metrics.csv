@@ -1,0 +1,3 @@
+ap,pr_auc_trapezoidal,roc_auc,brier,precision,recall,f1,accuracy,precision_defined,threshold,tn,fp,fn,tp,model_id,algorithm,feature_set,mode,samples,partition,cv_ap_mean,cv_ap_std
+0.055031893205311135,0.05465115464912257,0.5815405572444194,0.04206690280664412,0.0,0.0,0.0,0.9571804481301331,False,0.5,12004,0,537,0,LGBM-B,lightgbm,B,default_0_5,12541,effective_validation,N/A,N/A
+0.055031893205311135,0.05465115464912257,0.5815405572444194,0.04206690280664412,0.0625,0.3407821229050279,0.10562770562770563,0.7528905190973607,True,0.08737782937376713,9259,2745,354,183,LGBM-B,lightgbm,B,max_f1_validation,12541,effective_validation,N/A,N/A

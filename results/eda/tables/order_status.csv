@@ -1,0 +1,9 @@
+group,total_orders,labeled_orders,late_a,late_b,flips,chronology_orders,coverage_pct,on_time_a,late_a_pct,on_time_b,late_b_pct,a_minus_b_pp,small_labeled_group,low_label_coverage
+approved,2,0,0,0,0,0,0,0,,0,,,True,True
+canceled,625,0,0,0,0,0,0,0,,0,,,True,True
+created,5,0,0,0,0,0,0,0,,0,,,True,True
+delivered,96478,96470,7826,6534,1292,1373,99.991708,88644,8.1123665,89936,6.7730901,1.3392765,False,False
+invoiced,314,0,0,0,0,0,0,0,,0,,,True,True
+processing,301,0,0,0,0,0,0,0,,0,,,True,True
+shipped,1107,0,0,0,0,9,0,0,,0,,,True,True
+unavailable,609,0,0,0,0,0,0,0,,0,,,True,True

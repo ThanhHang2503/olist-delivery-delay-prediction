@@ -1,0 +1,175 @@
+{
+  "algorithm": "lightgbm",
+  "artifacts": {
+    "metrics": {
+      "bytes": 775,
+      "file": "metrics.csv",
+      "sha256": "7d9d5f0e27f2c7722d4fad4e727a968244c3d80bdf120b8099d05b0d7f0acf86",
+      "visibility": "aggregate"
+    },
+    "model": {
+      "bytes": 38094,
+      "file": "model.joblib",
+      "sha256": "e627d3587f654295819fa4338e1110fa5c55ce50839fa692f9240a14162b4b57",
+      "visibility": "local"
+    },
+    "pr_curve": {
+      "bytes": 654039,
+      "file": "pr_curve.csv",
+      "sha256": "ea4d0da51a25f9da3190c4ba55980a08b0cecc8b17e1fc574359b28549089139",
+      "visibility": "aggregate"
+    },
+    "predictions": {
+      "bytes": 729075,
+      "file": "validation_predictions.csv",
+      "sha256": "5b6fd42aac30bea26262321d665739787e47c32f8af1649ac2c1754c2bf1d558",
+      "visibility": "local"
+    },
+    "preprocessing": {
+      "bytes": 825,
+      "file": "preprocessing.joblib",
+      "sha256": "d7570787ddb450599665635270219cc7cac76ce7f236501eceaa478ec7525cca",
+      "visibility": "local"
+    },
+    "roc_curve": {
+      "bytes": 145385,
+      "file": "roc_curve.csv",
+      "sha256": "8e2f5788efcd4e0391515f3cc3cee5006ef1f2b0df2d5b1725f731c820c0178b",
+      "visibility": "aggregate"
+    },
+    "threshold": {
+      "bytes": 680,
+      "file": "threshold.json",
+      "sha256": "5cbf0473ace1a831339d587e3cfd584b7a562e0e7e33ffdf03d6d58fee3100b3",
+      "visibility": "aggregate"
+    }
+  },
+  "before_tuning_approval_sha256": "93463ea1847b2fe6e895869d9a7775ea0e2dca3a0ff1384b469b9a7a9bd0b3fb",
+  "class_order": [
+    0,
+    1
+  ],
+  "class_weight": "balanced",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "cv_membership_sha256": "d41a051dbb491d5da32d206d65b5a3c8b374da388873a716c2f4295b840312dd",
+  "cv_selection": {
+    "mean_cv_ap": 0.11336885543369629,
+    "std_cv_ap": 0.02380048277129007,
+    "trial": {
+      "algorithm": "lightgbm",
+      "feature_set": "B",
+      "model_id": "LGBM-B",
+      "parameters": {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "n_estimators": 100,
+        "num_leaves": 7,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "seed": 42,
+      "trial_id": "LGBM-B-balanced-05",
+      "trial_order": 5,
+      "weight_mode": "balanced"
+    }
+  },
+  "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+  "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "expected_balanced_fit_weights": [
+    0.5365327604010526,
+    7.343173011169364
+  ],
+  "experiment_id": "EXP-04/05",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "feature_set": "B",
+  "features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "fit_class_counts": [
+    60042,
+    4387
+  ],
+  "fit_count": 1,
+  "fit_partition": "effective_train",
+  "fit_rows": 64429,
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "class_weight": "balanced",
+    "colsample_bytree": 1.0,
+    "deterministic": true,
+    "force_col_wise": true,
+    "importance_type": "split",
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "min_child_samples": 100,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "num_leaves": 7,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 0.1,
+    "reg_lambda": 0.0,
+    "subsample": 0.8,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 1,
+    "verbosity": -1
+  },
+  "interpretation": "conditional_snapshot_research",
+  "library_versions": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.5.2",
+    "kiwisolver": "1.5.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.2.6",
+    "packaging": "26.4",
+    "pandas": "2.3.3",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6"
+  },
+  "model_id": "LGBM-B-balanced",
+  "preprocessing_contract": {
+    "comparison_imputation": "median",
+    "imputation": "native",
+    "scale": []
+  },
+  "python": "3.12.10",
+  "schedule_sha256": "917828827e3669262b306370c7c43b4b05885ff7950384706d9145ef95eab690",
+  "seed": 42,
+  "shortlist_sha256": "54c6ae26ef00ed30f3a571a1b58a2d3d10b745a6d4f708a0cba54347e38c1893",
+  "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+  "status": "AFTER_TUNING",
+  "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67",
+  "transformed_features": [
+    "purchase_hour",
+    "is_weekend_order",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "validation_partition": "effective_validation",
+  "validation_rows": 12541
+}

@@ -1,0 +1,12 @@
+{
+  "cv_retrained_for_verification": false,
+  "cv_trial_statuses": {
+    "COMPLETED": 188,
+    "TIMEOUT": 4
+  },
+  "loaded_holdout_candidates": 16,
+  "probability_reload_absolute_tolerance": 1e-14,
+  "public_manifest_rows": 128,
+  "status": "VERIFIED",
+  "test_lock": "LOCKED"
+}

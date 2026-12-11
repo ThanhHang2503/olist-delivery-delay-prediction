@@ -1,0 +1,54 @@
+{
+  "descendant_count": 0,
+  "error": "WALL_CLOCK_LIMIT",
+  "fit_count": 2,
+  "folds": [
+    {
+      "ap": 0.06642793782204222,
+      "expected_balanced_train_weights": null,
+      "fit_seconds": 92.0002970000005,
+      "fold": 1,
+      "fold_seconds": 92.74554189999981,
+      "train_positives": 746,
+      "train_rows": 24136,
+      "train_sha256": "2051f2f76d74595ff39a8165f3a5c47ba3e6ad148f7bff674b6aade82832fb89",
+      "validation_positives": 626,
+      "validation_rows": 9664,
+      "validation_sha256": "6427d4bff029b1e684d2a715b5ff6506bdde3f28b0a253e9e0620981730f2fc4",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 184930304
+    }
+  ],
+  "identity": {
+    "before_tuning_approval_sha256": "93463ea1847b2fe6e895869d9a7775ea0e2dca3a0ff1384b469b9a7a9bd0b3fb",
+    "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+    "cv_membership_sha256": "d41a051dbb491d5da32d206d65b5a3c8b374da388873a716c2f4295b840312dd",
+    "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+    "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+    "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+    "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+    "schedule_sha256": "917828827e3669262b306370c7c43b4b05885ff7950384706d9145ef95eab690",
+    "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+    "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67"
+  },
+  "peak_rss_bytes": 196268032,
+  "status": "TIMEOUT",
+  "trial": {
+    "algorithm": "random_forest",
+    "feature_set": "B",
+    "model_id": "RF-B",
+    "parameters": {
+      "bootstrap": false,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 15,
+      "min_samples_split": 10,
+      "n_estimators": 300
+    },
+    "seed": 42,
+    "trial_id": "RF-B-none-11",
+    "trial_order": 11,
+    "weight_mode": "none"
+  },
+  "worker_seconds": 1176.1459286999998
+}

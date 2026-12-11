@@ -1,0 +1,725 @@
+feature_x,feature_y,group_key,group_x,group_y,n,late,late_rate
+purchase_hour,,0,00:00,,288,12,0.041666666666666664
+purchase_hour,,1,01:00,,139,4,0.02877697841726619
+purchase_hour,,2,10:00,,787,23,0.029224904701397714
+purchase_hour,,3,11:00,,891,43,0.04826038159371493
+purchase_hour,,4,12:00,,705,34,0.04822695035460993
+purchase_hour,,5,13:00,,832,31,0.037259615384615384
+purchase_hour,,6,14:00,,785,33,0.04203821656050955
+purchase_hour,,7,15:00,,777,34,0.043758043758043756
+purchase_hour,,8,16:00,,872,38,0.04357798165137615
+purchase_hour,,9,17:00,,772,36,0.046632124352331605
+purchase_hour,,10,18:00,,719,41,0.05702364394993046
+purchase_hour,,11,19:00,,742,32,0.0431266846361186
+purchase_hour,,12,02:00,,57,2,0.03508771929824561
+purchase_hour,,13,20:00,,812,39,0.0480295566502463
+purchase_hour,,14,21:00,,785,40,0.050955414012738856
+purchase_hour,,15,22:00,,697,29,0.04160688665710186
+purchase_hour,,16,23:00,,506,19,0.037549407114624504
+purchase_hour,,17,03:00,,34,1,0.029411764705882353
+purchase_hour,,18,04:00,,27,0,0.0
+purchase_hour,,19,05:00,,19,0,0.0
+purchase_hour,,20,06:00,,68,1,0.014705882352941176
+purchase_hour,,21,07:00,,166,10,0.060240963855421686
+purchase_hour,,22,08:00,,424,14,0.0330188679245283
+purchase_hour,,23,09:00,,637,21,0.03296703296703297
+is_weekend_order,,0,Ngày thường,,9890,433,0.04378159757330637
+is_weekend_order,,1,Cuối tuần,,2651,104,0.03923047906450396
+seller_customer_distance_km,,0,≤ 207.20303,,3810,100,0.026246719160104987
+seller_customer_distance_km,,1,"(207.20303, 444.0092]",,3149,105,0.033343918704350585
+seller_customer_distance_km,,2,"(444.0092, 805.78733]",,2895,126,0.043523316062176166
+seller_customer_distance_km,,3,"(805.78733, inf)",,2562,203,0.07923497267759563
+seller_customer_distance_km,,4,Thiếu,,125,3,0.024
+freight_value,,0,≤ 13.93,,4072,130,0.03192534381139489
+freight_value,,1,"(13.93, 16.6]",,1617,58,0.035868893011750155
+freight_value,,2,"(16.6, 23.48]",,3728,189,0.05069742489270386
+freight_value,,3,"(23.48, inf)",,3124,160,0.05121638924455826
+item_count,,0,≤ 1,,11163,495,0.04434291857027681
+item_count,,1,"(1, inf)",,1378,42,0.030478955007256895
+order_weight_g,,0,≤ 300,,3172,111,0.034993694829760405
+order_weight_g,,1,"(2133, inf)",,3135,129,0.04114832535885168
+order_weight_g,,2,"(300, 800]",,3474,169,0.04864709268854347
+order_weight_g,,3,"(800, 2133]",,2760,128,0.0463768115942029
+order_volume_cm3,,0,≤ 3024,,3527,161,0.045647859370569886
+order_volume_cm3,,1,"(20020, inf)",,2908,104,0.03576341127922971
+order_volume_cm3,,2,"(3024, 7744]",,3178,147,0.046255506607929514
+order_volume_cm3,,3,"(7744, 20020]",,2928,125,0.04269125683060109
+purchase_hour,is_weekend_order,0,00:00,Ngày thường,234,6,0.02564102564102564
+purchase_hour,is_weekend_order,1,00:00,Cuối tuần,54,6,0.1111111111111111
+purchase_hour,is_weekend_order,2,01:00,Ngày thường,111,1,0.009009009009009009
+purchase_hour,is_weekend_order,3,01:00,Cuối tuần,28,3,0.10714285714285714
+purchase_hour,is_weekend_order,4,10:00,Ngày thường,646,18,0.02786377708978328
+purchase_hour,is_weekend_order,5,10:00,Cuối tuần,141,5,0.03546099290780142
+purchase_hour,is_weekend_order,6,11:00,Ngày thường,728,35,0.04807692307692308
+purchase_hour,is_weekend_order,7,11:00,Cuối tuần,163,8,0.049079754601226995
+purchase_hour,is_weekend_order,8,12:00,Ngày thường,533,25,0.04690431519699812
+purchase_hour,is_weekend_order,9,12:00,Cuối tuần,172,9,0.05232558139534884
+purchase_hour,is_weekend_order,10,13:00,Ngày thường,662,25,0.0377643504531722
+purchase_hour,is_weekend_order,11,13:00,Cuối tuần,170,6,0.03529411764705882
+purchase_hour,is_weekend_order,12,14:00,Ngày thường,633,29,0.045813586097946286
+purchase_hour,is_weekend_order,13,14:00,Cuối tuần,152,4,0.02631578947368421
+purchase_hour,is_weekend_order,14,15:00,Ngày thường,617,29,0.04700162074554295
+purchase_hour,is_weekend_order,15,15:00,Cuối tuần,160,5,0.03125
+purchase_hour,is_weekend_order,16,16:00,Ngày thường,713,33,0.04628330995792426
+purchase_hour,is_weekend_order,17,16:00,Cuối tuần,159,5,0.031446540880503145
+purchase_hour,is_weekend_order,18,17:00,Ngày thường,623,32,0.051364365971107544
+purchase_hour,is_weekend_order,19,17:00,Cuối tuần,149,4,0.026845637583892617
+purchase_hour,is_weekend_order,20,18:00,Ngày thường,522,29,0.05555555555555555
+purchase_hour,is_weekend_order,21,18:00,Cuối tuần,197,12,0.06091370558375635
+purchase_hour,is_weekend_order,22,19:00,Ngày thường,547,24,0.043875685557586835
+purchase_hour,is_weekend_order,23,19:00,Cuối tuần,195,8,0.041025641025641026
+purchase_hour,is_weekend_order,24,02:00,Ngày thường,44,1,0.022727272727272728
+purchase_hour,is_weekend_order,25,02:00,Cuối tuần,13,1,0.07692307692307693
+purchase_hour,is_weekend_order,26,20:00,Ngày thường,615,29,0.04715447154471545
+purchase_hour,is_weekend_order,27,20:00,Cuối tuần,197,10,0.050761421319796954
+purchase_hour,is_weekend_order,28,21:00,Ngày thường,581,36,0.06196213425129088
+purchase_hour,is_weekend_order,29,21:00,Cuối tuần,204,4,0.0196078431372549
+purchase_hour,is_weekend_order,30,22:00,Ngày thường,520,25,0.04807692307692308
+purchase_hour,is_weekend_order,31,22:00,Cuối tuần,177,4,0.022598870056497175
+purchase_hour,is_weekend_order,32,23:00,Ngày thường,383,12,0.031331592689295036
+purchase_hour,is_weekend_order,33,23:00,Cuối tuần,123,7,0.056910569105691054
+purchase_hour,is_weekend_order,34,03:00,Ngày thường,24,1,0.041666666666666664
+purchase_hour,is_weekend_order,35,03:00,Cuối tuần,10,0,0.0
+purchase_hour,is_weekend_order,36,04:00,Ngày thường,24,0,0.0
+purchase_hour,is_weekend_order,37,04:00,Cuối tuần,3,0,0.0
+purchase_hour,is_weekend_order,38,05:00,Ngày thường,14,0,0.0
+purchase_hour,is_weekend_order,39,05:00,Cuối tuần,5,0,0.0
+purchase_hour,is_weekend_order,40,06:00,Ngày thường,59,1,0.01694915254237288
+purchase_hour,is_weekend_order,41,06:00,Cuối tuần,9,0,0.0
+purchase_hour,is_weekend_order,42,07:00,Ngày thường,137,10,0.072992700729927
+purchase_hour,is_weekend_order,43,07:00,Cuối tuần,29,0,0.0
+purchase_hour,is_weekend_order,44,08:00,Ngày thường,374,13,0.034759358288770054
+purchase_hour,is_weekend_order,45,08:00,Cuối tuần,50,1,0.02
+purchase_hour,is_weekend_order,46,09:00,Ngày thường,546,19,0.0347985347985348
+purchase_hour,is_weekend_order,47,09:00,Cuối tuần,91,2,0.02197802197802198
+purchase_hour,seller_customer_distance_km,0,00:00,≤ 207.20303,91,4,0.04395604395604396
+purchase_hour,seller_customer_distance_km,1,00:00,"(207.20303, 444.0092]",75,1,0.013333333333333334
+purchase_hour,seller_customer_distance_km,2,00:00,"(444.0092, 805.78733]",64,3,0.046875
+purchase_hour,seller_customer_distance_km,3,00:00,"(805.78733, inf)",54,3,0.05555555555555555
+purchase_hour,seller_customer_distance_km,4,00:00,Thiếu,4,1,0.25
+purchase_hour,seller_customer_distance_km,5,01:00,≤ 207.20303,50,0,0.0
+purchase_hour,seller_customer_distance_km,6,01:00,"(207.20303, 444.0092]",42,2,0.047619047619047616
+purchase_hour,seller_customer_distance_km,7,01:00,"(444.0092, 805.78733]",23,0,0.0
+purchase_hour,seller_customer_distance_km,8,01:00,"(805.78733, inf)",22,2,0.09090909090909091
+purchase_hour,seller_customer_distance_km,9,01:00,Thiếu,2,0,0.0
+purchase_hour,seller_customer_distance_km,10,10:00,≤ 207.20303,233,2,0.008583690987124463
+purchase_hour,seller_customer_distance_km,11,10:00,"(207.20303, 444.0092]",194,12,0.061855670103092786
+purchase_hour,seller_customer_distance_km,12,10:00,"(444.0092, 805.78733]",180,4,0.022222222222222223
+purchase_hour,seller_customer_distance_km,13,10:00,"(805.78733, inf)",168,5,0.02976190476190476
+purchase_hour,seller_customer_distance_km,14,10:00,Thiếu,12,0,0.0
+purchase_hour,seller_customer_distance_km,15,11:00,≤ 207.20303,280,9,0.03214285714285714
+purchase_hour,seller_customer_distance_km,16,11:00,"(207.20303, 444.0092]",236,7,0.029661016949152543
+purchase_hour,seller_customer_distance_km,17,11:00,"(444.0092, 805.78733]",175,9,0.05142857142857143
+purchase_hour,seller_customer_distance_km,18,11:00,"(805.78733, inf)",195,18,0.09230769230769231
+purchase_hour,seller_customer_distance_km,19,11:00,Thiếu,5,0,0.0
+purchase_hour,seller_customer_distance_km,20,12:00,≤ 207.20303,216,7,0.032407407407407406
+purchase_hour,seller_customer_distance_km,21,12:00,"(207.20303, 444.0092]",192,6,0.03125
+purchase_hour,seller_customer_distance_km,22,12:00,"(444.0092, 805.78733]",152,10,0.06578947368421052
+purchase_hour,seller_customer_distance_km,23,12:00,"(805.78733, inf)",140,11,0.07857142857142857
+purchase_hour,seller_customer_distance_km,24,12:00,Thiếu,5,0,0.0
+purchase_hour,seller_customer_distance_km,25,13:00,≤ 207.20303,258,4,0.015503875968992248
+purchase_hour,seller_customer_distance_km,26,13:00,"(207.20303, 444.0092]",196,9,0.04591836734693878
+purchase_hour,seller_customer_distance_km,27,13:00,"(444.0092, 805.78733]",205,4,0.01951219512195122
+purchase_hour,seller_customer_distance_km,28,13:00,"(805.78733, inf)",162,14,0.08641975308641975
+purchase_hour,seller_customer_distance_km,29,13:00,Thiếu,11,0,0.0
+purchase_hour,seller_customer_distance_km,30,14:00,≤ 207.20303,231,6,0.025974025974025976
+purchase_hour,seller_customer_distance_km,31,14:00,"(207.20303, 444.0092]",200,7,0.035
+purchase_hour,seller_customer_distance_km,32,14:00,"(444.0092, 805.78733]",186,9,0.04838709677419355
+purchase_hour,seller_customer_distance_km,33,14:00,"(805.78733, inf)",161,11,0.06832298136645963
+purchase_hour,seller_customer_distance_km,34,14:00,Thiếu,7,0,0.0
+purchase_hour,seller_customer_distance_km,35,15:00,≤ 207.20303,237,6,0.02531645569620253
+purchase_hour,seller_customer_distance_km,36,15:00,"(207.20303, 444.0092]",171,8,0.04678362573099415
+purchase_hour,seller_customer_distance_km,37,15:00,"(444.0092, 805.78733]",186,6,0.03225806451612903
+purchase_hour,seller_customer_distance_km,38,15:00,"(805.78733, inf)",174,14,0.08045977011494253
+purchase_hour,seller_customer_distance_km,39,15:00,Thiếu,9,0,0.0
+purchase_hour,seller_customer_distance_km,40,16:00,≤ 207.20303,261,6,0.022988505747126436
+purchase_hour,seller_customer_distance_km,41,16:00,"(207.20303, 444.0092]",215,7,0.03255813953488372
+purchase_hour,seller_customer_distance_km,42,16:00,"(444.0092, 805.78733]",193,9,0.046632124352331605
+purchase_hour,seller_customer_distance_km,43,16:00,"(805.78733, inf)",198,16,0.08080808080808081
+purchase_hour,seller_customer_distance_km,44,16:00,Thiếu,5,0,0.0
+purchase_hour,seller_customer_distance_km,45,17:00,≤ 207.20303,235,5,0.02127659574468085
+purchase_hour,seller_customer_distance_km,46,17:00,"(207.20303, 444.0092]",185,8,0.043243243243243246
+purchase_hour,seller_customer_distance_km,47,17:00,"(444.0092, 805.78733]",179,8,0.0446927374301676
+purchase_hour,seller_customer_distance_km,48,17:00,"(805.78733, inf)",168,15,0.08928571428571429
+purchase_hour,seller_customer_distance_km,49,17:00,Thiếu,5,0,0.0
+purchase_hour,seller_customer_distance_km,50,18:00,≤ 207.20303,213,6,0.028169014084507043
+purchase_hour,seller_customer_distance_km,51,18:00,"(207.20303, 444.0092]",182,4,0.02197802197802198
+purchase_hour,seller_customer_distance_km,52,18:00,"(444.0092, 805.78733]",180,10,0.05555555555555555
+purchase_hour,seller_customer_distance_km,53,18:00,"(805.78733, inf)",138,20,0.14492753623188406
+purchase_hour,seller_customer_distance_km,54,18:00,Thiếu,6,1,0.16666666666666666
+purchase_hour,seller_customer_distance_km,55,19:00,≤ 207.20303,242,6,0.024793388429752067
+purchase_hour,seller_customer_distance_km,56,19:00,"(207.20303, 444.0092]",192,7,0.036458333333333336
+purchase_hour,seller_customer_distance_km,57,19:00,"(444.0092, 805.78733]",172,9,0.05232558139534884
+purchase_hour,seller_customer_distance_km,58,19:00,"(805.78733, inf)",129,10,0.07751937984496124
+purchase_hour,seller_customer_distance_km,59,19:00,Thiếu,7,0,0.0
+purchase_hour,seller_customer_distance_km,60,02:00,≤ 207.20303,20,1,0.05
+purchase_hour,seller_customer_distance_km,61,02:00,"(207.20303, 444.0092]",16,0,0.0
+purchase_hour,seller_customer_distance_km,62,02:00,"(444.0092, 805.78733]",12,0,0.0
+purchase_hour,seller_customer_distance_km,63,02:00,"(805.78733, inf)",9,1,0.1111111111111111
+purchase_hour,seller_customer_distance_km,64,20:00,≤ 207.20303,235,7,0.029787234042553193
+purchase_hour,seller_customer_distance_km,65,20:00,"(207.20303, 444.0092]",219,6,0.0273972602739726
+purchase_hour,seller_customer_distance_km,66,20:00,"(444.0092, 805.78733]",200,11,0.055
+purchase_hour,seller_customer_distance_km,67,20:00,"(805.78733, inf)",148,15,0.10135135135135136
+purchase_hour,seller_customer_distance_km,68,20:00,Thiếu,10,0,0.0
+purchase_hour,seller_customer_distance_km,69,21:00,≤ 207.20303,250,11,0.044
+purchase_hour,seller_customer_distance_km,70,21:00,"(207.20303, 444.0092]",183,6,0.03278688524590164
+purchase_hour,seller_customer_distance_km,71,21:00,"(444.0092, 805.78733]",178,8,0.0449438202247191
+purchase_hour,seller_customer_distance_km,72,21:00,"(805.78733, inf)",161,15,0.09316770186335403
+purchase_hour,seller_customer_distance_km,73,21:00,Thiếu,13,0,0.0
+purchase_hour,seller_customer_distance_km,74,22:00,≤ 207.20303,213,8,0.03755868544600939
+purchase_hour,seller_customer_distance_km,75,22:00,"(207.20303, 444.0092]",193,3,0.015544041450777202
+purchase_hour,seller_customer_distance_km,76,22:00,"(444.0092, 805.78733]",151,10,0.06622516556291391
+purchase_hour,seller_customer_distance_km,77,22:00,"(805.78733, inf)",138,8,0.057971014492753624
+purchase_hour,seller_customer_distance_km,78,22:00,Thiếu,2,0,0.0
+purchase_hour,seller_customer_distance_km,79,23:00,≤ 207.20303,146,2,0.0136986301369863
+purchase_hour,seller_customer_distance_km,80,23:00,"(207.20303, 444.0092]",141,4,0.028368794326241134
+purchase_hour,seller_customer_distance_km,81,23:00,"(444.0092, 805.78733]",114,7,0.06140350877192982
+purchase_hour,seller_customer_distance_km,82,23:00,"(805.78733, inf)",102,6,0.058823529411764705
+purchase_hour,seller_customer_distance_km,83,23:00,Thiếu,3,0,0.0
+purchase_hour,seller_customer_distance_km,84,03:00,≤ 207.20303,8,0,0.0
+purchase_hour,seller_customer_distance_km,85,03:00,"(207.20303, 444.0092]",7,0,0.0
+purchase_hour,seller_customer_distance_km,86,03:00,"(444.0092, 805.78733]",7,0,0.0
+purchase_hour,seller_customer_distance_km,87,03:00,"(805.78733, inf)",12,1,0.08333333333333333
+purchase_hour,seller_customer_distance_km,88,04:00,≤ 207.20303,9,0,0.0
+purchase_hour,seller_customer_distance_km,89,04:00,"(207.20303, 444.0092]",7,0,0.0
+purchase_hour,seller_customer_distance_km,90,04:00,"(444.0092, 805.78733]",8,0,0.0
+purchase_hour,seller_customer_distance_km,91,04:00,"(805.78733, inf)",3,0,0.0
+purchase_hour,seller_customer_distance_km,92,05:00,≤ 207.20303,7,0,0.0
+purchase_hour,seller_customer_distance_km,93,05:00,"(207.20303, 444.0092]",6,0,0.0
+purchase_hour,seller_customer_distance_km,94,05:00,"(444.0092, 805.78733]",5,0,0.0
+purchase_hour,seller_customer_distance_km,95,05:00,"(805.78733, inf)",1,0,0.0
+purchase_hour,seller_customer_distance_km,96,06:00,≤ 207.20303,25,0,0.0
+purchase_hour,seller_customer_distance_km,97,06:00,"(207.20303, 444.0092]",14,0,0.0
+purchase_hour,seller_customer_distance_km,98,06:00,"(444.0092, 805.78733]",10,1,0.1
+purchase_hour,seller_customer_distance_km,99,06:00,"(805.78733, inf)",18,0,0.0
+purchase_hour,seller_customer_distance_km,100,06:00,Thiếu,1,0,0.0
+purchase_hour,seller_customer_distance_km,101,07:00,≤ 207.20303,53,3,0.05660377358490566
+purchase_hour,seller_customer_distance_km,102,07:00,"(207.20303, 444.0092]",42,2,0.047619047619047616
+purchase_hour,seller_customer_distance_km,103,07:00,"(444.0092, 805.78733]",37,1,0.02702702702702703
+purchase_hour,seller_customer_distance_km,104,07:00,"(805.78733, inf)",31,4,0.12903225806451613
+purchase_hour,seller_customer_distance_km,105,07:00,Thiếu,3,0,0.0
+purchase_hour,seller_customer_distance_km,106,08:00,≤ 207.20303,130,4,0.03076923076923077
+purchase_hour,seller_customer_distance_km,107,08:00,"(207.20303, 444.0092]",93,3,0.03225806451612903
+purchase_hour,seller_customer_distance_km,108,08:00,"(444.0092, 805.78733]",113,0,0.0
+purchase_hour,seller_customer_distance_km,109,08:00,"(805.78733, inf)",84,7,0.08333333333333333
+purchase_hour,seller_customer_distance_km,110,08:00,Thiếu,4,0,0.0
+purchase_hour,seller_customer_distance_km,111,09:00,≤ 207.20303,167,3,0.017964071856287425
+purchase_hour,seller_customer_distance_km,112,09:00,"(207.20303, 444.0092]",148,3,0.02027027027027027
+purchase_hour,seller_customer_distance_km,113,09:00,"(444.0092, 805.78733]",165,7,0.04242424242424243
+purchase_hour,seller_customer_distance_km,114,09:00,"(805.78733, inf)",146,7,0.04794520547945205
+purchase_hour,seller_customer_distance_km,115,09:00,Thiếu,11,1,0.09090909090909091
+purchase_hour,freight_value,0,00:00,≤ 13.93,84,3,0.03571428571428571
+purchase_hour,freight_value,1,00:00,"(13.93, 16.6]",40,0,0.0
+purchase_hour,freight_value,2,00:00,"(16.6, 23.48]",79,6,0.0759493670886076
+purchase_hour,freight_value,3,00:00,"(23.48, inf)",85,3,0.03529411764705882
+purchase_hour,freight_value,4,01:00,≤ 13.93,52,1,0.019230769230769232
+purchase_hour,freight_value,5,01:00,"(13.93, 16.6]",19,0,0.0
+purchase_hour,freight_value,6,01:00,"(16.6, 23.48]",36,0,0.0
+purchase_hour,freight_value,7,01:00,"(23.48, inf)",32,3,0.09375
+purchase_hour,freight_value,8,10:00,≤ 13.93,252,5,0.01984126984126984
+purchase_hour,freight_value,9,10:00,"(13.93, 16.6]",94,4,0.0425531914893617
+purchase_hour,freight_value,10,10:00,"(16.6, 23.48]",239,8,0.03347280334728033
+purchase_hour,freight_value,11,10:00,"(23.48, inf)",202,6,0.0297029702970297
+purchase_hour,freight_value,12,11:00,≤ 13.93,313,11,0.03514376996805112
+purchase_hour,freight_value,13,11:00,"(13.93, 16.6]",110,6,0.05454545454545454
+purchase_hour,freight_value,14,11:00,"(16.6, 23.48]",242,12,0.049586776859504134
+purchase_hour,freight_value,15,11:00,"(23.48, inf)",226,14,0.061946902654867256
+purchase_hour,freight_value,16,12:00,≤ 13.93,240,8,0.03333333333333333
+purchase_hour,freight_value,17,12:00,"(13.93, 16.6]",87,2,0.022988505747126436
+purchase_hour,freight_value,18,12:00,"(16.6, 23.48]",216,17,0.0787037037037037
+purchase_hour,freight_value,19,12:00,"(23.48, inf)",162,7,0.043209876543209874
+purchase_hour,freight_value,20,13:00,≤ 13.93,269,6,0.022304832713754646
+purchase_hour,freight_value,21,13:00,"(13.93, 16.6]",99,4,0.04040404040404041
+purchase_hour,freight_value,22,13:00,"(16.6, 23.48]",270,13,0.04814814814814815
+purchase_hour,freight_value,23,13:00,"(23.48, inf)",194,8,0.041237113402061855
+purchase_hour,freight_value,24,14:00,≤ 13.93,238,9,0.037815126050420166
+purchase_hour,freight_value,25,14:00,"(13.93, 16.6]",86,2,0.023255813953488372
+purchase_hour,freight_value,26,14:00,"(16.6, 23.48]",254,13,0.051181102362204724
+purchase_hour,freight_value,27,14:00,"(23.48, inf)",207,9,0.043478260869565216
+purchase_hour,freight_value,28,15:00,≤ 13.93,241,8,0.03319502074688797
+purchase_hour,freight_value,29,15:00,"(13.93, 16.6]",92,1,0.010869565217391304
+purchase_hour,freight_value,30,15:00,"(16.6, 23.48]",234,10,0.042735042735042736
+purchase_hour,freight_value,31,15:00,"(23.48, inf)",210,15,0.07142857142857142
+purchase_hour,freight_value,32,16:00,≤ 13.93,285,9,0.031578947368421054
+purchase_hour,freight_value,33,16:00,"(13.93, 16.6]",114,2,0.017543859649122806
+purchase_hour,freight_value,34,16:00,"(16.6, 23.48]",252,19,0.07539682539682539
+purchase_hour,freight_value,35,16:00,"(23.48, inf)",221,8,0.03619909502262444
+purchase_hour,freight_value,36,17:00,≤ 13.93,249,12,0.04819277108433735
+purchase_hour,freight_value,37,17:00,"(13.93, 16.6]",86,4,0.046511627906976744
+purchase_hour,freight_value,38,17:00,"(16.6, 23.48]",234,8,0.03418803418803419
+purchase_hour,freight_value,39,17:00,"(23.48, inf)",203,12,0.059113300492610835
+purchase_hour,freight_value,40,18:00,≤ 13.93,245,9,0.036734693877551024
+purchase_hour,freight_value,41,18:00,"(13.93, 16.6]",97,5,0.05154639175257732
+purchase_hour,freight_value,42,18:00,"(16.6, 23.48]",203,11,0.054187192118226604
+purchase_hour,freight_value,43,18:00,"(23.48, inf)",174,16,0.09195402298850575
+purchase_hour,freight_value,44,19:00,≤ 13.93,230,7,0.030434782608695653
+purchase_hour,freight_value,45,19:00,"(13.93, 16.6]",124,8,0.06451612903225806
+purchase_hour,freight_value,46,19:00,"(16.6, 23.48]",218,7,0.03211009174311927
+purchase_hour,freight_value,47,19:00,"(23.48, inf)",170,10,0.058823529411764705
+purchase_hour,freight_value,48,02:00,≤ 13.93,19,1,0.05263157894736842
+purchase_hour,freight_value,49,02:00,"(13.93, 16.6]",6,0,0.0
+purchase_hour,freight_value,50,02:00,"(16.6, 23.48]",20,1,0.05
+purchase_hour,freight_value,51,02:00,"(23.48, inf)",12,0,0.0
+purchase_hour,freight_value,52,20:00,≤ 13.93,248,7,0.028225806451612902
+purchase_hour,freight_value,53,20:00,"(13.93, 16.6]",110,5,0.045454545454545456
+purchase_hour,freight_value,54,20:00,"(16.6, 23.48]",231,13,0.05627705627705628
+purchase_hour,freight_value,55,20:00,"(23.48, inf)",223,14,0.06278026905829596
+purchase_hour,freight_value,56,21:00,≤ 13.93,273,13,0.047619047619047616
+purchase_hour,freight_value,57,21:00,"(13.93, 16.6]",111,4,0.036036036036036036
+purchase_hour,freight_value,58,21:00,"(16.6, 23.48]",216,14,0.06481481481481481
+purchase_hour,freight_value,59,21:00,"(23.48, inf)",185,9,0.04864864864864865
+purchase_hour,freight_value,60,22:00,≤ 13.93,235,6,0.02553191489361702
+purchase_hour,freight_value,61,22:00,"(13.93, 16.6]",82,2,0.024390243902439025
+purchase_hour,freight_value,62,22:00,"(16.6, 23.48]",213,15,0.07042253521126761
+purchase_hour,freight_value,63,22:00,"(23.48, inf)",167,6,0.03592814371257485
+purchase_hour,freight_value,64,23:00,≤ 13.93,156,2,0.01282051282051282
+purchase_hour,freight_value,65,23:00,"(13.93, 16.6]",77,4,0.05194805194805195
+purchase_hour,freight_value,66,23:00,"(16.6, 23.48]",161,9,0.055900621118012424
+purchase_hour,freight_value,67,23:00,"(23.48, inf)",112,4,0.03571428571428571
+purchase_hour,freight_value,68,03:00,≤ 13.93,11,0,0.0
+purchase_hour,freight_value,69,03:00,"(13.93, 16.6]",2,0,0.0
+purchase_hour,freight_value,70,03:00,"(16.6, 23.48]",10,0,0.0
+purchase_hour,freight_value,71,03:00,"(23.48, inf)",11,1,0.09090909090909091
+purchase_hour,freight_value,72,04:00,≤ 13.93,13,0,0.0
+purchase_hour,freight_value,73,04:00,"(16.6, 23.48]",11,0,0.0
+purchase_hour,freight_value,74,04:00,"(23.48, inf)",3,0,0.0
+purchase_hour,freight_value,75,05:00,≤ 13.93,4,0,0.0
+purchase_hour,freight_value,76,05:00,"(13.93, 16.6]",3,0,0.0
+purchase_hour,freight_value,77,05:00,"(16.6, 23.48]",7,0,0.0
+purchase_hour,freight_value,78,05:00,"(23.48, inf)",5,0,0.0
+purchase_hour,freight_value,79,06:00,≤ 13.93,27,1,0.037037037037037035
+purchase_hour,freight_value,80,06:00,"(13.93, 16.6]",11,0,0.0
+purchase_hour,freight_value,81,06:00,"(16.6, 23.48]",15,0,0.0
+purchase_hour,freight_value,82,06:00,"(23.48, inf)",15,0,0.0
+purchase_hour,freight_value,83,07:00,≤ 13.93,54,2,0.037037037037037035
+purchase_hour,freight_value,84,07:00,"(13.93, 16.6]",25,2,0.08
+purchase_hour,freight_value,85,07:00,"(16.6, 23.48]",50,2,0.04
+purchase_hour,freight_value,86,07:00,"(23.48, inf)",37,4,0.10810810810810811
+purchase_hour,freight_value,87,08:00,≤ 13.93,133,3,0.022556390977443608
+purchase_hour,freight_value,88,08:00,"(13.93, 16.6]",57,0,0.0
+purchase_hour,freight_value,89,08:00,"(16.6, 23.48]",131,7,0.05343511450381679
+purchase_hour,freight_value,90,08:00,"(23.48, inf)",103,4,0.038834951456310676
+purchase_hour,freight_value,91,09:00,≤ 13.93,201,7,0.03482587064676617
+purchase_hour,freight_value,92,09:00,"(13.93, 16.6]",85,3,0.03529411764705882
+purchase_hour,freight_value,93,09:00,"(16.6, 23.48]",186,4,0.021505376344086023
+purchase_hour,freight_value,94,09:00,"(23.48, inf)",165,7,0.04242424242424243
+purchase_hour,item_count,0,00:00,≤ 1,236,11,0.046610169491525424
+purchase_hour,item_count,1,00:00,"(1, inf)",52,1,0.019230769230769232
+purchase_hour,item_count,2,01:00,≤ 1,127,3,0.023622047244094488
+purchase_hour,item_count,3,01:00,"(1, inf)",12,1,0.08333333333333333
+purchase_hour,item_count,4,10:00,≤ 1,695,21,0.030215827338129497
+purchase_hour,item_count,5,10:00,"(1, inf)",92,2,0.021739130434782608
+purchase_hour,item_count,6,11:00,≤ 1,789,40,0.050697084917617236
+purchase_hour,item_count,7,11:00,"(1, inf)",102,3,0.029411764705882353
+purchase_hour,item_count,8,12:00,≤ 1,630,31,0.049206349206349205
+purchase_hour,item_count,9,12:00,"(1, inf)",75,3,0.04
+purchase_hour,item_count,10,13:00,≤ 1,744,28,0.03763440860215054
+purchase_hour,item_count,11,13:00,"(1, inf)",88,3,0.03409090909090909
+purchase_hour,item_count,12,14:00,≤ 1,686,32,0.04664723032069971
+purchase_hour,item_count,13,14:00,"(1, inf)",99,1,0.010101010101010102
+purchase_hour,item_count,14,15:00,≤ 1,694,29,0.04178674351585014
+purchase_hour,item_count,15,15:00,"(1, inf)",83,5,0.060240963855421686
+purchase_hour,item_count,16,16:00,≤ 1,776,37,0.04768041237113402
+purchase_hour,item_count,17,16:00,"(1, inf)",96,1,0.010416666666666666
+purchase_hour,item_count,18,17:00,≤ 1,684,33,0.04824561403508772
+purchase_hour,item_count,19,17:00,"(1, inf)",88,3,0.03409090909090909
+purchase_hour,item_count,20,18:00,≤ 1,658,39,0.05927051671732523
+purchase_hour,item_count,21,18:00,"(1, inf)",61,2,0.03278688524590164
+purchase_hour,item_count,22,19:00,≤ 1,650,30,0.046153846153846156
+purchase_hour,item_count,23,19:00,"(1, inf)",92,2,0.021739130434782608
+purchase_hour,item_count,24,02:00,≤ 1,52,2,0.038461538461538464
+purchase_hour,item_count,25,02:00,"(1, inf)",5,0,0.0
+purchase_hour,item_count,26,20:00,≤ 1,716,36,0.05027932960893855
+purchase_hour,item_count,27,20:00,"(1, inf)",96,3,0.03125
+purchase_hour,item_count,28,21:00,≤ 1,719,37,0.05146036161335188
+purchase_hour,item_count,29,21:00,"(1, inf)",66,3,0.045454545454545456
+purchase_hour,item_count,30,22:00,≤ 1,633,26,0.04107424960505529
+purchase_hour,item_count,31,22:00,"(1, inf)",64,3,0.046875
+purchase_hour,item_count,32,23:00,≤ 1,449,19,0.042316258351893093
+purchase_hour,item_count,33,23:00,"(1, inf)",57,0,0.0
+purchase_hour,item_count,34,03:00,≤ 1,29,1,0.034482758620689655
+purchase_hour,item_count,35,03:00,"(1, inf)",5,0,0.0
+purchase_hour,item_count,36,04:00,≤ 1,25,0,0.0
+purchase_hour,item_count,37,04:00,"(1, inf)",2,0,0.0
+purchase_hour,item_count,38,05:00,≤ 1,15,0,0.0
+purchase_hour,item_count,39,05:00,"(1, inf)",4,0,0.0
+purchase_hour,item_count,40,06:00,≤ 1,61,1,0.01639344262295082
+purchase_hour,item_count,41,06:00,"(1, inf)",7,0,0.0
+purchase_hour,item_count,42,07:00,≤ 1,147,8,0.05442176870748299
+purchase_hour,item_count,43,07:00,"(1, inf)",19,2,0.10526315789473684
+purchase_hour,item_count,44,08:00,≤ 1,381,12,0.031496062992125984
+purchase_hour,item_count,45,08:00,"(1, inf)",43,2,0.046511627906976744
+purchase_hour,item_count,46,09:00,≤ 1,567,19,0.03350970017636684
+purchase_hour,item_count,47,09:00,"(1, inf)",70,2,0.02857142857142857
+purchase_hour,order_weight_g,0,00:00,≤ 300,73,0,0.0
+purchase_hour,order_weight_g,1,00:00,"(2133, inf)",84,4,0.047619047619047616
+purchase_hour,order_weight_g,2,00:00,"(300, 800]",75,4,0.05333333333333334
+purchase_hour,order_weight_g,3,00:00,"(800, 2133]",56,4,0.07142857142857142
+purchase_hour,order_weight_g,4,01:00,≤ 300,45,1,0.022222222222222223
+purchase_hour,order_weight_g,5,01:00,"(2133, inf)",26,1,0.038461538461538464
+purchase_hour,order_weight_g,6,01:00,"(300, 800]",33,0,0.0
+purchase_hour,order_weight_g,7,01:00,"(800, 2133]",35,2,0.05714285714285714
+purchase_hour,order_weight_g,8,10:00,≤ 300,212,7,0.0330188679245283
+purchase_hour,order_weight_g,9,10:00,"(2133, inf)",192,5,0.026041666666666668
+purchase_hour,order_weight_g,10,10:00,"(300, 800]",236,5,0.0211864406779661
+purchase_hour,order_weight_g,11,10:00,"(800, 2133]",147,6,0.04081632653061224
+purchase_hour,order_weight_g,12,11:00,≤ 300,244,11,0.045081967213114756
+purchase_hour,order_weight_g,13,11:00,"(2133, inf)",212,8,0.03773584905660377
+purchase_hour,order_weight_g,14,11:00,"(300, 800]",243,10,0.0411522633744856
+purchase_hour,order_weight_g,15,11:00,"(800, 2133]",192,14,0.07291666666666667
+purchase_hour,order_weight_g,16,12:00,≤ 300,173,2,0.011560693641618497
+purchase_hour,order_weight_g,17,12:00,"(2133, inf)",164,10,0.06097560975609756
+purchase_hour,order_weight_g,18,12:00,"(300, 800]",200,10,0.05
+purchase_hour,order_weight_g,19,12:00,"(800, 2133]",168,12,0.07142857142857142
+purchase_hour,order_weight_g,20,13:00,≤ 300,216,6,0.027777777777777776
+purchase_hour,order_weight_g,21,13:00,"(2133, inf)",195,6,0.03076923076923077
+purchase_hour,order_weight_g,22,13:00,"(300, 800]",224,12,0.05357142857142857
+purchase_hour,order_weight_g,23,13:00,"(800, 2133]",197,7,0.03553299492385787
+purchase_hour,order_weight_g,24,14:00,≤ 300,198,8,0.04040404040404041
+purchase_hour,order_weight_g,25,14:00,"(2133, inf)",214,8,0.037383177570093455
+purchase_hour,order_weight_g,26,14:00,"(300, 800]",205,12,0.05853658536585366
+purchase_hour,order_weight_g,27,14:00,"(800, 2133]",168,5,0.02976190476190476
+purchase_hour,order_weight_g,28,15:00,≤ 300,187,6,0.03208556149732621
+purchase_hour,order_weight_g,29,15:00,"(2133, inf)",209,11,0.05263157894736842
+purchase_hour,order_weight_g,30,15:00,"(300, 800]",206,8,0.038834951456310676
+purchase_hour,order_weight_g,31,15:00,"(800, 2133]",175,9,0.05142857142857143
+purchase_hour,order_weight_g,32,16:00,≤ 300,217,11,0.05069124423963134
+purchase_hour,order_weight_g,33,16:00,"(2133, inf)",227,10,0.04405286343612335
+purchase_hour,order_weight_g,34,16:00,"(300, 800]",248,10,0.04032258064516129
+purchase_hour,order_weight_g,35,16:00,"(800, 2133]",180,7,0.03888888888888889
+purchase_hour,order_weight_g,36,17:00,≤ 300,192,9,0.046875
+purchase_hour,order_weight_g,37,17:00,"(2133, inf)",201,6,0.029850746268656716
+purchase_hour,order_weight_g,38,17:00,"(300, 800]",212,10,0.04716981132075472
+purchase_hour,order_weight_g,39,17:00,"(800, 2133]",167,11,0.0658682634730539
+purchase_hour,order_weight_g,40,18:00,≤ 300,168,7,0.041666666666666664
+purchase_hour,order_weight_g,41,18:00,"(2133, inf)",194,12,0.061855670103092786
+purchase_hour,order_weight_g,42,18:00,"(300, 800]",198,15,0.07575757575757576
+purchase_hour,order_weight_g,43,18:00,"(800, 2133]",159,7,0.0440251572327044
+purchase_hour,order_weight_g,44,19:00,≤ 300,191,5,0.02617801047120419
+purchase_hour,order_weight_g,45,19:00,"(2133, inf)",188,7,0.03723404255319149
+purchase_hour,order_weight_g,46,19:00,"(300, 800]",190,11,0.05789473684210526
+purchase_hour,order_weight_g,47,19:00,"(800, 2133]",173,9,0.05202312138728324
+purchase_hour,order_weight_g,48,02:00,≤ 300,15,1,0.06666666666666667
+purchase_hour,order_weight_g,49,02:00,"(2133, inf)",13,0,0.0
+purchase_hour,order_weight_g,50,02:00,"(300, 800]",15,1,0.06666666666666667
+purchase_hour,order_weight_g,51,02:00,"(800, 2133]",14,0,0.0
+purchase_hour,order_weight_g,52,20:00,≤ 300,196,3,0.015306122448979591
+purchase_hour,order_weight_g,53,20:00,"(2133, inf)",209,10,0.04784688995215311
+purchase_hour,order_weight_g,54,20:00,"(300, 800]",234,15,0.0641025641025641
+purchase_hour,order_weight_g,55,20:00,"(800, 2133]",173,11,0.06358381502890173
+purchase_hour,order_weight_g,56,21:00,≤ 300,186,7,0.03763440860215054
+purchase_hour,order_weight_g,57,21:00,"(2133, inf)",194,13,0.06701030927835051
+purchase_hour,order_weight_g,58,21:00,"(300, 800]",227,13,0.05726872246696035
+purchase_hour,order_weight_g,59,21:00,"(800, 2133]",178,7,0.03932584269662921
+purchase_hour,order_weight_g,60,22:00,≤ 300,165,6,0.03636363636363636
+purchase_hour,order_weight_g,61,22:00,"(2133, inf)",164,11,0.06707317073170732
+purchase_hour,order_weight_g,62,22:00,"(300, 800]",198,6,0.030303030303030304
+purchase_hour,order_weight_g,63,22:00,"(800, 2133]",170,6,0.03529411764705882
+purchase_hour,order_weight_g,64,23:00,≤ 300,132,6,0.045454545454545456
+purchase_hour,order_weight_g,65,23:00,"(2133, inf)",122,0,0.0
+purchase_hour,order_weight_g,66,23:00,"(300, 800]",136,10,0.07352941176470588
+purchase_hour,order_weight_g,67,23:00,"(800, 2133]",116,3,0.02586206896551724
+purchase_hour,order_weight_g,68,03:00,≤ 300,9,0,0.0
+purchase_hour,order_weight_g,69,03:00,"(2133, inf)",10,0,0.0
+purchase_hour,order_weight_g,70,03:00,"(300, 800]",9,0,0.0
+purchase_hour,order_weight_g,71,03:00,"(800, 2133]",6,1,0.16666666666666666
+purchase_hour,order_weight_g,72,04:00,≤ 300,12,0,0.0
+purchase_hour,order_weight_g,73,04:00,"(2133, inf)",1,0,0.0
+purchase_hour,order_weight_g,74,04:00,"(300, 800]",11,0,0.0
+purchase_hour,order_weight_g,75,04:00,"(800, 2133]",3,0,0.0
+purchase_hour,order_weight_g,76,05:00,≤ 300,4,0,0.0
+purchase_hour,order_weight_g,77,05:00,"(2133, inf)",6,0,0.0
+purchase_hour,order_weight_g,78,05:00,"(300, 800]",5,0,0.0
+purchase_hour,order_weight_g,79,05:00,"(800, 2133]",4,0,0.0
+purchase_hour,order_weight_g,80,06:00,≤ 300,20,0,0.0
+purchase_hour,order_weight_g,81,06:00,"(2133, inf)",12,0,0.0
+purchase_hour,order_weight_g,82,06:00,"(300, 800]",17,1,0.058823529411764705
+purchase_hour,order_weight_g,83,06:00,"(800, 2133]",19,0,0.0
+purchase_hour,order_weight_g,84,07:00,≤ 300,47,1,0.02127659574468085
+purchase_hour,order_weight_g,85,07:00,"(2133, inf)",37,1,0.02702702702702703
+purchase_hour,order_weight_g,86,07:00,"(300, 800]",49,5,0.10204081632653061
+purchase_hour,order_weight_g,87,07:00,"(800, 2133]",33,3,0.09090909090909091
+purchase_hour,order_weight_g,88,08:00,≤ 300,108,7,0.06481481481481481
+purchase_hour,order_weight_g,89,08:00,"(2133, inf)",112,2,0.017857142857142856
+purchase_hour,order_weight_g,90,08:00,"(300, 800]",116,3,0.02586206896551724
+purchase_hour,order_weight_g,91,08:00,"(800, 2133]",88,2,0.022727272727272728
+purchase_hour,order_weight_g,92,09:00,≤ 300,162,7,0.043209876543209874
+purchase_hour,order_weight_g,93,09:00,"(2133, inf)",149,4,0.026845637583892617
+purchase_hour,order_weight_g,94,09:00,"(300, 800]",187,8,0.0427807486631016
+purchase_hour,order_weight_g,95,09:00,"(800, 2133]",139,2,0.014388489208633094
+purchase_hour,order_volume_cm3,0,00:00,≤ 3024,84,2,0.023809523809523808
+purchase_hour,order_volume_cm3,1,00:00,"(20020, inf)",77,3,0.03896103896103896
+purchase_hour,order_volume_cm3,2,00:00,"(3024, 7744]",58,3,0.05172413793103448
+purchase_hour,order_volume_cm3,3,00:00,"(7744, 20020]",69,4,0.057971014492753624
+purchase_hour,order_volume_cm3,4,01:00,≤ 3024,51,1,0.0196078431372549
+purchase_hour,order_volume_cm3,5,01:00,"(20020, inf)",27,0,0.0
+purchase_hour,order_volume_cm3,6,01:00,"(3024, 7744]",34,0,0.0
+purchase_hour,order_volume_cm3,7,01:00,"(7744, 20020]",27,3,0.1111111111111111
+purchase_hour,order_volume_cm3,8,10:00,≤ 3024,251,10,0.0398406374501992
+purchase_hour,order_volume_cm3,9,10:00,"(20020, inf)",172,6,0.03488372093023256
+purchase_hour,order_volume_cm3,10,10:00,"(3024, 7744]",193,5,0.025906735751295335
+purchase_hour,order_volume_cm3,11,10:00,"(7744, 20020]",171,2,0.011695906432748537
+purchase_hour,order_volume_cm3,12,11:00,≤ 3024,231,10,0.04329004329004329
+purchase_hour,order_volume_cm3,13,11:00,"(20020, inf)",198,6,0.030303030303030304
+purchase_hour,order_volume_cm3,14,11:00,"(3024, 7744]",250,17,0.068
+purchase_hour,order_volume_cm3,15,11:00,"(7744, 20020]",212,10,0.04716981132075472
+purchase_hour,order_volume_cm3,16,12:00,≤ 3024,205,9,0.04390243902439024
+purchase_hour,order_volume_cm3,17,12:00,"(20020, inf)",167,8,0.04790419161676647
+purchase_hour,order_volume_cm3,18,12:00,"(3024, 7744]",174,5,0.028735632183908046
+purchase_hour,order_volume_cm3,19,12:00,"(7744, 20020]",159,12,0.07547169811320754
+purchase_hour,order_volume_cm3,20,13:00,≤ 3024,237,9,0.0379746835443038
+purchase_hour,order_volume_cm3,21,13:00,"(20020, inf)",199,10,0.05025125628140704
+purchase_hour,order_volume_cm3,22,13:00,"(3024, 7744]",216,10,0.046296296296296294
+purchase_hour,order_volume_cm3,23,13:00,"(7744, 20020]",180,2,0.011111111111111112
+purchase_hour,order_volume_cm3,24,14:00,≤ 3024,232,17,0.07327586206896551
+purchase_hour,order_volume_cm3,25,14:00,"(20020, inf)",197,6,0.030456852791878174
+purchase_hour,order_volume_cm3,26,14:00,"(3024, 7744]",172,5,0.029069767441860465
+purchase_hour,order_volume_cm3,27,14:00,"(7744, 20020]",184,5,0.02717391304347826
+purchase_hour,order_volume_cm3,28,15:00,≤ 3024,191,7,0.03664921465968586
+purchase_hour,order_volume_cm3,29,15:00,"(20020, inf)",197,9,0.04568527918781726
+purchase_hour,order_volume_cm3,30,15:00,"(3024, 7744]",198,9,0.045454545454545456
+purchase_hour,order_volume_cm3,31,15:00,"(7744, 20020]",191,9,0.04712041884816754
+purchase_hour,order_volume_cm3,32,16:00,≤ 3024,247,12,0.048582995951417005
+purchase_hour,order_volume_cm3,33,16:00,"(20020, inf)",186,8,0.043010752688172046
+purchase_hour,order_volume_cm3,34,16:00,"(3024, 7744]",230,10,0.043478260869565216
+purchase_hour,order_volume_cm3,35,16:00,"(7744, 20020]",209,8,0.03827751196172249
+purchase_hour,order_volume_cm3,36,17:00,≤ 3024,207,11,0.05314009661835749
+purchase_hour,order_volume_cm3,37,17:00,"(20020, inf)",184,4,0.021739130434782608
+purchase_hour,order_volume_cm3,38,17:00,"(3024, 7744]",188,8,0.0425531914893617
+purchase_hour,order_volume_cm3,39,17:00,"(7744, 20020]",193,13,0.06735751295336788
+purchase_hour,order_volume_cm3,40,18:00,≤ 3024,187,12,0.06417112299465241
+purchase_hour,order_volume_cm3,41,18:00,"(20020, inf)",179,11,0.061452513966480445
+purchase_hour,order_volume_cm3,42,18:00,"(3024, 7744]",181,11,0.06077348066298342
+purchase_hour,order_volume_cm3,43,18:00,"(7744, 20020]",172,7,0.040697674418604654
+purchase_hour,order_volume_cm3,44,19:00,≤ 3024,199,8,0.04020100502512563
+purchase_hour,order_volume_cm3,45,19:00,"(20020, inf)",190,6,0.031578947368421054
+purchase_hour,order_volume_cm3,46,19:00,"(3024, 7744]",190,9,0.04736842105263158
+purchase_hour,order_volume_cm3,47,19:00,"(7744, 20020]",163,9,0.05521472392638037
+purchase_hour,order_volume_cm3,48,02:00,≤ 3024,20,2,0.1
+purchase_hour,order_volume_cm3,49,02:00,"(20020, inf)",11,0,0.0
+purchase_hour,order_volume_cm3,50,02:00,"(3024, 7744]",10,0,0.0
+purchase_hour,order_volume_cm3,51,02:00,"(7744, 20020]",16,0,0.0
+purchase_hour,order_volume_cm3,52,20:00,≤ 3024,231,7,0.030303030303030304
+purchase_hour,order_volume_cm3,53,20:00,"(20020, inf)",189,8,0.042328042328042326
+purchase_hour,order_volume_cm3,54,20:00,"(3024, 7744]",208,14,0.0673076923076923
+purchase_hour,order_volume_cm3,55,20:00,"(7744, 20020]",184,10,0.05434782608695652
+purchase_hour,order_volume_cm3,56,21:00,≤ 3024,223,11,0.04932735426008968
+purchase_hour,order_volume_cm3,57,21:00,"(20020, inf)",172,6,0.03488372093023256
+purchase_hour,order_volume_cm3,58,21:00,"(3024, 7744]",195,8,0.041025641025641026
+purchase_hour,order_volume_cm3,59,21:00,"(7744, 20020]",195,15,0.07692307692307693
+purchase_hour,order_volume_cm3,60,22:00,≤ 3024,185,12,0.06486486486486487
+purchase_hour,order_volume_cm3,61,22:00,"(20020, inf)",158,7,0.04430379746835443
+purchase_hour,order_volume_cm3,62,22:00,"(3024, 7744]",164,5,0.03048780487804878
+purchase_hour,order_volume_cm3,63,22:00,"(7744, 20020]",190,5,0.02631578947368421
+purchase_hour,order_volume_cm3,64,23:00,≤ 3024,138,10,0.07246376811594203
+purchase_hour,order_volume_cm3,65,23:00,"(20020, inf)",115,1,0.008695652173913044
+purchase_hour,order_volume_cm3,66,23:00,"(3024, 7744]",147,6,0.04081632653061224
+purchase_hour,order_volume_cm3,67,23:00,"(7744, 20020]",106,2,0.018867924528301886
+purchase_hour,order_volume_cm3,68,03:00,≤ 3024,12,0,0.0
+purchase_hour,order_volume_cm3,69,03:00,"(20020, inf)",8,0,0.0
+purchase_hour,order_volume_cm3,70,03:00,"(3024, 7744]",5,0,0.0
+purchase_hour,order_volume_cm3,71,03:00,"(7744, 20020]",9,1,0.1111111111111111
+purchase_hour,order_volume_cm3,72,04:00,≤ 3024,6,0,0.0
+purchase_hour,order_volume_cm3,73,04:00,"(20020, inf)",2,0,0.0
+purchase_hour,order_volume_cm3,74,04:00,"(3024, 7744]",16,0,0.0
+purchase_hour,order_volume_cm3,75,04:00,"(7744, 20020]",3,0,0.0
+purchase_hour,order_volume_cm3,76,05:00,≤ 3024,5,0,0.0
+purchase_hour,order_volume_cm3,77,05:00,"(20020, inf)",4,0,0.0
+purchase_hour,order_volume_cm3,78,05:00,"(3024, 7744]",6,0,0.0
+purchase_hour,order_volume_cm3,79,05:00,"(7744, 20020]",4,0,0.0
+purchase_hour,order_volume_cm3,80,06:00,≤ 3024,26,1,0.038461538461538464
+purchase_hour,order_volume_cm3,81,06:00,"(20020, inf)",11,0,0.0
+purchase_hour,order_volume_cm3,82,06:00,"(3024, 7744]",18,0,0.0
+purchase_hour,order_volume_cm3,83,06:00,"(7744, 20020]",13,0,0.0
+purchase_hour,order_volume_cm3,84,07:00,≤ 3024,58,1,0.017241379310344827
+purchase_hour,order_volume_cm3,85,07:00,"(20020, inf)",34,1,0.029411764705882353
+purchase_hour,order_volume_cm3,86,07:00,"(3024, 7744]",42,6,0.14285714285714285
+purchase_hour,order_volume_cm3,87,07:00,"(7744, 20020]",32,2,0.0625
+purchase_hour,order_volume_cm3,88,08:00,≤ 3024,121,4,0.03305785123966942
+purchase_hour,order_volume_cm3,89,08:00,"(20020, inf)",98,1,0.01020408163265306
+purchase_hour,order_volume_cm3,90,08:00,"(3024, 7744]",108,6,0.05555555555555555
+purchase_hour,order_volume_cm3,91,08:00,"(7744, 20020]",97,3,0.030927835051546393
+purchase_hour,order_volume_cm3,92,09:00,≤ 3024,180,5,0.027777777777777776
+purchase_hour,order_volume_cm3,93,09:00,"(20020, inf)",133,3,0.022556390977443608
+purchase_hour,order_volume_cm3,94,09:00,"(3024, 7744]",175,10,0.05714285714285714
+purchase_hour,order_volume_cm3,95,09:00,"(7744, 20020]",149,3,0.020134228187919462
+is_weekend_order,seller_customer_distance_km,0,Ngày thường,≤ 207.20303,3003,80,0.02664002664002664
+is_weekend_order,seller_customer_distance_km,1,Ngày thường,"(207.20303, 444.0092]",2478,86,0.03470540758676352
+is_weekend_order,seller_customer_distance_km,2,Ngày thường,"(444.0092, 805.78733]",2291,106,0.046268005237887384
+is_weekend_order,seller_customer_distance_km,3,Ngày thường,"(805.78733, inf)",2022,159,0.07863501483679525
+is_weekend_order,seller_customer_distance_km,4,Ngày thường,Thiếu,96,2,0.020833333333333332
+is_weekend_order,seller_customer_distance_km,5,Cuối tuần,≤ 207.20303,807,20,0.024783147459727387
+is_weekend_order,seller_customer_distance_km,6,Cuối tuần,"(207.20303, 444.0092]",671,19,0.028315946348733235
+is_weekend_order,seller_customer_distance_km,7,Cuối tuần,"(444.0092, 805.78733]",604,20,0.033112582781456956
+is_weekend_order,seller_customer_distance_km,8,Cuối tuần,"(805.78733, inf)",540,44,0.08148148148148149
+is_weekend_order,seller_customer_distance_km,9,Cuối tuần,Thiếu,29,1,0.034482758620689655
+is_weekend_order,freight_value,0,Ngày thường,≤ 13.93,3198,109,0.034083802376485305
+is_weekend_order,freight_value,1,Ngày thường,"(13.93, 16.6]",1283,50,0.03897116134060795
+is_weekend_order,freight_value,2,Ngày thường,"(16.6, 23.48]",2958,140,0.04732927653820149
+is_weekend_order,freight_value,3,Ngày thường,"(23.48, inf)",2451,134,0.05467156262749898
+is_weekend_order,freight_value,4,Cuối tuần,≤ 13.93,874,21,0.02402745995423341
+is_weekend_order,freight_value,5,Cuối tuần,"(13.93, 16.6]",334,8,0.023952095808383235
+is_weekend_order,freight_value,6,Cuối tuần,"(16.6, 23.48]",770,49,0.06363636363636363
+is_weekend_order,freight_value,7,Cuối tuần,"(23.48, inf)",673,26,0.03863298662704309
+is_weekend_order,item_count,0,Ngày thường,≤ 1,8793,396,0.04503582395087001
+is_weekend_order,item_count,1,Ngày thường,"(1, inf)",1097,37,0.03372835004557885
+is_weekend_order,item_count,2,Cuối tuần,≤ 1,2370,99,0.04177215189873418
+is_weekend_order,item_count,3,Cuối tuần,"(1, inf)",281,5,0.017793594306049824
+is_weekend_order,order_weight_g,0,Ngày thường,≤ 300,2511,88,0.0350457984866587
+is_weekend_order,order_weight_g,1,Ngày thường,"(2133, inf)",2462,107,0.04346060113728676
+is_weekend_order,order_weight_g,2,Ngày thường,"(300, 800]",2736,133,0.04861111111111111
+is_weekend_order,order_weight_g,3,Ngày thường,"(800, 2133]",2181,105,0.048143053645116916
+is_weekend_order,order_weight_g,4,Cuối tuần,≤ 300,661,23,0.03479576399394856
+is_weekend_order,order_weight_g,5,Cuối tuần,"(2133, inf)",673,22,0.03268945022288262
+is_weekend_order,order_weight_g,6,Cuối tuần,"(300, 800]",738,36,0.04878048780487805
+is_weekend_order,order_weight_g,7,Cuối tuần,"(800, 2133]",579,23,0.039723661485319514
+is_weekend_order,order_volume_cm3,0,Ngày thường,≤ 3024,2794,131,0.046886184681460275
+is_weekend_order,order_volume_cm3,1,Ngày thường,"(20020, inf)",2250,85,0.03777777777777778
+is_weekend_order,order_volume_cm3,2,Ngày thường,"(3024, 7744]",2518,113,0.044876886417791896
+is_weekend_order,order_volume_cm3,3,Ngày thường,"(7744, 20020]",2328,104,0.044673539518900345
+is_weekend_order,order_volume_cm3,4,Cuối tuần,≤ 3024,733,30,0.040927694406548434
+is_weekend_order,order_volume_cm3,5,Cuối tuần,"(20020, inf)",658,19,0.028875379939209727
+is_weekend_order,order_volume_cm3,6,Cuối tuần,"(3024, 7744]",660,34,0.051515151515151514
+is_weekend_order,order_volume_cm3,7,Cuối tuần,"(7744, 20020]",600,21,0.035
+seller_customer_distance_km,freight_value,0,≤ 207.20303,≤ 13.93,2737,73,0.026671538180489587
+seller_customer_distance_km,freight_value,1,≤ 207.20303,"(13.93, 16.6]",365,6,0.01643835616438356
+seller_customer_distance_km,freight_value,2,≤ 207.20303,"(16.6, 23.48]",328,13,0.039634146341463415
+seller_customer_distance_km,freight_value,3,≤ 207.20303,"(23.48, inf)",380,8,0.021052631578947368
+seller_customer_distance_km,freight_value,4,"(207.20303, 444.0092]",≤ 13.93,807,22,0.027261462205700124
+seller_customer_distance_km,freight_value,5,"(207.20303, 444.0092]","(13.93, 16.6]",659,13,0.019726858877086494
+seller_customer_distance_km,freight_value,6,"(207.20303, 444.0092]","(16.6, 23.48]",968,42,0.04338842975206612
+seller_customer_distance_km,freight_value,7,"(207.20303, 444.0092]","(23.48, inf)",715,28,0.039160839160839164
+seller_customer_distance_km,freight_value,8,"(444.0092, 805.78733]",≤ 13.93,368,21,0.057065217391304345
+seller_customer_distance_km,freight_value,9,"(444.0092, 805.78733]","(13.93, 16.6]",379,23,0.06068601583113457
+seller_customer_distance_km,freight_value,10,"(444.0092, 805.78733]","(16.6, 23.48]",1352,63,0.04659763313609468
+seller_customer_distance_km,freight_value,11,"(444.0092, 805.78733]","(23.48, inf)",796,19,0.02386934673366834
+seller_customer_distance_km,freight_value,12,"(805.78733, inf)",≤ 13.93,138,12,0.08695652173913043
+seller_customer_distance_km,freight_value,13,"(805.78733, inf)","(13.93, 16.6]",190,16,0.08421052631578947
+seller_customer_distance_km,freight_value,14,"(805.78733, inf)","(16.6, 23.48]",1035,70,0.06763285024154589
+seller_customer_distance_km,freight_value,15,"(805.78733, inf)","(23.48, inf)",1199,105,0.08757297748123437
+seller_customer_distance_km,freight_value,16,Thiếu,≤ 13.93,22,2,0.09090909090909091
+seller_customer_distance_km,freight_value,17,Thiếu,"(13.93, 16.6]",24,0,0.0
+seller_customer_distance_km,freight_value,18,Thiếu,"(16.6, 23.48]",45,1,0.022222222222222223
+seller_customer_distance_km,freight_value,19,Thiếu,"(23.48, inf)",34,0,0.0
+seller_customer_distance_km,item_count,0,≤ 207.20303,≤ 1,3405,91,0.02672540381791483
+seller_customer_distance_km,item_count,1,≤ 207.20303,"(1, inf)",405,9,0.022222222222222223
+seller_customer_distance_km,item_count,2,"(207.20303, 444.0092]",≤ 1,2789,91,0.032628182144137687
+seller_customer_distance_km,item_count,3,"(207.20303, 444.0092]","(1, inf)",360,14,0.03888888888888889
+seller_customer_distance_km,item_count,4,"(444.0092, 805.78733]",≤ 1,2552,119,0.04663009404388715
+seller_customer_distance_km,item_count,5,"(444.0092, 805.78733]","(1, inf)",343,7,0.02040816326530612
+seller_customer_distance_km,item_count,6,"(805.78733, inf)",≤ 1,2305,191,0.08286334056399132
+seller_customer_distance_km,item_count,7,"(805.78733, inf)","(1, inf)",257,12,0.04669260700389105
+seller_customer_distance_km,item_count,8,Thiếu,≤ 1,112,3,0.026785714285714284
+seller_customer_distance_km,item_count,9,Thiếu,"(1, inf)",13,0,0.0
+seller_customer_distance_km,order_weight_g,0,≤ 207.20303,≤ 300,1202,26,0.021630615640599003
+seller_customer_distance_km,order_weight_g,1,≤ 207.20303,"(2133, inf)",866,19,0.021939953810623556
+seller_customer_distance_km,order_weight_g,2,≤ 207.20303,"(300, 800]",979,26,0.026557711950970377
+seller_customer_distance_km,order_weight_g,3,≤ 207.20303,"(800, 2133]",763,29,0.03800786369593709
+seller_customer_distance_km,order_weight_g,4,"(207.20303, 444.0092]",≤ 300,694,18,0.025936599423631124
+seller_customer_distance_km,order_weight_g,5,"(207.20303, 444.0092]","(2133, inf)",857,34,0.039673278879813305
+seller_customer_distance_km,order_weight_g,6,"(207.20303, 444.0092]","(300, 800]",853,23,0.026963657678780773
+seller_customer_distance_km,order_weight_g,7,"(207.20303, 444.0092]","(800, 2133]",745,30,0.040268456375838924
+seller_customer_distance_km,order_weight_g,8,"(444.0092, 805.78733]",≤ 300,680,36,0.052941176470588235
+seller_customer_distance_km,order_weight_g,9,"(444.0092, 805.78733]","(2133, inf)",753,25,0.033200531208499334
+seller_customer_distance_km,order_weight_g,10,"(444.0092, 805.78733]","(300, 800]",778,41,0.05269922879177378
+seller_customer_distance_km,order_weight_g,11,"(444.0092, 805.78733]","(800, 2133]",684,24,0.03508771929824561
+seller_customer_distance_km,order_weight_g,12,"(805.78733, inf)",≤ 300,571,31,0.0542907180385289
+seller_customer_distance_km,order_weight_g,13,"(805.78733, inf)","(2133, inf)",637,51,0.08006279434850863
+seller_customer_distance_km,order_weight_g,14,"(805.78733, inf)","(300, 800]",827,78,0.094316807738815
+seller_customer_distance_km,order_weight_g,15,"(805.78733, inf)","(800, 2133]",527,43,0.08159392789373814
+seller_customer_distance_km,order_weight_g,16,Thiếu,≤ 300,25,0,0.0
+seller_customer_distance_km,order_weight_g,17,Thiếu,"(2133, inf)",22,0,0.0
+seller_customer_distance_km,order_weight_g,18,Thiếu,"(300, 800]",37,1,0.02702702702702703
+seller_customer_distance_km,order_weight_g,19,Thiếu,"(800, 2133]",41,2,0.04878048780487805
+seller_customer_distance_km,order_volume_cm3,0,≤ 207.20303,≤ 3024,1160,27,0.02327586206896552
+seller_customer_distance_km,order_volume_cm3,1,≤ 207.20303,"(20020, inf)",836,21,0.025119617224880382
+seller_customer_distance_km,order_volume_cm3,2,≤ 207.20303,"(3024, 7744]",998,28,0.028056112224448898
+seller_customer_distance_km,order_volume_cm3,3,≤ 207.20303,"(7744, 20020]",816,24,0.029411764705882353
+seller_customer_distance_km,order_volume_cm3,4,"(207.20303, 444.0092]",≤ 3024,838,27,0.032219570405727926
+seller_customer_distance_km,order_volume_cm3,5,"(207.20303, 444.0092]","(20020, inf)",761,22,0.02890932982917214
+seller_customer_distance_km,order_volume_cm3,6,"(207.20303, 444.0092]","(3024, 7744]",745,27,0.036241610738255034
+seller_customer_distance_km,order_volume_cm3,7,"(207.20303, 444.0092]","(7744, 20020]",805,29,0.03602484472049689
+seller_customer_distance_km,order_volume_cm3,8,"(444.0092, 805.78733]",≤ 3024,796,48,0.06030150753768844
+seller_customer_distance_km,order_volume_cm3,9,"(444.0092, 805.78733]","(20020, inf)",726,18,0.024793388429752067
+seller_customer_distance_km,order_volume_cm3,10,"(444.0092, 805.78733]","(3024, 7744]",671,31,0.046199701937406856
+seller_customer_distance_km,order_volume_cm3,11,"(444.0092, 805.78733]","(7744, 20020]",702,29,0.04131054131054131
+seller_customer_distance_km,order_volume_cm3,12,"(805.78733, inf)",≤ 3024,711,58,0.08157524613220815
+seller_customer_distance_km,order_volume_cm3,13,"(805.78733, inf)","(20020, inf)",568,43,0.07570422535211267
+seller_customer_distance_km,order_volume_cm3,14,"(805.78733, inf)","(3024, 7744]",707,59,0.08345120226308345
+seller_customer_distance_km,order_volume_cm3,15,"(805.78733, inf)","(7744, 20020]",576,43,0.07465277777777778
+seller_customer_distance_km,order_volume_cm3,16,Thiếu,≤ 3024,22,1,0.045454545454545456
+seller_customer_distance_km,order_volume_cm3,17,Thiếu,"(20020, inf)",17,0,0.0
+seller_customer_distance_km,order_volume_cm3,18,Thiếu,"(3024, 7744]",57,2,0.03508771929824561
+seller_customer_distance_km,order_volume_cm3,19,Thiếu,"(7744, 20020]",29,0,0.0
+freight_value,item_count,0,≤ 13.93,≤ 1,4032,130,0.032242063492063495
+freight_value,item_count,1,≤ 13.93,"(1, inf)",40,0,0.0
+freight_value,item_count,2,"(13.93, 16.6]",≤ 1,1492,56,0.03753351206434316
+freight_value,item_count,3,"(13.93, 16.6]","(1, inf)",125,2,0.016
+freight_value,item_count,4,"(16.6, 23.48]",≤ 1,3589,184,0.051267762607968795
+freight_value,item_count,5,"(16.6, 23.48]","(1, inf)",139,5,0.03597122302158273
+freight_value,item_count,6,"(23.48, inf)",≤ 1,2050,125,0.06097560975609756
+freight_value,item_count,7,"(23.48, inf)","(1, inf)",1074,35,0.032588454376163874
+freight_value,order_weight_g,0,≤ 13.93,≤ 300,1487,36,0.0242098184263618
+freight_value,order_weight_g,1,≤ 13.93,"(2133, inf)",438,12,0.0273972602739726
+freight_value,order_weight_g,2,≤ 13.93,"(300, 800]",1322,41,0.031013615733736764
+freight_value,order_weight_g,3,≤ 13.93,"(800, 2133]",825,41,0.0496969696969697
+freight_value,order_weight_g,4,"(13.93, 16.6]",≤ 300,505,21,0.041584158415841586
+freight_value,order_weight_g,5,"(13.93, 16.6]","(2133, inf)",214,4,0.018691588785046728
+freight_value,order_weight_g,6,"(13.93, 16.6]","(300, 800]",494,23,0.0465587044534413
+freight_value,order_weight_g,7,"(13.93, 16.6]","(800, 2133]",404,10,0.024752475247524754
+freight_value,order_weight_g,8,"(16.6, 23.48]",≤ 300,976,42,0.0430327868852459
+freight_value,order_weight_g,9,"(16.6, 23.48]","(2133, inf)",734,29,0.039509536784741145
+freight_value,order_weight_g,10,"(16.6, 23.48]","(300, 800]",1106,72,0.0650994575045208
+freight_value,order_weight_g,11,"(16.6, 23.48]","(800, 2133]",912,46,0.05043859649122807
+freight_value,order_weight_g,12,"(23.48, inf)",≤ 300,204,12,0.058823529411764705
+freight_value,order_weight_g,13,"(23.48, inf)","(2133, inf)",1749,84,0.048027444253859346
+freight_value,order_weight_g,14,"(23.48, inf)","(300, 800]",552,33,0.059782608695652176
+freight_value,order_weight_g,15,"(23.48, inf)","(800, 2133]",619,31,0.050080775444264945
+freight_value,order_volume_cm3,0,≤ 13.93,≤ 3024,1641,48,0.029250457038391225
+freight_value,order_volume_cm3,1,≤ 13.93,"(20020, inf)",416,8,0.019230769230769232
+freight_value,order_volume_cm3,2,≤ 13.93,"(3024, 7744]",1189,45,0.03784693019343986
+freight_value,order_volume_cm3,3,≤ 13.93,"(7744, 20020]",826,29,0.035108958837772396
+freight_value,order_volume_cm3,4,"(13.93, 16.6]",≤ 3024,491,26,0.05295315682281059
+freight_value,order_volume_cm3,5,"(13.93, 16.6]","(20020, inf)",254,4,0.015748031496062992
+freight_value,order_volume_cm3,6,"(13.93, 16.6]","(3024, 7744]",478,17,0.03556485355648536
+freight_value,order_volume_cm3,7,"(13.93, 16.6]","(7744, 20020]",394,11,0.027918781725888325
+freight_value,order_volume_cm3,8,"(16.6, 23.48]",≤ 3024,1092,67,0.06135531135531135
+freight_value,order_volume_cm3,9,"(16.6, 23.48]","(20020, inf)",695,29,0.041726618705035974
+freight_value,order_volume_cm3,10,"(16.6, 23.48]","(3024, 7744]",1032,55,0.05329457364341085
+freight_value,order_volume_cm3,11,"(16.6, 23.48]","(7744, 20020]",909,38,0.041804180418041806
+freight_value,order_volume_cm3,12,"(23.48, inf)",≤ 3024,303,20,0.066006600660066
+freight_value,order_volume_cm3,13,"(23.48, inf)","(20020, inf)",1543,63,0.04082955281918341
+freight_value,order_volume_cm3,14,"(23.48, inf)","(3024, 7744]",479,30,0.06263048016701461
+freight_value,order_volume_cm3,15,"(23.48, inf)","(7744, 20020]",799,47,0.058823529411764705
+item_count,order_weight_g,0,≤ 1,≤ 300,3032,109,0.03594986807387863
+item_count,order_weight_g,1,≤ 1,"(2133, inf)",2519,107,0.042477173481540294
+item_count,order_weight_g,2,≤ 1,"(300, 800]",3175,161,0.05070866141732284
+item_count,order_weight_g,3,≤ 1,"(800, 2133]",2437,118,0.04842018875666804
+item_count,order_weight_g,4,"(1, inf)",≤ 300,140,2,0.014285714285714285
+item_count,order_weight_g,5,"(1, inf)","(2133, inf)",616,22,0.03571428571428571
+item_count,order_weight_g,6,"(1, inf)","(300, 800]",299,8,0.026755852842809364
+item_count,order_weight_g,7,"(1, inf)","(800, 2133]",323,10,0.030959752321981424
+item_count,order_volume_cm3,0,≤ 1,≤ 3024,3402,158,0.04644326866549089
+item_count,order_volume_cm3,1,≤ 1,"(20020, inf)",2286,87,0.03805774278215223
+item_count,order_volume_cm3,2,≤ 1,"(3024, 7744]",2938,143,0.048672566371681415
+item_count,order_volume_cm3,3,≤ 1,"(7744, 20020]",2537,107,0.04217579818683485
+item_count,order_volume_cm3,4,"(1, inf)",≤ 3024,125,3,0.024
+item_count,order_volume_cm3,5,"(1, inf)","(20020, inf)",622,17,0.027331189710610933
+item_count,order_volume_cm3,6,"(1, inf)","(3024, 7744]",240,4,0.016666666666666666
+item_count,order_volume_cm3,7,"(1, inf)","(7744, 20020]",391,18,0.04603580562659847
+order_weight_g,order_volume_cm3,0,≤ 300,≤ 3024,2065,69,0.03341404358353511
+order_weight_g,order_volume_cm3,1,≤ 300,"(20020, inf)",15,0,0.0
+order_weight_g,order_volume_cm3,2,≤ 300,"(3024, 7744]",883,35,0.039637599093997736
+order_weight_g,order_volume_cm3,3,≤ 300,"(7744, 20020]",209,7,0.03349282296650718
+order_weight_g,order_volume_cm3,4,"(2133, inf)",≤ 3024,68,4,0.058823529411764705
+order_weight_g,order_volume_cm3,5,"(2133, inf)","(20020, inf)",2163,79,0.036523347202958856
+order_weight_g,order_volume_cm3,6,"(2133, inf)","(3024, 7744]",114,6,0.05263157894736842
+order_weight_g,order_volume_cm3,7,"(2133, inf)","(7744, 20020]",790,40,0.05063291139240506
+order_weight_g,order_volume_cm3,8,"(300, 800]",≤ 3024,1219,73,0.05988515176374077
+order_weight_g,order_volume_cm3,9,"(300, 800]","(20020, inf)",131,3,0.022900763358778626
+order_weight_g,order_volume_cm3,10,"(300, 800]","(3024, 7744]",1466,75,0.05115961800818554
+order_weight_g,order_volume_cm3,11,"(300, 800]","(7744, 20020]",658,18,0.02735562310030395
+order_weight_g,order_volume_cm3,12,"(800, 2133]",≤ 3024,175,15,0.08571428571428572
+order_weight_g,order_volume_cm3,13,"(800, 2133]","(20020, inf)",599,22,0.03672787979966611
+order_weight_g,order_volume_cm3,14,"(800, 2133]","(3024, 7744]",715,31,0.043356643356643354
+order_weight_g,order_volume_cm3,15,"(800, 2133]","(7744, 20020]",1271,60,0.04720692368214005

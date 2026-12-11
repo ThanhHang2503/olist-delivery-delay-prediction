@@ -1,0 +1,8 @@
+feature,orders,valid,missing,missing_pct,cutoff_availability,coverage_pct
+purchase_hour,96470,96470,0,0,CONFIRMED,100
+is_weekend_order,96470,96470,0,0,CONFIRMED,100
+seller_customer_distance_km,96470,95342,1128,1.16927542241111,UNKNOWN,98.8307245775889
+freight_value,96470,96470,0,0,UNKNOWN,100
+item_count,96470,96470,0,0,ASSUMED,100
+order_weight_g,96470,96448,22,0.0228050171037628,ASSUMED,99.9771949828962
+order_volume_cm3,96470,96454,16,0.0165854669845548,ASSUMED,99.9834145330154

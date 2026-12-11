@@ -1,0 +1,33 @@
+{
+  "access": "CLOSED",
+  "access_log_sha256": "e4c0ca8c0d8e42dbb5367fd39ede5b751ba574deec38f5d4916b7d4440269424",
+  "authorization_sha256": "a7a9930518f108cc08a92f9f541247dd2e8c17c4f53f0cea3e2b9318de4f61dc",
+  "closed_utc": "2026-12-10T08:33:17.674124+00:00",
+  "columns": [
+    "order_id",
+    "seller_customer_distance_km",
+    "freight_value",
+    "item_count",
+    "order_weight_g",
+    "order_volume_cm3"
+  ],
+  "decision": "DEC-066",
+  "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+  "missing": {
+    "freight_value": 0,
+    "item_count": 0,
+    "order_volume_cm3": 0,
+    "order_weight_g": 6,
+    "seller_customer_distance_km": 176
+  },
+  "option": "B",
+  "ordered_ids_sha256": "6994b58adf95648528ef79993f7fae888eb03e2a364794d53961a4a9f5096aa5",
+  "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+  "rows": 14471,
+  "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+  "snapshot": "results/error_analysis/diagnostic_access/private/test_features.csv",
+  "snapshot_sha256": "da70b5765ec769b5af26d8150839fa5e38d0344ab47a16954f351043941ae46c",
+  "status": "VERIFIED",
+  "test_membership_sha256": "900762d2546eb2d35b80409879b7251966f19a841a1624e4cff6868580efd564",
+  "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65"
+}

@@ -1,0 +1,112 @@
+{
+  "task": "TASK 17",
+  "date": "2026-12-11",
+  "status": "CLOSED",
+  "checks": {
+    "pass": 10,
+    "fail": 0,
+    "blocked": 0
+  },
+  "task_16": "CLOSED_LOCAL",
+  "selection": "LOCKED",
+  "final_test": "EVALUATED_LOCKED",
+  "diagnostic_access": "CLOSED",
+  "git": {
+    "branch": "main",
+    "remote": "origin",
+    "repository": "ThanhHang2503/olist-delivery-delay-prediction",
+    "verified_base_sha": "e38646219d793c2c2570862c7571c23557b51c15",
+    "commit_message": "chore(task-02-17): synchronize verified Olist project",
+    "release_sha": "Commit containing this manifest",
+    "closure_condition": "Release SHA equals local HEAD and live GitHub refs/heads/main; working tree is clean",
+    "verification_record": "Post-push closure confirmation"
+  },
+  "artifacts": [
+    {
+      "file": ".gitattributes",
+      "sha256": "5011cef43c5167a927e64f635bec33d4dcc83400e18b42aa69053e5342d7790d",
+      "bytes": 92
+    },
+    {
+      "file": "README.md",
+      "sha256": "62cfb91733838e44400d0906928d4fefdacfa805f1bf92e16ea2ba61bde09606",
+      "bytes": 16288
+    },
+    {
+      "file": "docs/MASTER_CONTEXT.md",
+      "sha256": "d0c1f219252a962c141c352f281ab4adaf569b95a339f1c8bd147797fddb7139",
+      "bytes": 22952
+    },
+    {
+      "file": "docs/TASK_ROADMAP.md",
+      "sha256": "78a6231be8aa9353a2e72a548995bb3851e8fa2d1c46e12a726382b108e44887",
+      "bytes": 12413
+    },
+    {
+      "file": "docs/ai_use_log.md",
+      "sha256": "47cfe485d41126b8c1356389b62aeb5cc9b74db6544e0aff4d4c3a7a164e6ba3",
+      "bytes": 17526
+    },
+    {
+      "file": "docs/contribution_log.md",
+      "sha256": "9dcdc0ca3a31bd3a11d71bce44b07fd5bfa78411974cdbc0422b55409069037e",
+      "bytes": 20300
+    },
+    {
+      "file": "docs/decisions/DECISION_LOG.md",
+      "sha256": "db3906c317b2e928d6deb47cb36b8b2f72df5b308053fb728507588088397d76",
+      "bytes": 39889
+    },
+    {
+      "file": "docs/requirements_traceability.md",
+      "sha256": "fb3112be827cb381d73e7227ff710c9a69f348fd24a5304458e680cb1b3cb83e",
+      "bytes": 16033
+    },
+    {
+      "file": "docs/task_reports/task_16/TASK_16_REPORT.md",
+      "sha256": "ab30199b7d9ebcd65df1c075c0b5ffba3ad8f121f5ca5423f7e60e7a16c84c4d",
+      "bytes": 18105
+    },
+    {
+      "file": "docs/task_reports/task_16/approval.json",
+      "sha256": "a11e258847f6f5b0061917fe1968f3b3a46bb5b4de0a0dee89bdae6b2f4c18c5",
+      "bytes": 967
+    },
+    {
+      "file": "docs/task_reports/task_17/TASK_17_REPORT.md",
+      "sha256": "896b8d17bac524a0e7dde7e84a2f37245e0234a83a1ea650c4e4603f20b193b2",
+      "bytes": 7807
+    },
+    {
+      "file": "docs/task_reports/task_17/cleanup.json",
+      "sha256": "a59f67bb97e08b45caa585c5f92de0b8c17bcf48b221e99e47897e045c5adbcb",
+      "bytes": 1509
+    },
+    {
+      "file": "docs/task_reports/task_17/test_results.json",
+      "sha256": "cb9b985a6392616fe00eab3438b34646dc198301728325d9804cdc939d1038d8",
+      "bytes": 1119
+    },
+    {
+      "file": "docs/task_reports/task_17/verification.json",
+      "sha256": "1ff6ba6b192bc4f1bdf36b1a22673a0764dd9f1f3f9fb0ac44a6e6401e03e807",
+      "bytes": 1844
+    },
+    {
+      "file": "results/streamlit_ui/manifest.json",
+      "sha256": "40a3f6fe39c7b78cd16739cf4f2f3de3d6866869a32dd7b92934cd8d273f6c48",
+      "bytes": 16872
+    },
+    {
+      "file": "tests/verify_system.py",
+      "sha256": "fa9ba30ca62172d098bd3e84a14f1fb6808c7f1ced0ca1104397c52faae46e65",
+      "bytes": 13844
+    }
+  ],
+  "approval": {
+    "status": "APPROVED",
+    "date": "2026-12-11",
+    "decision": "DEC-032",
+    "reference": "Sinh viên duyệt kết quả TASK 17 và đồng bộ TASK 02–17 lên main."
+  }
+}

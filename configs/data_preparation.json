@@ -1,0 +1,14 @@
+{
+  "pipeline_version": "task04-candidate-1",
+  "status": "PROPOSED",
+  "target_rule": "calendar_date",
+  "prediction_cutoff": "order_purchase_timestamp",
+  "timezone": "as_recorded_without_conversion",
+  "geo": {
+    "latitude_bounds": [-34, 6],
+    "longitude_bounds": [-74, -28],
+    "representative": "median",
+    "withhold_conflicting_zip_state": true,
+    "require_owner_state_match": true
+  }
+}

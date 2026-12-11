@@ -44,8 +44,17 @@ Thumbs.db
 # Dữ liệu dung lượng lớn tái tạo được
 /data/raw_data/*
 /data/interim/*
+/data/processed/*
 !/data/raw_data/README.md
 !/data/interim/README.md
+!/data/processed/README.md
+/.task04-check-*/
+/.task05-check-*/
+/.feature-build-*/
+/data/splits/*
+!/data/splits/README.md
+/.task06-check-*/
+/.data-preparation-*/
 
 # Các mô hình nhị phân lưu cục bộ
 /models/**/*.joblib
@@ -54,6 +63,19 @@ Thumbs.db
 /models/**/*.onnx
 /models/**/*.bin
 /models/**/*.model
+/results/baseline/predictions/
+/models/before_tuning/*/validation_predictions.csv
+/models/before_tuning/.exp02-*/
+/models/after_tuning/*/validation_predictions.csv
+/models/after_tuning/.exp03-*/
+/.tuning-work-*/
+/results/tuning/.runner.lock
+/results/final_test/predictions/
+/results/error_analysis/diagnostic_access/private/
+/results/ablation/private/
+/results/ablation/artifacts/*.joblib
+/results/explainability/private/
+/results/streamlit_ui/private/
 
 # Hai tài liệu căn cứ được giữ cục bộ theo yêu cầu của sinh viên
 /docs/references/DangKyDeTai.docx

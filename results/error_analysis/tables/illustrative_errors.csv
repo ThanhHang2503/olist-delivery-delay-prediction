@@ -1,0 +1,5 @@
+case,error,month,hour,weekend,actual,main_probability,control_probability,main_predicted,control_predicted,eligible_examples,selection_rule
+FN_control_correct,FN,2018-08,17,0,1,0.030511910425556493,0.07019951592424802,0,1,358,highest-margin main error within category
+FN_both_wrong,FN,2018-07,16,1,1,0.025417040973376857,0.06405156682383398,0,0,166,highest-margin main error within category
+FP_control_correct,FP,2018-07,10,0,0,0.21916747967666056,0.0678919470036229,1,0,740,highest-margin main error within category
+FP_both_wrong,FP,2018-07,16,0,0,0.9789281438322346,0.06986547803602736,1,1,1446,highest-margin main error within category

@@ -1,0 +1,113 @@
+{
+  "descendant_count": 0,
+  "error": null,
+  "fit_count": 4,
+  "folds": [
+    {
+      "ap": 0.07563216856510835,
+      "expected_balanced_train_weights": {
+        "0": 0.5159469858914065,
+        "1": 16.176943699731904
+      },
+      "fit_seconds": 15.520261099999516,
+      "fold": 1,
+      "fold_seconds": 15.960233799999514,
+      "train_positives": 746,
+      "train_rows": 24136,
+      "train_sha256": "2051f2f76d74595ff39a8165f3a5c47ba3e6ad148f7bff674b6aade82832fb89",
+      "validation_positives": 626,
+      "validation_rows": 9664,
+      "validation_sha256": "6427d4bff029b1e684d2a715b5ff6506bdde3f28b0a253e9e0620981730f2fc4",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 174702592
+    },
+    {
+      "ap": 0.11046693396846405,
+      "expected_balanced_train_weights": {
+        "0": 0.5171816940324578,
+        "1": 15.050369685767098
+      },
+      "fit_seconds": 20.85288000000037,
+      "fold": 2,
+      "fold_seconds": 21.313002400000187,
+      "train_positives": 1082,
+      "train_rows": 32569,
+      "train_sha256": "9c0088f5ed2cc67ae878f043b9d2cb68039a44b222b61b373e1fd067e538044e",
+      "validation_positives": 932,
+      "validation_rows": 9665,
+      "validation_sha256": "953cf03b30d0ff2f9c582d69a2aad0c89f210d35ccbcdf0bd3ff61d93796cf2d",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 181673984
+    },
+    {
+      "ap": 0.09560861928961906,
+      "expected_balanced_train_weights": {
+        "0": 0.5241309148656361,
+        "1": 10.860154241645244
+      },
+      "fit_seconds": 27.49621920000027,
+      "fold": 3,
+      "fold_seconds": 27.983298399999512,
+      "train_positives": 1945,
+      "train_rows": 42246,
+      "train_sha256": "4c5b198da883092d13cbaa3272fa142423357ca1169c2673466c0689ea6c746c",
+      "validation_positives": 721,
+      "validation_rows": 9664,
+      "validation_sha256": "02c2c1423e3816b7216d4525dae2ad8037b97a27703fcfdfcc932cb97a0c58f9",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 193380352
+    },
+    {
+      "ap": 0.14851546778783503,
+      "expected_balanced_train_weights": {
+        "0": 0.5261362465216943,
+        "1": 10.065260252365931
+      },
+      "fit_seconds": 25.28199719999975,
+      "fold": 4,
+      "fold_seconds": 25.589228799999546,
+      "train_positives": 2536,
+      "train_rows": 51051,
+      "train_sha256": "928b9c655836f6226005d77ba8e894d357e5347e1e38e2a4d35d79a28a9cf3d4",
+      "validation_positives": 1171,
+      "validation_rows": 9665,
+      "validation_sha256": "a97bc2e2487b73b3b2fec2f174b2a70e5f63c3796c0991dd73c5c33883b82e21",
+      "warnings": [],
+      "worker_peak_rss_through_fold_bytes": 202547200
+    }
+  ],
+  "identity": {
+    "before_tuning_approval_sha256": "93463ea1847b2fe6e895869d9a7775ea0e2dca3a0ff1384b469b9a7a9bd0b3fb",
+    "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+    "cv_membership_sha256": "d41a051dbb491d5da32d206d65b5a3c8b374da388873a716c2f4295b840312dd",
+    "development_effective_membership_sha256": "07c1522df5655879e35a55c813e0acc2da2aa145303b1b49bc3c9e53e4ab2fa6",
+    "effective_train_membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+    "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+    "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+    "schedule_sha256": "917828827e3669262b306370c7c43b4b05885ff7950384706d9145ef95eab690",
+    "split_manifest_sha256": "2fc1c621ac1735b2c8b6590aa418fcfd89620412074b2ed9e4fde2ad67f18786",
+    "test_access_policy_sha256": "29ef522998044ae2630c4a689fc7143772be4a4c12aafe226aea95c940683b67"
+  },
+  "mean_cv_ap": 0.10755579740275661,
+  "peak_rss_bytes": 202559488,
+  "status": "COMPLETED",
+  "std_cv_ap": 0.026683433330389802,
+  "trial": {
+    "algorithm": "random_forest",
+    "feature_set": "B",
+    "model_id": "RF-B",
+    "parameters": {
+      "bootstrap": false,
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "min_samples_leaf": 15,
+      "min_samples_split": 10,
+      "n_estimators": 200
+    },
+    "seed": 42,
+    "trial_id": "RF-B-balanced-03",
+    "trial_order": 3,
+    "weight_mode": "balanced"
+  },
+  "worker_seconds": 104.80411580000055
+}

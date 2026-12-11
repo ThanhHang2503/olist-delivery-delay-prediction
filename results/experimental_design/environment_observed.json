@@ -1,0 +1,18 @@
+{
+  "scope": "TASK 06 observed environment only; not included in split reproducibility hashes",
+  "date": "2026-12-09",
+  "os": "Windows 11 AMD64 build 26300",
+  "python": "3.12.10 x64",
+  "cpu": "Intel Core i5-1135G7",
+  "logical_processors": 8,
+  "physical_memory_bytes": 25434529792,
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.8",
+  "scikit_learn": "1.7.2",
+  "lightgbm": "4.6.0",
+  "scipy": "1.16.3",
+  "joblib": "1.5.2",
+  "threadpoolctl": "3.6.0",
+  "execution": "CPU; proposed seed 42; one concurrent trial; at most two worker threads"
+}

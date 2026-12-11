@@ -1,0 +1,17 @@
+{
+  "windows_power_events": [
+    {
+      "id": 506,
+      "local": "2026-12-10 13:07:06"
+    },
+    {
+      "id": 507,
+      "local": "2026-12-10 13:22:55"
+    }
+  ],
+  "provider": "Microsoft-Windows-Kernel-Power",
+  "affected_trial": "RF-B-none-11",
+  "observed_worker_seconds": 1176.1459286999998,
+  "outcome": "TIMEOUT",
+  "handling": "preserved original result; no retry"
+}

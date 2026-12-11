@@ -1,0 +1,75 @@
+scope,check,count,denominator,rate_pct,classification,note
+orders,exact_duplicate_rows,0,99441,0.0,verified_duplicate,
+orders,order_purchase_timestamp:invalid_non_missing,0,99441,0.0,schema_domain,Mẫu số là giá trị có mặt
+orders,order_approved_at:invalid_non_missing,0,99281,0.0,schema_domain,Mẫu số là giá trị có mặt
+orders,order_delivered_carrier_date:invalid_non_missing,0,97658,0.0,schema_domain,Mẫu số là giá trị có mặt
+orders,order_delivered_customer_date:invalid_non_missing,0,96476,0.0,schema_domain,Mẫu số là giá trị có mặt
+orders,order_estimated_delivery_date:invalid_non_missing,0,99441,0.0,schema_domain,Mẫu số là giá trị có mặt
+order_items,exact_duplicate_rows,0,112650,0.0,verified_duplicate,
+order_items,order_item_id:invalid_non_missing,0,112650,0.0,schema_domain,Mẫu số là giá trị có mặt
+order_items,order_item_id:negative,0,112650,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+order_items,order_item_id:zero,0,112650,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+order_items,shipping_limit_date:invalid_non_missing,0,112650,0.0,schema_domain,Mẫu số là giá trị có mặt
+order_items,price:invalid_non_missing,0,112650,0.0,schema_domain,Mẫu số là giá trị có mặt
+order_items,price:negative,0,112650,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+order_items,price:zero,0,112650,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+order_items,freight_value:invalid_non_missing,0,112650,0.0,schema_domain,Mẫu số là giá trị có mặt
+order_items,freight_value:negative,0,112650,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+order_items,freight_value:zero,383,112650,0.339991,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,exact_duplicate_rows,0,32951,0.0,verified_duplicate,
+products,product_name_lenght:invalid_non_missing,0,32341,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_name_lenght:negative,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_name_lenght:zero,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_description_lenght:invalid_non_missing,0,32341,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_description_lenght:negative,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_description_lenght:zero,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_photos_qty:invalid_non_missing,0,32341,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_photos_qty:negative,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_photos_qty:zero,0,32341,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_weight_g:invalid_non_missing,0,32949,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_weight_g:negative,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_weight_g:zero,4,32949,0.01214,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_length_cm:invalid_non_missing,0,32949,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_length_cm:negative,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_length_cm:zero,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_height_cm:invalid_non_missing,0,32949,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_height_cm:negative,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_height_cm:zero,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_width_cm:invalid_non_missing,0,32949,0.0,schema_domain,Mẫu số là giá trị có mặt
+products,product_width_cm:negative,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+products,product_width_cm:zero,0,32949,0.0,needs_review,Mẫu số là giá trị parse hợp lệ; số 0 có thể hợp lý
+sellers,exact_duplicate_rows,0,3095,0.0,verified_duplicate,
+sellers,seller_zip_code_prefix:invalid_non_missing,0,3095,0.0,schema_domain,Mẫu số là giá trị có mặt
+sellers,seller_zip_code_prefix:fewer_than_five_digits,0,3095,0.0,source_format,"Giữ nguyên biểu diễn CSV, không tự đệm số 0"
+customers,exact_duplicate_rows,0,99441,0.0,verified_duplicate,
+customers,customer_zip_code_prefix:invalid_non_missing,0,99441,0.0,schema_domain,Mẫu số là giá trị có mặt
+customers,customer_zip_code_prefix:fewer_than_five_digits,0,99441,0.0,source_format,"Giữ nguyên biểu diễn CSV, không tự đệm số 0"
+geolocation,exact_duplicate_rows,261831,1000163,26.178833,verified_duplicate,
+geolocation,geolocation_zip_code_prefix:invalid_non_missing,0,1000163,0.0,schema_domain,Mẫu số là giá trị có mặt
+geolocation,geolocation_zip_code_prefix:fewer_than_five_digits,0,1000163,0.0,source_format,"Giữ nguyên biểu diễn CSV, không tự đệm số 0"
+geolocation,geolocation_lat:invalid_non_missing,0,1000163,0.0,schema_domain,Mẫu số là giá trị có mặt
+geolocation,geolocation_lng:invalid_non_missing,0,1000163,0.0,schema_domain,Mẫu số là giá trị có mặt
+geolocation,coordinate_missing_invalid_or_out_of_range,0,1000163,0.0,schema_domain,
+geolocation,coordinate_pair_zero_zero,0,1000163,0.0,needs_review,
+geolocation,coordinate_outside_brazil_screening_box,31,1000163,0.003099,needs_review,"Hộp sàng lọc IBGE làm tròn rộng: vĩ độ [-34,6], kinh độ [-74,-28]; không lọc dòng"
+geolocation,zip_prefix_with_multiple_rows,17972,19015,94.514857,join_risk,
+geolocation,zip_prefix_with_multiple_valid_pairs,17781,19015,93.510387,join_risk,Cặp lat/lon phân biệt sau khi parse; chưa chọn đại diện
+geolocation,zip_prefix_with_multiple_state_codes,8,19015,0.042072,join_risk,Đếm mã bang khác nhau trong các dòng có tọa độ hợp lệ về toán học
+order_payments,exact_duplicate_rows,0,103886,0.0,verified_duplicate,
+order_reviews,exact_duplicate_rows,0,99224,0.0,verified_duplicate,
+category_translation,exact_duplicate_rows,0,71,0.0,verified_duplicate,
+orders,approval_before_purchase,0,99281,0.0,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,carrier_before_purchase,166,97658,0.169981,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,customer_delivery_before_purchase,0,96476,0.0,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,carrier_before_approval,1359,97644,1.391791,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,customer_delivery_before_approval,61,96462,0.063237,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,customer_delivery_before_carrier,23,96475,0.02384,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,estimated_calendar_day_before_purchase,0,99441,0.0,chronology_flag,So sánh mốc có thể parse; chỉ dùng ngày lịch cho cam kết trước ngày đặt
+orders,at_least_one_chronology_flag,1382,99441,1.389769,chronology_flag,Số dòng đơn có ít nhất một cờ theo các cặp đã kiểm tra
+order_items,shipping_limit_before_purchase,0,112650,0.0,chronology_flag,
+orders,orders_no_items,775,99441,0.779357,coverage,
+orders,orders_multiple_item_rows,9803,99441,9.858107,structural_property,
+orders,orders_multiple_distinct_sellers,1278,99441,1.285184,structural_property,Người bán khác nhau có khóa tham chiếu; đơn có ít nhất một item
+orders,orders_without_any_seller_reference,0,99441,0.0,coverage,Người bán khác nhau có khóa tham chiếu; đơn có ít nhất một item
+orders,orders_any_missing_seller_reference,0,99441,0.0,coverage,Người bán khác nhau có khóa tham chiếu; đơn có ít nhất một item
+orders,orders_without_customer_reference,0,99441,0.0,coverage,

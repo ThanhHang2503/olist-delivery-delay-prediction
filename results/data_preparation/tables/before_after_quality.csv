@@ -1,0 +1,3 @@
+stage,retention_pct,duplicate_order_keys,missing_order_keys,any_chronology_flags,severe_label_chronology,orders_without_items,orders_with_unmatched_product,orders_without_usable_geo_inputs,orders_with_invalid_item_value_in_source,orders_with_invalid_item_values_retained,missing_weight_orders,total_orders,labeled_orders,label_coverage_pct,late_a,on_time_a,late_a_pct,late_b,on_time_b,late_b_pct,a_late_to_b_on_time,a_on_time_to_b_late
+raw_with_eda_labels,100,0,0,1382,0,775,0,1269,6,6,791,99441,96470,97.0122987500126,7826,88644,8.11236653882036,6534,89936,6.77309007981756,1292,0
+candidate_clean_orders,97.0122987500126,0,0,1373,0,0,0,1128,6,0,22,96470,96470,100,7826,88644,8.11236653882036,6534,89936,6.77309007981756,1292,0

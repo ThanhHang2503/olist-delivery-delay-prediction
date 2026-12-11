@@ -1,0 +1,15 @@
+{
+  "clock": "time.perf_counter",
+  "comparison_note": "Baseline uses its approved technical input without preprocessing; no new Baseline timing",
+  "concurrent_fits": 1,
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "holdout_batch": 12541,
+  "inference_aggregation": "median",
+  "inference_repetitions": 31,
+  "inference_warmups": 3,
+  "pipeline_bytes": "Compressed model plus preprocessing; threshold metadata has its own byte count",
+  "python": "3.12.10",
+  "scope": "CPU; data in RAM; end-to-end includes fitted preprocessing and positive probability",
+  "system": "Windows-11-10.0.26300-SP0",
+  "worker_threads_max": 2
+}

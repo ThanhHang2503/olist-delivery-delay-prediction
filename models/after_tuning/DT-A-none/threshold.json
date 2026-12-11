@@ -1,0 +1,17 @@
+{
+  "comparison_operator": ">=",
+  "config_sha256": "5603c89d85d57aec5780f6b349eb2515873672d3e11831275e486ff59691fd35",
+  "default_threshold": 0.5,
+  "effective_validation_membership_sha256": "201fc85c165dc16d5f8d10e0b4c9735476787a11177067e70e6c0c45fb1d06b4",
+  "model_id": "DT-A-none",
+  "model_sha256": "01fa5646ac34e2eae88c30812dbb9fd41d797785f597b2d296ce2aa835b53460",
+  "objective": "max_f1",
+  "preprocessing_sha256": "e2903b3db6a14d574775ef2acf44509dd49a61593e9074030f47d45ae50a6872",
+  "selection_partition": "effective_validation",
+  "status": "AFTER_TUNING",
+  "threshold": 0.06809045616104549,
+  "tie_break": [
+    "higher_precision",
+    "higher_threshold"
+  ]
+}

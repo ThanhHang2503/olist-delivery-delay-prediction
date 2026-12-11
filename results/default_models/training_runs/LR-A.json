@@ -1,0 +1,8 @@
+{
+  "elapsed_worker_seconds": 5.224862599978223,
+  "error": "",
+  "model_id": "LR-A",
+  "output": "LR-A: AP=0.046211139653 fit=0.030s",
+  "peak_rss_bytes": 6770688,
+  "status": "SUCCESS"
+}

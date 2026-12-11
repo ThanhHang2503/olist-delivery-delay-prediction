@@ -1,0 +1,5 @@
+fold,overlap,outer_train_only,validation_before_holdout,mature_train_before_fold_boundary,mature_validation_before_tuning_freeze,both_classes_after_purging
+1,0,True,True,True,True,True
+2,0,True,True,True,True,True
+3,0,True,True,True,True,True
+4,0,True,True,True,True,True

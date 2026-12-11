@@ -1,0 +1,6 @@
+feature,availability_at_purchase,test_source,analysis_status
+seller_customer_distance_km,UNKNOWN,DEC-066 retrospective extract,OBSERVED
+freight_value,UNKNOWN,DEC-066 retrospective extract,OBSERVED
+item_count,ASSUMED,DEC-066 retrospective extract,OBSERVED
+order_weight_g,ASSUMED,DEC-066 retrospective extract,OBSERVED
+order_volume_cm3,ASSUMED,DEC-066 retrospective extract,OBSERVED

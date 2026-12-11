@@ -1,0 +1,27 @@
+{
+  "before_tuning_configurations": 8,
+  "closure": "CLOSED_LOCAL",
+  "date": "2026-12-10",
+  "experiment_id": "EXP-02",
+  "official_peak_rss": "unverified_accepted",
+  "protected_evidence": {
+    "results/default_models/figures/01_ap_comparison.png": "41b177f61d4901eb7052ee58424c455100fd18713eb65e834e86fe4e04481605",
+    "results/default_models/figures/02_threshold_comparison.png": "2f35543d25bdacf4297761112369be81e809f85640530d593d4f84b07f120b18",
+    "results/default_models/figures/03_pr_roc_curves.png": "f4515b43c75f5ccb027731bf47ba6c0ed758bdd26ce7b908fd8b3111b4fc2b1a",
+    "results/default_models/figures/04_confusion_matrix.png": "37d6ccd7a8442f987a91ab1e9c28033babbcdd75fce99898afb9444feb09c991",
+    "results/default_models/figures/05_runtime.png": "17e0ffd994b1266941bf2d06f8df4aef5bb20b34d081989720cb8a7fdbd80aa5",
+    "results/default_models/resource_verification_rf_b.json": "5ed34a11422700bd19bb82e31560d2ffff80b1676c9ce780413c00383ed0bd8a",
+    "results/default_models/runtime_environment.json": "8ae5799059d9095adbd30083c9262abfcc236234f49974db436d5e0520ce2741",
+    "results/default_models/tables/artifact_manifest.csv": "ada1cf6601bc22f7c9f02e0b2dfd587f1f6eaf6c282c52123588c513ff3a03b0",
+    "results/default_models/tables/baseline_comparison.csv": "130c4f9c34bdea650319d4695ee25fe80b9614105e908f2efd0edbc468abdc04",
+    "results/default_models/tables/confusion_matrix.csv": "a57bcef42ded3c17ec86a376f3d7a642c0f0e2c087d068156cf2fb4cbe1d96be",
+    "results/default_models/tables/curves.csv": "e8e0b16af6278ff75a6c306dc50c99f114a86293f0b61c8132653be9a18d9da3",
+    "results/default_models/tables/default_model_metrics.csv": "b512c4f546aa8b4995a4f6ac06e7793690b7ceeeda32d118d1cdaa674495535a",
+    "results/default_models/tables/model_configuration.csv": "5d9f816044588f5813d60c9f139804360eb693c983d0d4c92e2fb38f0c81f0ba",
+    "results/default_models/tables/runtime_comparison.csv": "8ad509905861189049c4ec63db328343c75de696dab1daa96369aeebf7a348f2",
+    "results/default_models/tables/set_ab_comparison.csv": "886b3994a4a88862e672bbbd0f26e6dcab0dccc23ca3e73661998a8340a281a3",
+    "results/default_models/tables/threshold_comparison.csv": "144af2d176f9634a9d737cad1ce4437b1b68f4a78e036a1fb85501e86b34c285",
+    "results/default_models/tables/training_status.csv": "e9496a04f0ff6e54fa315384e0956d85ae692475c6ee0bd5ba27e5d51cee58c6"
+  },
+  "status": "APPROVED"
+}

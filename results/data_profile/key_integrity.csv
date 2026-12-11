@@ -1,0 +1,15 @@
+table,key,role,rows,missing_key_rows,distinct_non_missing_keys,duplicate_key_values,rows_on_duplicate_keys,surplus_rows_after_one_per_key
+orders,order_id,Primary,99441,0,99441,0,0,0
+orders,customer_id,Foreign,99441,0,99441,0,0,0
+order_items,order_id+order_item_id,Composite primary,112650,0,112650,0,0,0
+order_items,order_item_id,Within order,112650,0,21,20,112649,112629
+order_items,order_id,Foreign,112650,0,98666,9803,23787,13984
+order_items,product_id,Foreign,112650,0,32951,14834,94533,79699
+order_items,seller_id,Foreign,112650,0,3095,2586,112141,109555
+products,product_id,Primary,32951,0,32951,0,0,0
+sellers,seller_id,Primary,3095,0,3095,0,0,0
+customers,customer_id,Primary,99441,0,99441,0,0,0
+customers,customer_unique_id,Repeat-customer identifier,99441,0,96096,2997,6342,3345
+customers,customer_zip_code_prefix,ZIP lookup,99441,0,14994,11982,96429,84447
+sellers,seller_zip_code_prefix,ZIP lookup,3095,0,2246,537,1386,849
+geolocation,geolocation_zip_code_prefix,Non-unique ZIP lookup,1000163,0,19015,17972,999120,981148

@@ -1,0 +1,9 @@
+table,key,rows,distinct_keys,missing_key_rows,exact_duplicate_surplus,repeated_keys,key_surplus,same_key_different_content_keys,action
+orders,order_id,99441,99441,0,0,0,0,0,deduplicate_exact_reject_conflicts
+order_items,order_id+order_item_id,112650,112650,0,0,0,0,0,deduplicate_exact_reject_conflicts
+products,product_id,32951,32951,0,0,0,0,0,deduplicate_exact_reject_conflicts
+customers,customer_id,99441,99441,0,0,0,0,0,deduplicate_exact_reject_conflicts
+sellers,seller_id,3095,3095,0,0,0,0,0,deduplicate_exact_reject_conflicts
+geolocation,geolocation_zip_code_prefix,1000163,19015,0,261831,17972,981148,17823,allow_repeated_lookup_keys
+customers,customer_unique_id,99441,96096,0,,2997,3345,,allow_repeat_customers
+order_items,order_id,112650,98666,,,9803,13984,,allow_multiple_keyed_item_rows_per_order

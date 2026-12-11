@@ -1,0 +1,3 @@
+mode,threshold,samples,precision_defined,precision,recall,f1,accuracy,predicted_positive,predicted_negative
+default_0_5,0.5,12541,False,0.0,0.0,0.0,0.9571804481301331,0,12541
+max_f1_validation,0.06809045616104549,12541,True,0.042819551869866836,1.0,0.08212264872304634,0.042819551869866836,12541,0

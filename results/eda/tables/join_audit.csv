@@ -1,0 +1,10 @@
+stage,unit,key,contract,rows_before,rows_right,rows_after,orders_before,orders_after,unmatched_left_rows,geo_rows_screened_out,geo_duplicate_pairs_removed,zip_with_any_screened_point
+orders_to_customers,order,customer_id,one_to_one,99441,99441,99441,99441,99441,0,,,
+items_to_products,item_row,product_id,many_to_one,112650,32951,112650,98666,98666,0,,,
+items_to_sellers,item_row,seller_id,many_to_one,112650,3095,112650,98666,98666,0,,,
+items_to_order_aggregates,item_to_order,order_id,group to one order,112650,,98666,98666,98666,0,,,
+geolocation_screen_deduplicate_and_median,ZIP_reference,geolocation_zip_code_prefix,temporary distinct pair median,1000163,,19011,,,,31,280005,20
+order_seller_to_customers,order_seller,order_id,many_to_one,100010,99441,100010,98666,98666,0,,,
+order_seller_routes_to_order,order_seller_to_order,order_id,group to one order,100010,19011,98666,98666,98666,500,,,
+orders_to_item_aggregates,order,order_id,one_to_one,99441,98666,99441,99441,99441,775,,,
+orders_to_route_aggregates,order,order_id,one_to_one,99441,98666,99441,99441,99441,775,,,
