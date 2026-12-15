@@ -1,0 +1,16 @@
+<style>
+.st-key-vn_order_form [data-testid="stVerticalBlock"] {gap:.62rem;}
+.st-key-vn_order_form [data-testid="stHorizontalBlock"] {gap:.7rem;}
+.st-key-vn_result .olist-score {grid-template-columns:minmax(0,1fr);}
+.st-key-vn_result .olist-score span {background:#f5f9f5;}
+.st-key-vn_result .olist-score b {font-size:1.55rem; letter-spacing:-.035em;}
+.st-key-vn_result [data-testid="stCaptionContainer"] p {color:#405c53;}
+.st-key-vn_logistics [data-testid="stMetricValue"] {font-size:clamp(1rem,2.2vw,1.55rem);}
+.st-key-vn_logistics [data-testid="stMetricLabel"] p {white-space:normal;line-height:1.2;}
+@media (max-width:720px) {
+  .st-key-vn_order_form > div > [data-testid="stHorizontalBlock"],
+  .st-key-vn_result > div > [data-testid="stHorizontalBlock"] {flex-wrap:wrap;}
+  .st-key-vn_order_form > div > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+  .st-key-vn_result > div > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {min-width:min(100%,19rem);}
+}
+</style>

@@ -1,0 +1,51 @@
+{
+  "status": "CLOSED_LOCAL",
+  "decision": "DEC-073",
+  "inputs": [
+    {
+      "file": "data/raw_data/vietnam/vietnam-261201.osm.pbf",
+      "bytes": 334910473,
+      "sha256": "dea15bd9b560cd20f516d6932c7de6adcf8d7f3a50605574aa0a5eb61ab3f132",
+      "format": "OSM PBF",
+      "date": "2026-12-01",
+      "visibility": "local",
+      "replication_timestamp_utc": "2026-12-01T20:58:13Z",
+      "url": "https://download.geofabrik.de/asia/vietnam/vietnam-261201.osm.pbf",
+      "attribution": "© OpenStreetMap contributors; extract processed by Geofabrik; ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_provinces.csv",
+      "bytes": 16119,
+      "sha256": "a5a2956ec10684647653a36f7f527dbf04ed08f11fbbf416fc71329544c3d9f6",
+      "scope": "34 approved seat representative points",
+      "visibility": "local"
+    }
+  ],
+  "engine": {
+    "version": "v6.0.0",
+    "algorithm": "MLD",
+    "profile": "car"
+  },
+  "artifacts": [
+    {
+      "file": "data/processed/vietnam/vietnam_route_matrix.csv",
+      "bytes": 124320,
+      "sha256": "140d099dbf3f09b9fc965d14fb678909c68d951d5150c9c90bff02704069dbe1"
+    }
+  ],
+  "fx": {
+    "fx_artifacts": [
+      {
+        "file": "data/processed/vietnam/exchange_rate.json",
+        "bytes": 3126,
+        "sha256": "409469ddcc52ec3c915842868a7df0b0b542db8cfe636a8a00d07a3b0c9ae8ba"
+      },
+      {
+        "file": "data/processed/vietnam/exchange_rate_history.csv",
+        "bytes": 953,
+        "sha256": "1512951ea397fffa038af657801d3cc7ca27c59b4200505418443ce99fbb8842"
+      }
+    ]
+  }
+}

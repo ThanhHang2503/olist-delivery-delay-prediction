@@ -1,0 +1,8 @@
+feature,unit,scope,n_total,n_nonmissing,n_missing,min,p01,p99,max,quantile_method,membership_sha256
+purchase_hour,hour_0_23,effective_train,64429,64429,0,0,0.0,23.0,23,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+is_weekend_order,binary,effective_train,64429,64429,0,0,0.0,1.0,1,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+seller_customer_distance_km,km,effective_train,64429,63648,781,0.0,5.933714139138595,2483.7304926316588,3387.28276334266,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+freight_value,BRL,effective_train,64429,64429,0,0.0,7.78,96.63,1002.29,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+item_count,item_lines,effective_train,64429,64429,0,1,1.0,3.0,21,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+order_weight_g,g,effective_train,64429,64413,16,2.0,100.0,22600.0,184400.0,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989
+order_volume_cm3,cm3,effective_train,64429,64413,16,288.0,352.0,140442.23999999987,1476000.0,linear_nonmissing,904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989

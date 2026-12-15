@@ -1,0 +1,34 @@
+{
+  "status": "CLOSED_LOCAL",
+  "training": {
+    "effective_train_rows": 64429,
+    "membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989"
+  },
+  "normalized_outputs": [
+    {
+      "file": "data/processed/vietnam/exchange_rate.json",
+      "bytes": 3126,
+      "sha256": "409469ddcc52ec3c915842868a7df0b0b542db8cfe636a8a00d07a3b0c9ae8ba"
+    },
+    {
+      "file": "data/processed/vietnam/exchange_rate_history.csv",
+      "bytes": 953,
+      "sha256": "1512951ea397fffa038af657801d3cc7ca27c59b4200505418443ce99fbb8842"
+    },
+    {
+      "file": "data/processed/vietnam/training_feature_ranges.csv",
+      "bytes": 1240,
+      "sha256": "3f15c215d453fc0753efefa25e26defbbb0ba46d2f77c0e0472d0ff44ece96bb"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_carrier_reference.csv",
+      "bytes": 12235,
+      "sha256": "5eb724ccabf729851b1a56582c7cdc696a1fbad4fb5f312dc98730b961077c40"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_provinces.csv",
+      "bytes": 16119,
+      "sha256": "a5a2956ec10684647653a36f7f527dbf04ed08f11fbbf416fc71329544c3d9f6"
+    }
+  ]
+}

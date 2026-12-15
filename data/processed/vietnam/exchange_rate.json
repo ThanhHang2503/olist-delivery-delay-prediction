@@ -1,0 +1,80 @@
+{
+  "decision": "DEC-073",
+  "fx_policy": "FX-01",
+  "reference_year": 2026,
+  "reference_date": "2026-12-11",
+  "rate_type": "deployment_daily_cross",
+  "usd_bridge": true,
+  "accessed_on": "2026-12-11",
+  "precision_significant_digits": 40,
+  "formulas": {
+    "vnd_per_brl": "vnd_per_usd / brl_per_usd",
+    "brl_from_vnd": "vnd_amount * brl_per_vnd"
+  },
+  "reference": {
+    "year": 2026,
+    "vnd_per_usd": "25689",
+    "brl_per_usd": "5.73410",
+    "vnd_per_brl": "4480.040459705969550583352226155804747040",
+    "brl_per_vnd": "0.0002232122698431235159017478298104246953949",
+    "role": "reference",
+    "rate_type": "deployment_daily_cross",
+    "reference_date": "2026-12-11",
+    "vnd_observation_date": "2026-12-11",
+    "brl_observation_date": "2026-12-10"
+  },
+  "sources": {
+    "vnd": {
+      "publisher": "VietinBank, reporting the SBV central rate",
+      "url": "https://www.vietinbank.vn/ty-gia-khcn",
+      "observation_date": "2026-12-11",
+      "page_updated_at": "2026-12-11T09:30:00+07:00",
+      "original_value": "25689",
+      "unit": "VND/USD",
+      "file": "data/raw_data/vietnam/fx_vietinbank_2026-12-11.html",
+      "sha256": "206340c285fbe5576fc5bb0f488d99f7e36a7780d19a2c19cbd58e5e4b33b25c"
+    },
+    "brl": {
+      "publisher": "Banco Central do Brasil",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-10-2026%27&$format=json",
+      "observation_date": "2026-12-10",
+      "bulletin_local_time": "2026-12-10 13:06:31.34112",
+      "time_zone": "America/Sao_Paulo",
+      "original_bid": "5.73380",
+      "original_ask": "5.73440",
+      "midpoint": "5.73410",
+      "unit": "BRL/USD",
+      "file": "data/raw_data/vietnam/fx_ptax_2026-12-10.json",
+      "sha256": "c511b367356b2ce1860b027309ff03d467cd82ecc4d4b6486db93c19014cae71"
+    },
+    "brl_no_close_same_date": {
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-11-2026%27&$format=json",
+      "observation_date": "2026-12-11",
+      "file": "data/raw_data/vietnam/fx_ptax_2026-12-11.json",
+      "sha256": "b79433e8764c62bad8114ac37423ca9b0f4821b710cc377cde8c8084a352b857"
+    }
+  },
+  "annual_average_history": {
+    "indicator": "PA.NUS.FCRF",
+    "sources": {
+      "VNM": {
+        "url": "https://api.worldbank.org/v2/country/VNM/indicator/PA.NUS.FCRF?date=2016:2024&format=json",
+        "last_updated": "2026-11-11"
+      },
+      "BRA": {
+        "url": "https://api.worldbank.org/v2/country/BRA/indicator/PA.NUS.FCRF?date=2016:2024&format=json",
+        "last_updated": "2026-11-11"
+      }
+    },
+    "years": [
+      2016,
+      2017,
+      2018,
+      2024
+    ]
+  },
+  "cross_method": "SBV central VND/USD divided by the midpoint of BCB closing PTAX bid and ask (BRL/USD).",
+  "date_alignment": "Latest quotes available at deployment; 11 Dec BCB closing bulletin was not yet published.",
+  "display": "internal_only",
+  "selection_uses_predictions": false
+}
