@@ -14,7 +14,8 @@ jsonschema-specifications==2025.9.1
 jsonschema==4.26.0
 MarkupSafe==3.0.4
 narwhals==2.31.0
-numpy==2.2.6
+numpy==2.2.6; python_version < "3.14"
+numpy==2.3.5; python_version >= "3.14"
 packaging==26.4
 pandas==2.3.3
 pillow==13.0.0
