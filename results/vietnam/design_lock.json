@@ -1,0 +1,16 @@
+{
+  "status": "LOCKED_BEFORE_INFERENCE",
+  "locked_at": "2026-12-11T10:40:46+07:00",
+  "design": [
+    {
+      "file": "configs/vietnam_experiments.json",
+      "sha256": "5d7d6bdb758cdea701d18fe3458f380028eb8e5ce5178b355107c18e0b5efc4b"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_experiment_protocol.md",
+      "sha256": "ba5b2ce131d9418004152376aa6433973212ffbabc1c0f27a94c0e8871d91eb4"
+    }
+  ],
+  "core_manifest_sha256": "862dcd9626e324c7ade214edaaa799841e2de00ef4e5a2bb7efe4e4686d06be2",
+  "design_changes": []
+}

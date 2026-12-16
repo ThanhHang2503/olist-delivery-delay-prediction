@@ -1,0 +1,321 @@
+{
+  "task": "TASK 19.2",
+  "status": "CLOSED_LOCAL",
+  "date": "2026-12-11",
+  "decision": "DEC-072",
+  "sources_not_ingested": [
+    {
+      "url": "https://github.com/open-admin-data/vietnam-administrative-divisions",
+      "role": "reference_only_not_used_for_coordinates"
+    },
+    {
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=213930&pageid=27160",
+      "role": "statutory_reference_read_online"
+    }
+  ],
+  "raw_sources": [
+    {
+      "file": "data/raw_data/vietnam/geonames_VN.zip",
+      "bytes": 1969164,
+      "sha256": "486babca2ee35bb17c8e59cacea59500abd07d87ad408d3f7dc54241c96a107f",
+      "group": "VN-DATA-01",
+      "source": "https://download.geonames.org/export/dump/VN.zip",
+      "version": "2026-12-11",
+      "license": "CC-BY-4.0",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/geonames_seat_crosscheck.csv",
+      "bytes": 1004,
+      "sha256": "24a7044b349ea8c4ad5e5c881bbb20c8f0a35c1b062afa87f116dc41b14b61ee",
+      "group": "VN-DATA-01",
+      "source": "https://download.geonames.org/export/dump/VN.zip",
+      "version": "2026-12-11",
+      "license": "mixed_sources_crosscheck_local",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/ghn_service.html",
+      "bytes": 81973,
+      "sha256": "4f76b7e104dafe51902af5fae91b6e6d0d63ab467c6a3a3338e64db703a9958c",
+      "group": "VN-DATA-04",
+      "source": "https://ghn.vn/pages/dich-vu-giao-hang",
+      "version": "snapshot 2026-12-11; tariff effective date unstated",
+      "license": "redistribution not confirmed",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/ghtk_2025_12_01.html",
+      "bytes": 207107,
+      "sha256": "367153f9c3d7bf32942121f848246b6999de1530d5665ec3225b6fb5e3dff5a4",
+      "group": "VN-DATA-04",
+      "source": "https://ghtk.vn/dich-vu-giao-hang/giao-hang-tan-noi-express/bang-gia-dich-vu-express-ap-dung-tu-01-12-2025/",
+      "version": "effective 2025-12-01",
+      "license": "redistribution not confirmed",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/lpi_2023_world_bank.pdf",
+      "bytes": 10149852,
+      "sha256": "c26f46d9aa7cf1d04a4f0e7e5cd03ca6f631f7f6dff899472467aa8ef5afb97f",
+      "group": "VN-DATA-05",
+      "source": "https://documents1.worldbank.org/curated/en/099042123145531599/pdf/P17146804a6a570ac0a4f80895e320dda1e.pdf",
+      "version": "2023 Appendix 1 PDF page 47",
+      "license": "noncommercial reproduction with full attribution per PDF",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/qd19.html",
+      "bytes": 79450,
+      "sha256": "f0e89f525dc27c7eef6ea46eeeec1214942d230532dfdd416d3982de3fafbf1e",
+      "group": "VN-DATA-01",
+      "source": "https://xaydungchinhsach.chinhphu.vn/bang-danh-muc-va-ma-so-cua-34-tinh-thanh-moi-cac-don-vi-hanh-chinh-cap-xa-moi-11925070418263625.htm",
+      "version": "Phụ lục I QĐ 19/2025/QĐ-TTg",
+      "license": "official_facts_and_source_citation",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/qd19_signed.pdf",
+      "bytes": 2631808,
+      "sha256": "2fd391335947affbfb86fa2b9438f0fdca90694e80887e205266542c3236aea1",
+      "group": "VN-DATA-01",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf",
+      "version": "19/2025/QĐ-TTg",
+      "license": "official_legal_text",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/qd759_signed.pdf",
+      "bytes": 658537,
+      "sha256": "1cce1ad1232f165878a977b4dc5f17a9ab0c3fbe37329ba30317492ad0d06607",
+      "group": "VN-DATA-01",
+      "source": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/4/44743/56078-1-2025669-670759-qd-ttg.pdf",
+      "version": "759/QĐ-TTg 2025",
+      "license": "official_legal_text",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/vietnam-261201.osm.pbf",
+      "bytes": 334910473,
+      "sha256": "dea15bd9b560cd20f516d6932c7de6adcf8d7f3a50605574aa0a5eb61ab3f132",
+      "group": "VN-DATA-03",
+      "source": "https://download.geofabrik.de/asia/vietnam/vietnam-261201.osm.pbf",
+      "version": "vietnam-261201 (2026-12-01T20:58:13Z)",
+      "license": "ODbL-1.0",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/vietnam-261201.osm.pbf.md5",
+      "bytes": 57,
+      "sha256": "d0d59a38f58fab78e76d1d19f86ff373a664ba38d2b2ae9ffd21258146aa316d",
+      "group": "VN-DATA-03",
+      "source": "https://download.geofabrik.de/asia/vietnam/vietnam-261201.osm.pbf.md5",
+      "version": "vietnam-261201",
+      "license": "Geofabrik published checksum",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/wdi_PA.NUS.FCRF_BRA.json",
+      "bytes": 2229,
+      "sha256": "85b00b3381f05a6fd25959fcb3d96681c255d744fa580b48be697ad0247cd9b2",
+      "group": "VN-DATA-02",
+      "source": "https://api.worldbank.org/v2/country/BRA/indicator/PA.NUS.FCRF?date=2016:2024&format=json",
+      "version": "WDI 2026-11-11",
+      "license": "CC-BY-4.0 plus World Bank dataset terms",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    },
+    {
+      "file": "data/raw_data/vietnam/wdi_PA.NUS.FCRF_VNM.json",
+      "bytes": 2236,
+      "sha256": "24a17cf42796079cd658475437120241ad49fd614def58722aff6a0dfc79aad9",
+      "group": "VN-DATA-02",
+      "source": "https://api.worldbank.org/v2/country/VNM/indicator/PA.NUS.FCRF?date=2016:2024&format=json",
+      "version": "WDI 2026-11-11",
+      "license": "CC-BY-4.0 plus World Bank dataset terms",
+      "visibility": "local",
+      "accessed_on": "2026-12-11"
+    }
+  ],
+  "normalized_outputs": [
+    {
+      "file": "data/processed/vietnam/exchange_rate.json",
+      "bytes": 3126,
+      "sha256": "409469ddcc52ec3c915842868a7df0b0b542db8cfe636a8a00d07a3b0c9ae8ba",
+      "group": "VN-DATA-02",
+      "license": "See issuing source and World Bank WDI terms; local reference",
+      "rows": 1,
+      "visibility": "local",
+      "task_19_2_file": "data/raw_data/vietnam/fx_task_19_2/exchange_rate.json",
+      "task_19_2_sha256": "41f1b92a6c1d59c765d5733127d9c51a447b4a7b82929d60e07af4e9928ddd24",
+      "version": "DEC-073 / snapshot 2026-12-11"
+    },
+    {
+      "file": "data/processed/vietnam/exchange_rate_history.csv",
+      "bytes": 953,
+      "sha256": "1512951ea397fffa038af657801d3cc7ca27c59b4200505418443ce99fbb8842",
+      "group": "VN-DATA-02",
+      "license": "See issuing source and World Bank WDI terms; local reference",
+      "rows": 5,
+      "visibility": "local",
+      "task_19_2_file": "data/raw_data/vietnam/fx_task_19_2/exchange_rate_history.csv",
+      "task_19_2_sha256": "2b356b720405e10f8f7b09ea941a4302a74b56fb2314499c50d367837ca9f026",
+      "version": "DEC-073 / snapshot 2026-12-11"
+    },
+    {
+      "file": "data/processed/vietnam/logistics_country_comparison.csv",
+      "bytes": 3606,
+      "sha256": "4b6758b7eeaf117946901952e9a484ba729b1ab9b846c59c800ef955059ed14b",
+      "group": "VN-DATA-05",
+      "license": "World Bank noncommercial reproduction with full attribution",
+      "rows": 14,
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/training_feature_ranges.csv",
+      "bytes": 1240,
+      "sha256": "3f15c215d453fc0753efefa25e26defbbb0ba46d2f77c0e0472d0ff44ece96bb",
+      "group": "VN-DATA-06",
+      "license": "aggregate Olist statistics; data source CC BY-NC-SA 4.0",
+      "rows": 7,
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_carrier_reference.csv",
+      "bytes": 12235,
+      "sha256": "5eb724ccabf729851b1a56582c7cdc696a1fbad4fb5f312dc98730b961077c40",
+      "group": "VN-DATA-04",
+      "license": "local reference; redistribution not confirmed",
+      "rows": 42,
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_provinces.csv",
+      "bytes": 16119,
+      "sha256": "a5a2956ec10684647653a36f7f527dbf04ed08f11fbbf416fc71329544c3d9f6",
+      "group": "VN-DATA-01",
+      "license": "ODbL-1.0 points; official names and codes cited",
+      "rows": 34,
+      "visibility": "local"
+    }
+  ],
+  "osm": {
+    "md5": "0be38efbf098f01934dfb6894d54ac80",
+    "sha256": "dea15bd9b560cd20f516d6932c7de6adcf8d7f3a50605574aa0a5eb61ab3f132",
+    "timestamp_utc": "2026-12-01T20:58:13Z",
+    "attribution": "© OpenStreetMap contributors; extract by Geofabrik",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "routing_matrix_built": false
+  },
+  "environment": {
+    "logical_processors": 8,
+    "ram_bytes": 25434529792,
+    "docker_cli": "28.3.3",
+    "docker_context": "desktop-linux",
+    "wsl_default_version": 2,
+    "docker_daemon": "unavailable at inspection"
+  },
+  "research_locks": {
+    "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+    "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+    "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+    "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+    "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+  },
+  "training": {
+    "effective_train_rows": 64429,
+    "parse_scope": "nominal Train prefix only, then eligible Effective Train membership",
+    "feature_dataset_sha256": "8a2b6d2d0abc3591778a005c298dff1301ca8c529c17912e52ecc90a971a48d4",
+    "membership_sha256": "904302933b08e05e1c7483777e10112faff46ee7d215fe57ec61005b221bc989",
+    "test_rows_parsed": false,
+    "provenance_note": "Feature Dataset SHA-256 verified opaquely without parsing held-out records."
+  },
+  "documentation": [
+    {
+      "file": "docs/task_reports/task_19/TASK_19_2_REPORT.md",
+      "bytes": 7713,
+      "sha256": "c071259559c5594242415b03ee836313c026829a85de49003de96d8d326d6497"
+    },
+    {
+      "file": "docs/task_reports/task_19/data_quality_report.csv",
+      "bytes": 1364,
+      "sha256": "acb155dc4b384d520e3bf1583e7c7b262dc24b92bbe6fb691f8c039a9568880e"
+    },
+    {
+      "file": "docs/task_reports/task_19/build_verified_tables.py",
+      "bytes": 13046,
+      "sha256": "e670f3bb8600f8ad78ea8ef015e19fd35c5ebecab1fb88a52f9b8bda9c4634d2"
+    },
+    {
+      "file": "docs/task_reports/task_19/build_province_table.py",
+      "bytes": 5968,
+      "sha256": "d0bdb307aaaf441c53f3a0104020f8a3371307e7e44fd50ef5c71ec37547b746"
+    }
+  ],
+  "closure": {
+    "date": "2026-12-11",
+    "approval": "TASK 19.3, section 1",
+    "verified_approved_non_fx_artifacts": 16,
+    "status": "CLOSED_LOCAL",
+    "fx_history_archived": true
+  },
+  "fx01": {
+    "decision": "DEC-073",
+    "reference_date": "2026-12-11",
+    "reference_type": "deployment_daily_cross",
+    "sources": [
+      {
+        "file": "data/raw_data/vietnam/fx_vietinbank_2026-12-11.html",
+        "bytes": 329609,
+        "sha256": "206340c285fbe5576fc5bb0f488d99f7e36a7780d19a2c19cbd58e5e4b33b25c",
+        "url": "https://www.vietinbank.vn/ty-gia-khcn",
+        "observation_date": "2026-12-11",
+        "visibility": "local"
+      },
+      {
+        "file": "data/raw_data/vietnam/fx_ptax_2026-12-10.json",
+        "bytes": 218,
+        "sha256": "c511b367356b2ce1860b027309ff03d467cd82ecc4d4b6486db93c19014cae71",
+        "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-10-2026%27&$format=json",
+        "observation_date": "2026-12-10",
+        "visibility": "local"
+      },
+      {
+        "file": "data/raw_data/vietnam/fx_ptax_2026-12-11.json",
+        "bytes": 124,
+        "sha256": "b79433e8764c62bad8114ac37423ca9b0f4821b710cc377cde8c8084a352b857",
+        "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-11-2026%27&$format=json",
+        "observation_date": "2026-12-11",
+        "visibility": "local"
+      }
+    ],
+    "reference": {
+      "year": 2026,
+      "vnd_per_usd": "25689",
+      "brl_per_usd": "5.73410",
+      "vnd_per_brl": "4480.040459705969550583352226155804747040",
+      "brl_per_vnd": "0.0002232122698431235159017478298104246953949",
+      "role": "reference",
+      "rate_type": "deployment_daily_cross",
+      "reference_date": "2026-12-11",
+      "vnd_observation_date": "2026-12-11",
+      "brl_observation_date": "2026-12-10"
+    },
+    "historical_annual_years": [
+      2016,
+      2017,
+      2018,
+      2024
+    ]
+  }
+}

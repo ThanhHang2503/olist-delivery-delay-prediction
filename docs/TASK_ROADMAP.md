@@ -1,6 +1,6 @@
 # TASK ROADMAP
 
-Dự án được chia thành 20 TASK, thuộc 7 giai đoạn.
+Dự án gồm các TASK 00–20 thuộc 7 giai đoạn. TASK 19 được chia thành các bước riêng theo DEC-072.
 
 Từ TASK 02 đến TASK 17, nghiệm thu, dọn dẹp và kiểm thử sau mỗi TASK để đóng `CLOSED_LOCAL` theo DEC-030–DEC-032. Chỉ commit và push tổng hợp sau khi TASK 17 được nghiệm thu. TASK 00–01 đã CLOSED. TASK 18–19 có quy trình đồng bộ riêng khi triển khai.
 
@@ -206,19 +206,31 @@ Lưu ý: Mặc dù TASK 12–13 được trình bày sau TASK 11 theo nhóm nộ
 
 **TASK 18 — Hoàn thiện báo cáo và sản phẩm nộp**
 
-- Chờ sinh viên cung cấp mẫu báo cáo của giảng viên, sau đó hoàn thiện DOCX/PDF.
+**PROVISIONALLY_COMPLETED.** Bản TASK 18 đã ghi nhận 70 trang. Bản cập nhật 67 trang sau rà soát TASK 19.8 đang chờ sinh viên nghiệm thu. [Báo cáo TASK 18](task_reports/task_18/TASK_18_REPORT.md) · [Manifest bản hiện hành](task_reports/task_18/manifest.json)
 - Tổng hợp kết quả nghiên cứu.
 - Chuẩn hóa mã nguồn, dữ liệu và tài liệu.
 - Hoàn thiện tài liệu tham khảo APA 7th.
 - Hoàn thiện AI Use Log và Contribution Log.
 - Chuẩn bị đầy đủ sản phẩm nộp.
 
-**TASK 19 — Slide, Demo và vấn đáp**
+**TASK 19 — Bổ sung dữ liệu và chế độ minh họa Việt Nam**
+
+- TASK 19.1 — **APPROVED**, phương án đã chốt theo DEC-072.
+- TASK 19.2 — **CLOSED_LOCAL**, đã nghiệm thu VN-DATA-01–06. [Báo cáo TASK 19.2](task_reports/task_19/TASK_19_2_REPORT.md)
+- TASK 19.3 — **CLOSED_LOCAL**, đã nghiệm thu 1.122 tuyến liên tỉnh có hướng từ OSRM và tỷ giá FX-01 tháng 12/2026 theo DEC-073. [Báo cáo TASK 19.3](task_reports/task_19/TASK_19_3_REPORT.md)
+- TASK 19.4 — **CLOSED_LOCAL**, đã nghiệm thu lớp chuyển đổi đầu vào và suy luận Việt Nam dùng mô hình đã khóa. [Báo cáo TASK 19.4](task_reports/task_19/TASK_19_4_REPORT.md)
+- TASK 19.5 — **CLOSED_LOCAL**, đã nghiệm thu EXP11–EXP15 theo thiết kế đã khóa và xác minh tái lập. [Báo cáo TASK 19.5](task_reports/task_19/TASK_19_5_REPORT.md)
+- TASK 19.6 — **CLOSED_LOCAL**, đã nghiệm thu tích hợp dự báo một đơn Việt Nam vào Trang 3 và kiểm thử trên Edge local. [Báo cáo TASK 19.6](task_reports/task_19/TASK_19_6_REPORT.md)
+- TASK 19.7 — **CLOSED_LOCAL**, đã nghiệm thu kiểm thử runtime độc lập và Edge offline. Kiểm tra tắt daemon toàn máy chưa thực hiện vì còn container dự án khác. [Báo cáo TASK 19.7](task_reports/task_19/TASK_19_7_REPORT.md)
+- TASK 19.8 — **READY_FOR_REVIEW**. Đã cập nhật bản Word và PDF 67 trang, xác minh EXP11–EXP15 và ghi nhận phương án kiểm thử offline đã được chấp thuận. [Hồ sơ nghiệm thu](task_reports/task_19/TASK_19_8_REPORT.md)
+
+**TASK 20 — Slide, video demo và chuẩn bị phản biện**
 
 - Chuẩn bị nội dung thuyết trình 10–15 phút.
 - Chuẩn bị slide PowerPoint (PPTX).
 - Chuẩn bị kịch bản demo Streamlit.
-- Chuẩn bị video demo bắt buộc của dự án theo DEC-029. Chốt thời lượng, kịch bản chi tiết và phương pháp quay tại TASK 19.
+- Chuẩn bị video demo bắt buộc theo DEC-029, chuyển sang TASK 20 theo DEC-072.
+- TASK 20.2 — **APPROVED**. Đã duyệt video demo 4 phút với giọng Nam Minh. [Phụ đề và hồ sơ nghiệm thu](task_reports/task_20/demo/TASK_20_2_REPORT.md)
 - Xây dựng bộ câu hỏi và câu trả lời phục vụ vấn đáp cá nhân.
 
 Chuyển TASK sau khi TASK hiện tại đã được nghiệm thu và đóng theo [MASTER CONTEXT](MASTER_CONTEXT.md#17-nghiệm-thu-và-đóng-task).

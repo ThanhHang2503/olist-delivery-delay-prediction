@@ -1,0 +1,16 @@
+{
+  "runs": {
+    "EXP11": 8,
+    "EXP12": 40,
+    "EXP13": 67
+  },
+  "total_runs": 115,
+  "unique_inputs": 99,
+  "unique_inputs_by_exp": {
+    "EXP11": 8,
+    "EXP12": 40,
+    "EXP13": 59
+  },
+  "directed_routes": 1122,
+  "unordered_route_pairs": 561
+}

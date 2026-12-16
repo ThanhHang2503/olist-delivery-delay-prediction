@@ -1,0 +1,11 @@
+check,status,count_or_size,finding
+VN-DATA-01,PASS,34,"34 mã và tên theo QĐ 19, đủ điểm OSM duy nhất trong miền Việt Nam."
+VN-DATA-01,PASS_WITH_LIMITATION,31,"GeoNames đối chiếu trong 5 km cho 31 địa danh. 31/52/79 kiểm bằng căn cứ hành chính và node OSM. Điểm khu vực, không phải cổng trụ sở."
+VN-DATA-02,PASS,4,"PA.NUS.FCRF đủ năm, lưu số nguồn và cả hai chiều, kiểm tra tỷ giá nghịch đảo."
+VN-DATA-03,PASS,334910473,"Kích thước chính xác. MD5 Geofabrik, SHA-256 và timestamp replication xác minh."
+OSRM,DEFERRED_TO_19_3,,"Docker CLI 28.3.3 có sẵn nhưng daemon chưa phản hồi, chưa kiểm graph."
+VN-DATA-04,PASS_WITH_LIMITATION,42,"30 dòng biểu phí, 6 SLA, 6 điều kiện. Giữ ngày trống GHN, không gán tuyến tỉnh hoặc giá trị phụ phí chưa biết."
+VN-DATA-05,PASS,14,"Hai quốc gia, năm 2023, đúng bảy chỉ tiêu và hạng nhóm tại phụ lục World Bank."
+VN-DATA-06,PASS,7,"Đúng 64.429 Effective Train, đếm thiếu và phân vị nhất quán, không parse Test."
+LOCKS,PASS,8,"Năm hash hồ sơ nghiên cứu và ba hash mô hình, preprocessing và ngưỡng của LR-B trước tuning khớp."
+VISIBILITY,PASS,18,Tệp dữ liệu thu thập và chuẩn hóa bị Git ignore. Không có dữ liệu cấp đơn công khai.

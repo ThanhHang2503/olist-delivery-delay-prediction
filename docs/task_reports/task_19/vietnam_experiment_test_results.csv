@@ -1,0 +1,10 @@
+experiment,check,status,evidence
+EXP11,membership_and_fixed_threshold,PASS,8 đơn; cờ đúng theo ngưỡng và đóng góp tái tạo điểm
+EXP12,only_freight_conversion_varies,PASS,40 lượt; sáu biến giữ nguyên; FX 2026 khớp EXP11
+EXP13,factor_controls_and_plausibility,PASS,67 lượt; giữ biến đối chứng; kiểm tra tổ hợp kiện và tuyến–phí
+EXP14,run_and_unique_denominators,PASS,115 lượt và 99 vector duy nhất
+EXP15,route_membership_and_raw_numbers,PASS,1.122 tuyến khớp nguồn OSRM; 561 cặp hai chiều
+ALL,score_export_matches_batch_and_log_odds,PASS,115 điểm khớp suy luận theo lô và log-odds
+ALL,local_artifacts_and_research_locks,PASS,"SHA-256 nguồn, predictor, khóa nghiên cứu và thiết kế đều khớp"
+ALL,figure_integrity,PASS,6 hình PNG hợp lệ đi cùng các bảng kết quả
+ALL,byte_for_byte_replay,PASS,24 tệp trùng byte qua hai lần chạy

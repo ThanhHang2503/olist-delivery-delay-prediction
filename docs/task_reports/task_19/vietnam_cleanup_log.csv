@@ -1,0 +1,6 @@
+"file","action","files","bytes","evidence"
+".qa19_7-runtime/","DELETED","52","3734331","Isolated runtime copy, temporary startup diagnostic and screenshot contact sheet. Validated workspace parent before removal."
+"docs/task_reports/task_19/vietnam_final_screenshots/05_viet_nam_lien_tinh.png","DEDUPLICATED","1","144658","Kept Task 19.6 image with identical SHA-256: 00638ce72eb63e740a6dc00362fb7a6077dcc439232e72565e3c2293d3e9c082."
+"data/processed/vietnam/","PRESERVED","","0","Locked data, routing graph and failed-build evidence retained."
+"results/ and docs/task_reports/","PRESERVED","","0","Research outcomes, approved screenshots, manifests, logs and main report retained."
+"Repository excluding runtimes","NO_SAFE_CACHE_CANDIDATES","0","0","No matching .pyc, .tmp, .bak, or Thumbs.db outside the QA scratch and installed environments."

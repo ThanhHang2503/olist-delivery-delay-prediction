@@ -55,7 +55,8 @@ def _schema(columns):
         raise InputError(f"Schema không hợp lệ ({' · '.join(parts)}). Hãy đối chiếu CSV mẫu.")
 
 
-def _value(value, name, row):
+def validate_feature_value(value, name, row=1):
+    """Validate one value with the same rules used by batch and single-order inference."""
     field = FIELDS[name]
     location = f"Dòng dữ liệu {row}, cột {name}"
     if not is_scalar(value):
@@ -88,7 +89,7 @@ def validate_orders(raw):
         raise InputError("Cần ít nhất một đơn hàng để dự báo.")
     normalized = {}
     for name in CANDIDATES:
-        values = [_value(value, name, row) for row, value in enumerate(raw[name], start=1)]
+        values = [validate_feature_value(value, name, row) for row, value in enumerate(raw[name], start=1)]
         dtype = "Int64" if FIELDS[name].integer else "float64"
         normalized[name] = pd.array(values, dtype=dtype)
     return pd.DataFrame(normalized)

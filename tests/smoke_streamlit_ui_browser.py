@@ -89,6 +89,14 @@ class Browser:
         }})()"""
         self.click(eventually(lambda: self.evaluate(expr), f"Missing control: {label}"))
 
+    def choose_market(self, name):
+        self.click_text(name, '.st-key-prediction_market label')
+        expected = json.dumps(name)
+        eventually(lambda: self.evaluate(f"""(() => {{
+          const selected = document.querySelector('.st-key-prediction_market label:has(input:checked) strong');
+          return selected?.textContent.trim() === {expected};
+        }})()"""), f"Market did not switch to {name}")
+
     def click(self, point):
         self.send("Input.dispatchMouseEvent", type="mouseMoved", **point)
         self.send("Input.dispatchMouseEvent", type="mousePressed", button="left", clickCount=1, **point)
@@ -188,14 +196,14 @@ def verify(browser, download_dir, analysis_only=False, overview_only=False):
         browser.wait_text("Trên tập kiểm thử, AP là 0,03876")
         return
 
-    def wait_insight(scope, bars=0):
+    def wait_insight(scope):
         eventually(lambda: browser.evaluate(f"""(() => {{
           const panel = document.querySelector('.olist-insight[data-scope="{scope}"]');
-          return !!panel && panel.querySelectorAll('.olist-insight-kpi').length === ({bars} ? 0 : 3) &&
-            panel.querySelectorAll('.olist-insight-rate').length === {bars} &&
-            (!{bars} || panel.querySelector('.olist-insight-rate:last-child b').innerText === '13,73%') &&
-            ['Phát hiện', 'Diễn giải', 'Đề xuất giải pháp'].every(text => panel.innerText.includes(text));
-        }})()"""), f"Expected the complete {scope} insight")
+          return !!panel && panel.querySelectorAll('.olist-insight-copy p').length === 2 &&
+            !panel.querySelector('.olist-insight-rate, .olist-insight-kpi') &&
+            [...panel.querySelectorAll('.olist-insight-copy strong')].map(el => el.innerText).join('|') ===
+              'Nhận xét|Đề xuất giải pháp';
+        }})()"""), f"Expected the two-part {scope} insight")
 
     def wait_dimmed():
         eventually(lambda: browser.evaluate("""(() => {
@@ -205,18 +213,8 @@ def verify(browser, download_dir, analysis_only=False, overview_only=False):
                  bars.some(b => b.getAttribute('opacity') === '1');
         })()"""), "Selection did not dim other bars")
 
-    def choose_topic(label):
-        browser.evaluate("document.querySelector('[data-testid=stSelectbox] input').focus()")
-        browser.send("Input.dispatchKeyEvent", type="keyDown", key="ArrowDown", code="ArrowDown", windowsVirtualKeyCode=40)
-        browser.send("Input.dispatchKeyEvent", type="keyUp", key="ArrowDown", code="ArrowDown", windowsVirtualKeyCode=40)
-        browser.click_text(label, "[role=option]")
-        eventually(lambda: browser.evaluate(f"""
-          [...document.querySelectorAll('h3')].some(el => el.innerText.trim() === {json.dumps(label)})
-        """), f"Chart title did not switch to {label}")
-        wait_insight("overview")
-
     browser.click_text("Phân tích", "a")
-    wait_insight("overview", bars=3)
+    wait_insight("overview")
     browser.wait_text("trung bình dự báo 13,73%")
     eventually(lambda: browser.evaluate("""document.querySelector('[data-testid=stVegaLiteChart] svg')
       ?.textContent.includes('Trên 450 đến 800')"""), "Expected the rounded distance axis")
@@ -227,12 +225,11 @@ def verify(browser, download_dir, analysis_only=False, overview_only=False):
     assert browser.evaluate("document.querySelector('.st-key-olist_active a')?.innerText.includes('Phân tích')")
     browser.capture("03_phan_tich_du_lieu")
     browser.click(browser.chart_mark())
-    wait_insight("selection", bars=3)
-    browser.wait_text("Các nhóm còn lại")
+    wait_insight("selection")
     wait_dimmed()
     browser.capture("04_phan_tich_nhom")
     browser.click_text("Bỏ chọn")
-    wait_insight("overview", bars=3)
+    wait_insight("overview")
     def checkbox_counts():
         return browser.evaluate("""(() => {
           const boxes = [...document.querySelectorAll('input[type=checkbox]')];
@@ -264,67 +261,17 @@ def verify(browser, download_dir, analysis_only=False, overview_only=False):
     assert sum(int(row["Số đơn được cảnh báo"]) for row in groups) == 1722
     assert sum(int(row["Số đơn"]) for row in groups) == 12541
     browser.click(browser.chart_mark())
-    wait_insight("selection", bars=4)
+    wait_insight("selection")
     wait_dimmed()
-    browser.wait_text("Cùng nhóm khoảng cách, khác nhóm phí vận chuyển")
-    browser.wait_text("Cùng nhóm phí vận chuyển, khác nhóm khoảng cách")
     browser.send("Input.dispatchMouseEvent", type="mouseMoved", x=50, y=200)
     browser.capture("04c_phan_tich_ket_hop_da_chon")
     browser.click_text("Bỏ chọn")
-    wait_insight("overview", bars=3)
+    wait_insight("overview")
     browser.click_text("Phí vận chuyển", "label")
     eventually(lambda: checkbox_counts() == [7, 1, 0], "Expected all checkboxes available again")
-    browser.click_text("Phân tích mô hình chính")
-    browser.wait_text("524/620 đơn trễ")
-    wait_insight("overview")
-    browser.wait_text("Tập kiểm thử · Ma trận nhầm lẫn")
-    eventually(lambda: browser.evaluate("""(() => {
-      const chart = document.querySelector('[data-testid=stVegaLiteChart] svg');
-      return !!chart && ['TN','FP','FN','TP','11.665','2.186','524','96'].every(value =>
-        [...chart.querySelectorAll('.mark-text.role-mark text')].some(mark => mark.textContent === value));
-    })()"""), "Expected all four archived confusion cells")
-    browser.capture("05_phan_tich_mo_hinh")
-    for code in ("TN", "FP", "FN", "TP"):
-        point = browser.evaluate(f"""(() => {{
-          const chart = document.querySelector('[data-testid=stVegaLiteChart]');
-          const text = [...chart.querySelectorAll('.mark-text.role-mark text')].find(mark => mark.textContent === '{code}');
-          const rect = text.getBoundingClientRect();
-          return {{x:rect.x + rect.width / 2,y:rect.y + rect.height / 2}};
-        }})()""")
-        browser.click(point)
-        wait_insight("selection")
-        browser.wait_text(f"đơn thuộc ô {code}")
-        wait_dimmed()
-    browser.click_text("Bỏ chọn")
-    wait_insight("overview")
-    choose_topic("Hiệu suất theo thời gian")
-    browser.wait_text("-26,87 điểm %")
-    eventually(lambda: browser.evaluate("document.querySelector('[data-testid=stVegaLiteChart] svg')?.textContent.includes('Tháng 8/2018')"),
-               "The month label was not localized.")
-    browser.capture("05b_hieu_suat_theo_thang")
-    for topic, metric, points, shot in (
-        ("Hiệu suất theo thời gian", "So với kỳ đối chiếu", True, None),
-        ("Tầm quan trọng của đặc trưng", "AP trước hoán vị", False, "05c_tam_quan_trong"),
-        ("Loại bỏ nhóm đặc trưng", "AP xác thực", False, "05d_ablation"),
-        ("Thay đổi đầu vào", "Tỷ lệ ghép được", False, "05e_what_if"),
-        ("Độ nhạy theo ngưỡng phân loại", "Đơn trễ bỏ sót", True, "05f_do_nhay_nguong"),
-    ):
-        if topic != "Hiệu suất theo thời gian":
-            choose_topic(topic)
-            browser.wait_text("Tập xác thực đủ điều kiện")
-        browser.wait_text(metric)
-        if shot:
-            browser.capture(shot)
-        if points:
-            eventually(lambda: browser.evaluate("""document.querySelectorAll(
-              '[data-testid=stVegaLiteChart] .mark-line.role-mark path').length >= 2"""),
-                       "Expected two archived metric series")
-        browser.click(browser.chart_mark(points=points))
-        wait_insight("selection")
-        wait_dimmed()
-        browser.click_text("Bỏ chọn")
-        wait_insight("overview")
-        print(f"Verified analysis topic: {topic}", flush=True)
+    assert not browser.visible("Phân tích mô hình chính")
+    assert not browser.visible("Ma trận nhầm lẫn")
+    assert browser.evaluate("!document.querySelector('.st-key-analysis_controls [data-testid=stSegmentedControl]')")
     if analysis_only:
         return
 
@@ -333,6 +280,7 @@ def verify(browser, download_dir, analysis_only=False, overview_only=False):
 
 
 def verify_prediction(browser, download_dir):
+    browser.choose_market("Brazil")
     browser.wait_text("Thông tin đơn hàng")
     eventually(lambda: browser.evaluate("""[...document.querySelectorAll('.st-key-olist_active a')]
       .some(link => link.innerText.includes('Dự báo'))"""), "Prediction sidebar state did not update")
@@ -411,7 +359,7 @@ def _browser_download(browser, label, path):
     return path.read_bytes()
 
 
-def _browser_upload(browser, payload, filename, *, error=None):
+def _browser_upload(browser, payload, filename, *, error=None, ready="Dòng cần giải thích"):
     sample = payload.decode("utf-8")
     eventually(lambda: browser.evaluate("""Boolean(document.querySelector('input[type=file]'))"""),
                "CSV uploader was not mounted")
@@ -428,17 +376,18 @@ def _browser_upload(browser, payload, filename, *, error=None):
       return label.includes({json.dumps(filename)}) ||
         (label.includes({json.dumps(filename[:7])}) && label.includes({json.dumps(filename[-10:])}));
     }})()"""), f"The uploader did not show {filename}")
-    eventually(lambda: not browser.visible("Dòng cần giải thích"), "Replacing the upload left old predictions visible")
+    eventually(lambda: not browser.visible(ready), "Replacing the upload left old predictions visible")
     browser.click_text("Dự báo CSV")
     if error:
         browser.wait_text(error)
         assert not browser.visible("Xuất CSV")
     else:
         browser.wait_text("Xuất CSV")
-        browser.wait_text("Dòng cần giải thích")
+        browser.wait_text(ready)
 
 
 def verify_batch(browser, download_dir):
+    browser.choose_market("Brazil")
     browser.wait_text("Dự báo nguy cơ")
     browser.click_text("Nhiều đơn hàng")
     browser.wait_text("Tệp đầu vào")
@@ -481,6 +430,7 @@ def verify_batch(browser, download_dir):
     url = browser.evaluate("location.href")
     browser.send("Page.navigate", url=url)
     browser.wait_text("Dự báo nguy cơ")
+    browser.choose_market("Brazil")
     browser.click_text("Nhiều đơn hàng")
     browser.wait_text("Tệp đầu vào")
     _browser_upload(browser, en, en_name)

@@ -1,0 +1,202 @@
+{
+  "task": "TASK 19.4",
+  "date": "2026-12-11",
+  "status": "CLOSED_LOCAL",
+  "preceding_task": {
+    "task": "TASK 19.3",
+    "status": "CLOSED_LOCAL",
+    "approval": "Student instruction TASK 19.4",
+    "verification_reused": true
+  },
+  "decisions": [
+    "DEC-071",
+    "DEC-072",
+    "DEC-073"
+  ],
+  "reference_manifests": [
+    {
+      "file": "docs/task_reports/task_19/data_sources_manifest.json",
+      "bytes": 12892,
+      "sha256": "d82616ec8c523bb5940cbb82a67458a3afea8bc21c368ed8201778a3af13442d"
+    },
+    {
+      "file": "docs/task_reports/task_19/routing_manifest.json",
+      "bytes": 25539,
+      "sha256": "882e1f3ba9ef096d496703a993ede896d52b1b6aeed1bb54e278991024793cdc"
+    }
+  ],
+  "verified_inputs": [
+    {
+      "file": "data/processed/vietnam/vietnam_provinces.csv",
+      "bytes": 16119,
+      "sha256": "a5a2956ec10684647653a36f7f527dbf04ed08f11fbbf416fc71329544c3d9f6"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_route_matrix.csv",
+      "bytes": 124320,
+      "sha256": "140d099dbf3f09b9fc965d14fb678909c68d951d5150c9c90bff02704069dbe1"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_carrier_reference.csv",
+      "bytes": 12235,
+      "sha256": "5eb724ccabf729851b1a56582c7cdc696a1fbad4fb5f312dc98730b961077c40"
+    },
+    {
+      "file": "data/processed/vietnam/exchange_rate.json",
+      "bytes": 3126,
+      "sha256": "409469ddcc52ec3c915842868a7df0b0b542db8cfe636a8a00d07a3b0c9ae8ba"
+    },
+    {
+      "file": "data/processed/vietnam/exchange_rate_history.csv",
+      "bytes": 953,
+      "sha256": "1512951ea397fffa038af657801d3cc7ca27c59b4200505418443ce99fbb8842"
+    },
+    {
+      "file": "data/processed/vietnam/training_feature_ranges.csv",
+      "bytes": 1240,
+      "sha256": "3f15c215d453fc0753efefa25e26defbbb0ba46d2f77c0e0472d0ff44ece96bb"
+    }
+  ],
+  "reference_counts": {
+    "provinces": 34,
+    "directed_routes": 1122,
+    "carrier_rows": 42,
+    "effective_train": 64429
+  },
+  "fx": {
+    "default_vnd_per_brl": "4480.040459705969550583352226155804747040",
+    "method": "Decimal at 40 significant digits, then model float",
+    "historical_years": [
+      2016,
+      2017,
+      2018,
+      2024,
+      2026
+    ],
+    "override_scope": "per call",
+    "online_access": false
+  },
+  "model": {
+    "candidate": "LR-B-before",
+    "threshold": 0.07923154557075505,
+    "features": [
+      "purchase_hour",
+      "is_weekend_order",
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "artifacts": {
+      "model": {
+        "bytes": 630,
+        "file": "models/before_tuning/LR-B/model.joblib",
+        "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+        "visibility": "local"
+      },
+      "preprocessing": {
+        "bytes": 1406,
+        "file": "models/before_tuning/LR-B/preprocessing.joblib",
+        "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+        "visibility": "local"
+      },
+      "threshold": {
+        "bytes": 671,
+        "file": "models/before_tuning/LR-B/threshold.json",
+        "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+        "visibility": "aggregate"
+      }
+    }
+  },
+  "research_locks": {
+    "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+    "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+    "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+    "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+    "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+  },
+  "primary_report_baseline_observation": [
+    {
+      "file_pattern": "docs/task_reports/task_18/submission/*_BaoCao.docx",
+      "expected_sha256": "3c90de1e979d2ce46dff9041e05b6895a4773b53b1c92e83eb2c5e4a3c3c0b80",
+      "observed_sha256": "e151d9c2a5bfbe7837b8cbf0692d32978b582344b37f1680aa02002d137cf48e",
+      "observed_bytes": 3244477,
+      "state": "HASH_MISMATCH"
+    },
+    {
+      "file_pattern": "docs/task_reports/task_18/submission/*_BaoCao.pdf",
+      "expected_sha256": "01294a9a6fe654369342adc9cacee0ff0c12d7c697d5f705de7df9ab1c7186ac",
+      "observed_sha256": null,
+      "observed_bytes": null,
+      "state": "MISSING"
+    }
+  ],
+  "primary_report_modified_by_task_19_4": false,
+  "test_results": {
+    "total": 50,
+    "PASS": 50,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "vietnam": 16,
+    "brazil_regression": 34,
+    "network_and_process_launch_blocked_for_vietnam_offline_test": true,
+    "docker_daemon_reachable_by_test_account": false,
+    "docker_stopped_globally": false,
+    "docker_note": "Two containers of another project were running on Docker Desktop."
+  },
+  "git": {
+    "head": "52bd71aa21290f62fb74a88f65ceab616412e001",
+    "index_empty": true
+  },
+  "artifacts": [
+    {
+      "file": "src/streamlit_core/vietnam_reference.py",
+      "bytes": 13923,
+      "sha256": "2e20ed890f65ef3d1360a9af8429e03d73675ce2297b3820a14264fac451ecd0"
+    },
+    {
+      "file": "src/streamlit_core/vietnam_input.py",
+      "bytes": 10462,
+      "sha256": "395d849adb2c91a250901ad3811a3ed70a6fdf51cd00961ccce97cd198fc1893"
+    },
+    {
+      "file": "src/streamlit_core/inputs.py",
+      "bytes": 4935,
+      "sha256": "5177698323635cebd6cf259b631dd4d31208f95ec6a8617d3e3904000d37a07e"
+    },
+    {
+      "file": "tests/test_vietnam_core.py",
+      "bytes": 14747,
+      "sha256": "c404d4a22a3856110a77508293a5403e9973b40e927895c023dbf63ba532af60"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_core_test_results.csv",
+      "bytes": 5827,
+      "sha256": "ad13e283474f025a5365cf936be61cfb32cb5be03c5cfbb908429e2fc8fdcd9f"
+    },
+    {
+      "file": "docs/task_reports/task_19/TASK_19_4_REPORT.md",
+      "bytes": 9767,
+      "sha256": "56ab939d2b8c5365f7d82d2f1b19c9ab1ab130696f84f118fd2cf3ed7bf1feab"
+    }
+  ],
+  "scope": {
+    "test_reopened": false,
+    "experiments_EXP11_to_EXP15_run": false,
+    "streamlit_ui_modified": false,
+    "ready_for_future_experiments": true,
+    "task19_5_started": false
+  },
+  "closure": {
+    "status": "CLOSED_LOCAL",
+    "approval": "Student instruction TASK 19.5",
+    "previous_manifest_sha256": "93c58b41cd984f685ceb9a5cbd1a2cc2a68064d69acc1d3114146a101fec6c41",
+    "previous_report_sha256": "c5b90919266ad5580c23a139dfea5924a5359f413a1c3f69965fbc97d71d009a",
+    "test_evidence_reused": 50,
+    "deferred": {
+      "TASK 19.7": "Shutdown verification if conditions allow",
+      "TASK 19.8": "DOCX hash discrepancy and missing PDF"
+    }
+  }
+}

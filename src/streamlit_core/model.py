@@ -88,6 +88,9 @@ class Predictor:
     def predict_csv(self, payload):
         return Prediction(self._scores(validate_orders(parse_csv(payload))))
 
+    def predict_rows(self, orders):
+        return Prediction(self._scores(validate_orders(pd.DataFrame(orders, dtype=object))))
+
 
 def load_predictor(root):
     root = Path(root).resolve()

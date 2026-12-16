@@ -1,0 +1,365 @@
+{
+  "task": "TASK 18",
+  "date": "2026-12-11",
+  "status": "PROVISIONALLY_COMPLETED",
+  "report_pages": 67,
+  "chapters": 9,
+  "tables": 22,
+  "figures": 26,
+  "lecturer_required_components": 12,
+  "research_locks": {
+    "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+    "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+    "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+    "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+    "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+  },
+  "selection": "LOCKED",
+  "test": "EVALUATED_LOCKED",
+  "dec066": "CLOSED",
+  "google_docs": {
+    "status": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW",
+    "target_readable": true,
+    "target_unchanged": true,
+    "reason": "Fresh direct confirmation is required before sending the complete report to the requested external document."
+  },
+  "artifacts": [
+    {
+      "path": "submission/CHECKLIST_NGHIEM_THU.md",
+      "bytes": 2681,
+      "sha256": "2fce61c8a15d52022fab18f6bcbfda9781af4d0c5918f7ea024f31023d5028b9",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/*_BaoCao.docx",
+      "bytes": 4947293,
+      "sha256": "0ce2fbd60c077115f8fd969ed2d034193f76982a29eae5cd0738ed50324b9b62",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/*_BaoCao.pdf",
+      "bytes": 4101546,
+      "sha256": "a5526166a56d725f3e23b6b12f017b5b3e3065a1fd1bae10521376841a71d345",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/ai_use_log.md",
+      "bytes": 17988,
+      "sha256": "9a5ba434be3af7ee965f0680114517c04604e53ee48da5ba8c56a34bdc3a7e2e",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_1_1.csv",
+      "bytes": 645,
+      "sha256": "714951e94eccb1189ebc98fb5d296de3f7540b9447fa076f385363df526dff9e",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_2_1.csv",
+      "bytes": 248,
+      "sha256": "d90a636678cc6a304af5dc8fed8808e7793caa36567a7d5fb1a2f2a70809ed4e",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_2_2.csv",
+      "bytes": 384,
+      "sha256": "c93fd837d85d4e2d6b08d1482e4370d047dd3278ab5cff9390fdf27e2287400a",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_3_1.csv",
+      "bytes": 132,
+      "sha256": "3e240fa9c4b804e1c82f15b5cec1284ba514af5e46987a4a081e1f49c20f750f",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_4_1.csv",
+      "bytes": 231,
+      "sha256": "b5ad6426f4580b2c2351a210e37e059f71eed9fccd6f6f04be1a0971573692bd",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_4_2.csv",
+      "bytes": 302,
+      "sha256": "280da0bf90c130a253cf28b2517fd767922a06e82f1d0ae873ab626eb956998b",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_5_1.csv",
+      "bytes": 213,
+      "sha256": "b6f258ca4948d80893989ad6e90719643c8be71fedbbb3f54ac1a7d2e83a89f0",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_5_2.csv",
+      "bytes": 176,
+      "sha256": "c16707842d2801c0dae1599026e4fa4d41516b63d64ca14ef95debdd713416cb",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_6_1.csv",
+      "bytes": 374,
+      "sha256": "462b28f83086c97f7c2752525cbcef50bff3343ff92dd59d27135043fe09ee6b",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_6_2.csv",
+      "bytes": 490,
+      "sha256": "34a979e3dff3f939b315208a695ca204e61a62221d7f986f9dab67fb34808a90",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_6_3.csv",
+      "bytes": 601,
+      "sha256": "2f673d2cfce99e601a771f667582c201e3b7ca29e7a4ca39085b209b5e5ff21f",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_6_4.csv",
+      "bytes": 422,
+      "sha256": "102bc1a816ef750333e12dcecf25e3ca6ab48be9a4dada694c2ff0d874dd5cf0",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_7_1.csv",
+      "bytes": 263,
+      "sha256": "d6bea9c8c8f6d845c5d1787c2c67efd3aa871771de0965d68b3d5b9be2a21215",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_7_2.csv",
+      "bytes": 294,
+      "sha256": "556ca2934e2410508ebaf2c2eb44019af06c4fee276cac690505f8d126ebdffd",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_7_3.csv",
+      "bytes": 206,
+      "sha256": "3021de7fa9865c64e2ccf9df79990c0531bda94f0c6bdd99a76b5300d3fa231f",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_7_4.csv",
+      "bytes": 408,
+      "sha256": "857d89652713bbd8c756b731e243ebb67875f163d1a7a7b4856831a37067b09e",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_9_1.csv",
+      "bytes": 865,
+      "sha256": "4a0aa43faa9405d26428939d3d8107a1287f0a9e93c43908bfc1fb1bccef8086",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_A_1.csv",
+      "bytes": 651,
+      "sha256": "5ed4a4942822f0203006d511a750d427b8acd1c28c83a18cd82e9080ee00439b",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_A_2.csv",
+      "bytes": 444,
+      "sha256": "7cbb8372513fa544ee71208375af28c4edf1c7f7da22bf01191e9265f6df36e7",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_A_3.csv",
+      "bytes": 1073,
+      "sha256": "a6ef915cf8b3e0a2b7ec5f776b74efd9a64304861e351bcd8bd3b586277c4fe4",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Bang_A_4.csv",
+      "bytes": 379,
+      "sha256": "553bd1878e6a7fcd16861bc9971e512387efedb1ce40ae204a68f60aaffc51f9",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/contribution_log.md",
+      "bytes": 20970,
+      "sha256": "1b26da9c001db98221647335afff086b4e39db4ec7831ff8970484f99a7fee50",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/data_card.md",
+      "bytes": 11451,
+      "sha256": "edcff8c4929d9663b39f0e0e74b85ae1ac7b07a0165980b614a9a1e844c2d689",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/data_dictionary.md",
+      "bytes": 12890,
+      "sha256": "19a7de0a37a391c9ceb9a10f5c46d91d7dbcc8a7a44bf08591a507d809db8b30",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_3_1.png",
+      "bytes": 371441,
+      "sha256": "2f4814c0eca357da9348fa529bf2d91bdee784ad1a3915bf7ff164637b396ed8",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_3_2.png",
+      "bytes": 198266,
+      "sha256": "c3c3d8109f6a70accfe6a85e34112c3cc91556377d28c1a452de06badb6263ec",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_3_3.png",
+      "bytes": 292797,
+      "sha256": "198dc58febea726605f4d0b21db5a5a37cd66494e7fe4b234fa35d8d246f92b7",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_3_4.png",
+      "bytes": 234806,
+      "sha256": "60e3b6e0daa39d341e7648d903fbc0b3e91ab86cb65aa452cac868c066f5e5dd",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_6_1.png",
+      "bytes": 47532,
+      "sha256": "41b177f61d4901eb7052ee58424c455100fd18713eb65e834e86fe4e04481605",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_6_2.png",
+      "bytes": 113050,
+      "sha256": "7312275c8f30555b58defd308d4eed022579e46b6ad502edbea22d6fa58a294d",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_6_3.png",
+      "bytes": 189368,
+      "sha256": "d7ecb6e90040716f34e877693d5e3d61e9cb3d603f0e41f13e33d236455ceda8",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_1.png",
+      "bytes": 82418,
+      "sha256": "ca64eae8161c3fe77b9ef7ea6c65b2f04758dcb8cbe8e2a060a2f4ddc507996f",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_2.png",
+      "bytes": 90151,
+      "sha256": "8b703debdfd59316dec4616a006e44f36a670dc417e877906abd8be1d4f7ca97",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_3.png",
+      "bytes": 117493,
+      "sha256": "7efc1580512777a07aec2f403aba05bc122d14359a45253ead704d7634761939",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_4.png",
+      "bytes": 59061,
+      "sha256": "57f564b95f16bb0aa87e0988770665663c989e6b0adb0cd24eb302ba24b81569",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_5.png",
+      "bytes": 51737,
+      "sha256": "2dfc88f1b28586e6dfb8c25ad748e1377144f9663131f5cd1bd0d73136a3e0b4",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_7_6.png",
+      "bytes": 68026,
+      "sha256": "f952fbe8a432e8e97090a20b01554b174a40cbcbe7ee41ef4bff780171da3530",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_8_1.png",
+      "bytes": 230164,
+      "sha256": "b1b62a48e72bd4c7bb6d4ab2e33b7113ff02e78004bb6245be3480ffbb495181",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_8_2.png",
+      "bytes": 138817,
+      "sha256": "24e1c4f052b9d0a8bdf40ac47c4d260690db3330133b8be3dddfd772063cb372",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_8_3.png",
+      "bytes": 137846,
+      "sha256": "46bd650ce0f16067bcce9dbd7c2c98ab092f2b1281b88bda3d50ee547b94870a",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Hinh_8_4.png",
+      "bytes": 140461,
+      "sha256": "d6b41f98e54a4f44e5304e843543589d2f0e89d45cee11970f7a7d82bebd15ff",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/Khong_gian_tim_kiem_chi_tiet.csv",
+      "bytes": 3095,
+      "sha256": "f2341179d67579a39ea74e9ac067ed8cb24c5299333a3455abe9a2f5346d4bf7",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/resources/kiem_tra_bo_cuc.json",
+      "bytes": 11541,
+      "sha256": "6d536dcd8e3021327a9add00e8641dcfe4d86cfd2ab75f52bde0f2f0b9a4a01a",
+      "visibility": "local"
+    },
+    {
+      "path": "submission/truy_xuat_nguon_so_lieu.csv",
+      "bytes": 16442,
+      "sha256": "34caeb90a7b6bb06676309b05cfe4764c600c0708acf12885edd628b5540df6f",
+      "visibility": "local"
+    },
+    {
+      "file": "docs/task_reports/task_18/TASK_18_REPORT.md",
+      "bytes": 2944,
+      "sha256": "47e5485302e32f60308dd956ab740fa17c55ace9b132c1092e8a27d5df13430c"
+    },
+    {
+      "file": "docs/ai_use_log.md",
+      "bytes": 17988,
+      "sha256": "9a5ba434be3af7ee965f0680114517c04604e53ee48da5ba8c56a34bdc3a7e2e"
+    },
+    {
+      "file": "docs/contribution_log.md",
+      "bytes": 20970,
+      "sha256": "1b26da9c001db98221647335afff086b4e39db4ec7831ff8970484f99a7fee50"
+    }
+  ],
+  "report_revision_history": [
+    {
+      "revision": "TASK 18 recorded delivery",
+      "pages": 70,
+      "artifacts": [
+        {
+          "path": "submission/*_BaoCao.docx",
+          "bytes": 2434768,
+          "sha256": "3c90de1e979d2ce46dff9041e05b6895a4773b53b1c92e83eb2c5e4a3c3c0b80",
+          "visibility": "local"
+        },
+        {
+          "path": "submission/*_BaoCao.pdf",
+          "bytes": 2857597,
+          "sha256": "01294a9a6fe654369342adc9cacee0ff0c12d7c697d5f705de7df9ab1c7186ac",
+          "visibility": "local"
+        }
+      ]
+    },
+    {
+      "revision": "DOCX received by TASK 19.8",
+      "pages_from_local_render": 59,
+      "backup": {
+        "path": "docs/task_reports/task_18/submission/.backup_task_19_8/pre-task-19-8.docx",
+        "bytes": 3244477,
+        "sha256": "e151d9c2a5bfbe7837b8cbf0692d32978b582344b37f1680aa02002d137cf48e",
+        "visibility": "local"
+      },
+      "pdf_at_intake": "absent",
+      "cause_of_docx_difference": "not attributable from available evidence"
+    }
+  ],
+  "report_revision": "TASK 19.8",
+  "revision_qa": "../task_19/vietnam_report_manifest.json"
+}

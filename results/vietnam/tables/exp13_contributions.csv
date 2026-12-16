@@ -1,0 +1,470 @@
+experiment,case_id,input_id,feature,log_odds_contribution,direction,display_value,imputed,delta_log_odds_vs_base
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,seller_customer_distance_km,-0.20061365184058236,Giảm điểm rủi ro,10.0,False,-0.0978642826362249
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-10,2a776603c146ad5997ad9ef1849af581f0b5e8381e90972999647bc59d80dc93,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,seller_customer_distance_km,-0.18711513009765476,Giảm điểm rủi ro,50.0,False,-0.08436576089329731
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-50,4b98a6746c652abeb9c336286143459eb78eed608dd726ff855020c2ea0933a0,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,seller_customer_distance_km,-0.1702419779189953,Giảm điểm rủi ro,100.0,False,-0.06749260871463786
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-100,acee5bfe24ef641d4ee9204740d6e15f87780cd29a23e2ead99d34b5ead41196,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,seller_customer_distance_km,-0.001510456132400677,Giảm điểm rủi ro,600.0,False,0.10123891307195677
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-600,0222ed44bf28082e3f10148c07c247fb29b3d6319325652df36c184c0efbc024,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,seller_customer_distance_km,0.20096737001151285,Tăng điểm rủi ro,1200.0,False,0.3037167392158703
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_km-1200,7638cb1c2d65b80dec69e9ec1cc953904360187fef971e970abffa1ba6e85ec6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,freight_value,-0.05884774843684564,Giảm điểm rủi ro,15500,False,-0.02096109784436661
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-15500,06847cb668d93a997aec56a8520f44526ff017a88f7c3961bff908f5ed7dd393,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,freight_value,-0.054939747143828134,Giảm điểm rủi ro,21000,False,-0.017053096551349102
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-21000,64c921a3c9f30de244fad98076d35f099eba8561c1601eb30c1c2501ae8eb0ae,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,freight_value,-0.04854483593707222,Giảm điểm rủi ro,30000,False,-0.010658185344593188
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-30000,17e956f049e9d00f13bb53ce8b9651c189c10d07f278270ad8b5ff8470074d5e,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-45000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,freight_value,-0.027228465247885837,Giảm điểm rủi ro,60000,False,0.010658185344593195
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-60000,7602530db9090d0722fd1810fc75b1411042f625f387c023da09f42d08b87e5e,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,freight_value,-0.013017551455094919,Giảm điểm rủi ro,80000,False,0.024869099137384113
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-80000,c9978c55798c8d807a9b06e8177ef30a93a0e07db775d12b31927107809c167b,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,freight_value,0.0011933623376960021,Tăng điểm rủi ro,100000,False,0.03908001293017503
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,freight_vnd-100000,14b8f7f3eda7f20dc9c5060a84037306806aaf0303b75d74b09e77a6d84a8bb9,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,order_weight_g,-0.024808828122139942,Giảm điểm rủi ro,100.0,False,-0.009507724004854263
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-100,22a00697f3c8765fbdf41698e4db68fab067e00ab26d4b54f55218bf75db830f,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,order_weight_g,-0.02058317300887138,Giảm điểm rủi ro,500.0,False,-0.0052820688915857
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-500,e7d3b038b9fdb9b8d053150a596071a71b199cf17f5f8e31ca54af046f29f04b,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-1000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,order_weight_g,0.005827171449057128,Tăng điểm rủi ro,3000.0,False,0.021128275566342808
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-3000,c4749a024338fac86a6aec90f24cc19ca32e5dd98ca9253a5ed198151cbf0b81,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,order_weight_g,0.026955447015399935,Tăng điểm rủi ro,5000.0,False,0.042256551132685616
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-5000,a8ccc03e117ee018a97eaa9fc4c9faa6e3e70389aa107805a670df42e6f1a5e1,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,order_weight_g,0.07977613593125696,Tăng điểm rủi ro,10000.0,False,0.09507724004854264
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_weight_g-10000,4d128a98027c09fbd04bf8f621ab21953ec133befaba5641252720bfc81569d3,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,order_volume_cm3,0.001037865676531449,Tăng điểm rủi ro,500.0,False,0.00026615894408355835
+EXP13,order_volume_cm3-500,1644af321763721ccdb28c8dd8f3c5b0607109b6eea41fbc38800f729b263a6d,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,order_volume_cm3,0.0010082924605221645,Tăng điểm rủi ro,1000.0,False,0.00023658572807427392
+EXP13,order_volume_cm3-1000,2618b5d61dbb25fc262b6fdec7a7736b7ef1b058036b8f17997e34f90617b28a,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,order_volume_cm3-5000,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,order_volume_cm3,0.0004759745723550481,Tăng điểm rủi ro,10000.0,False,-0.00029573216009284246
+EXP13,order_volume_cm3-10000,fcabaa2ac41a29b602367d247012ba0bab0ea8d3994794e91109a215fadbb1b8,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,order_volume_cm3,-0.0018898827083876917,Giảm điểm rủi ro,50000.0,False,-0.0026615894408355822
+EXP13,order_volume_cm3-50000,7859cfef9a6c66675508ba144b02c6893ce076a9d8560c72828ac34e020d2ddc,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,order_volume_cm3,-0.004847204309316117,Giảm điểm rủi ro,100000.0,False,-0.005618911041764008
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,order_volume_cm3-100000,095c9cbb6b7321292943c5eb4d14f6fa1eb063c66766233bcf349d5ae2e61af4,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,item_count,0.024089939207611943,Tăng điểm rủi ro,1,False,0.16883397076114753
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,item_count-1,4b35ac81bcb5f13b72887cf1e2b3c14537183ed2c15ae54079ff57b660bee68b,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,item_count-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,item_count,-0.3135780023146831,Giảm điểm rủi ro,3,False,-0.16883397076114748
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,item_count-3,9b5d47fd1f1c590261747a20bbec6b94e34866d699d615fee1dc7477dbe9d940,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,item_count,-0.4824119730758306,Giảm điểm rủi ro,4,False,-0.337667941522295
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,item_count-4,81b8241a7cae94a122ad1d83019d02d447a239c93988c78c136c3634e1a44cf4,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,item_count,-0.6512459438369781,Giảm điểm rủi ro,5,False,-0.5065019122834424
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,item_count-5,00cf32f2ba007522948850d13b4592a6fc68a821409dc2bc46bcff8e3564980d,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,purchase_hour,-0.07696945281936786,Giảm điểm rủi ro,0,False,-0.07290766605246343
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-0,2dc80f3978b3489a091a231ec2f56e0d9fb113699eac05a1fec727d47b93d3b1,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,purchase_hour,-0.07176176238704904,Giảm điểm rủi ro,1,False,-0.06769997562014461
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-1,5a3901680533334c3b4274f159f4f33746ccb22c8d52e80a25e81d010d1c8a49,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,purchase_hour,-0.06655407195473022,Giảm điểm rủi ro,2,False,-0.0624922851878258
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-2,d814fbb7fd94248889777989cada3d6ee3708cfe91e5bd48a47490cddfce2f0f,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,purchase_hour,-0.061346381522411404,Giảm điểm rủi ro,3,False,-0.057284594755506985
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-3,257494c65450dc190d6216899cdf2325903cbd4a32e3544720dca31255ff7dc9,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,purchase_hour,-0.056138691090092584,Giảm điểm rủi ro,4,False,-0.052076904323188164
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-4,7cbffdbf486ddbfc517a8d80eb4f0dbcce2b8944d98e6c78c5c901b5917a337c,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,purchase_hour,-0.05093100065777377,Giảm điểm rủi ro,5,False,-0.04686921389086935
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-5,80ddc371e56ba68763727415fea261c8fd1e2ece69d34342df2c3be1a7695f03,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,purchase_hour,-0.04572331022545495,Giảm điểm rủi ro,6,False,-0.04166152345855053
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-6,c9304ce49507c40b3261202ec37e845d3e74ded0892cfefba0905a357672c797,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,purchase_hour,-0.040515619793136136,Giảm điểm rủi ro,7,False,-0.036453833026231716
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-7,0fd4d44eed6446b56257f47ea565440a547c65514dab25c6945e758bf8aaaf59,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,purchase_hour,-0.035307929360817315,Giảm điểm rủi ro,8,False,-0.031246142593912896
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-8,0f0fc30829873b09afd4ab5a59335a8133c593c6995da43cda842bf272367191,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,purchase_hour,-0.0301002389284985,Giảm điểm rủi ro,9,False,-0.026038452161594082
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-9,ee1d907b5c7351e73455d1688dac5de6a70acb2860bb4d96284cfa28ea01c989,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,purchase_hour,-0.024892548496179685,Giảm điểm rủi ro,10,False,-0.02083076172927526
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-10,7af0515cdf0c66290a96e3f13f3c17bd4e6aeecaa09a6611863207a78f2d7a01,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,purchase_hour,-0.01968485806386087,Giảm điểm rủi ro,11,False,-0.01562307129695645
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-11,82c1b5c6d0c888390987dfdd8aa4dbc47571ed9b9d3d9a33ef29514e95b41424,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,purchase_hour,-0.014477167631542054,Giảm điểm rủi ro,12,False,-0.010415380864637632
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-12,117a68e760b9ba8219c29b261122a5bd86184ea0cffa6f6d6c79b7d559e45b7a,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,purchase_hour,-0.009269477199223237,Giảm điểm rủi ro,13,False,-0.005207690432318815
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-13,22122708678394cf621aa662e0d250afcf21f47b130283c70423cdbd57b81400,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-14,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,purchase_hour,0.0011459036654143946,Tăng điểm rủi ro,15,False,0.005207690432318816
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-15,28e54c4fd3a5ea730e4ce3326fa21efd1dec5a9216f913a6ca3522a84cd6920d,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,purchase_hour,0.00635359409773321,Tăng điểm rủi ro,16,False,0.01041538086463763
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-16,ad096c93a4a1f140531edfc881e842fec29443a3f775808b5ea3aab40034e580,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,purchase_hour,0.011561284530052026,Tăng điểm rủi ro,17,False,0.015623071296956448
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-17,2dbb7f5bf4f6a4a99350865cedac1e5bb17175eeb513c8d638fa3ea1691f4c74,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,purchase_hour,0.01676897496237084,Tăng điểm rủi ro,18,False,0.02083076172927526
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-18,43f958f4e1e1c3c05a73925c011bf96d22b77632c53dea0b893514f8049aeb42,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,purchase_hour,0.02197666539468966,Tăng điểm rủi ro,19,False,0.026038452161594082
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-19,c1b9a6dbddd812cb794e7cc31dcb6f786e1d4e8990d64c6deafd704e70ca1f92,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,purchase_hour,0.027184355827008476,Tăng điểm rủi ro,20,False,0.031246142593912896
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-20,2941b26b3daadb0bdda8cd4de9abbad8bc1f52e3cbbe6f6942114faea4f264f6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,purchase_hour,0.03239204625932729,Tăng điểm rủi ro,21,False,0.03645383302623171
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-21,6896f27a5be836524723295b6a13effb8aed3deebd8c92af94944974b1299d72,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,purchase_hour,0.03759973669164611,Tăng điểm rủi ro,22,False,0.04166152345855053
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-22,71439fd7d468ad5c3dddac2262e45b29fb0a12d6042417756cdc0a2783475f8d,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,purchase_hour,0.042807427123964924,Tăng điểm rủi ro,23,False,0.04686921389086934
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,purchase_hour-23,5b9e5e378c354f2a8171e0b71cda514c5eb6f7b5073d59d501f8de21f113f2af,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,is_weekend_order-0,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,is_weekend_order,-0.10174777969789159,Giảm điểm rủi ro,1,False,-0.10174777969789159
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,is_weekend_order-1,4e8cc85db9ed0b890570db173baac3a8a9c40d4e321cf4af808c7bb4ddea90c4,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,seller_customer_distance_km,-0.20061365184058236,Giảm điểm rủi ro,10.0,False,-0.0978642826362249
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,freight_value,-0.054939747143828134,Giảm điểm rủi ro,21000,False,-0.017053096551349102
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-10,9f4ffa3f72ae9b4bee21335b72c11b5342373dd99bf9b1afc0813bb3888bd28a,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,seller_customer_distance_km,-0.18711513009765476,Giảm điểm rủi ro,50.0,False,-0.08436576089329731
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,freight_value,-0.04925538162671177,Giảm điểm rủi ro,29000,False,-0.011368731034232735
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-50,e76ecd70ba5b1575deefc0478b9238652ddbec2ca0c041469e3837a2be969f48,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,seller_customer_distance_km,-0.1702419779189953,Giảm điểm rủi ro,100.0,False,-0.06749260871463786
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,freight_value,-0.04499210748887449,Giảm điểm rủi ro,35000,False,-0.007105456896395461
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-100,ad2bfd34dcb3b76cabd6bae55b0a55a12b0957276f0ee74bf98cee6756715985,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-300,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,freight_value,-0.027228465247885837,Giảm điểm rủi ro,60000,False,0.010658185344593195
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,seller_customer_distance_km,-0.001510456132400677,Giảm điểm rủi ro,600.0,False,0.10123891307195677
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-600,9e626b0ea4b28ff3b66b2f55bdfe3ab06af1d207aa3dd4745a2c3541ca3c288f,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,seller_customer_distance_km,0.20096737001151285,Tăng điểm rủi ro,1200.0,False,0.3037167392158703
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,freight_value,-0.013017551455094919,Giảm điểm rủi ro,80000,False,0.024869099137384113
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,distance_freight-1200,a256e517dc4d9f5a9eca89c9ff315d6a6b6852e2476c48e24ce7c6e619dd5fc2,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,item_count,0.024089939207611943,Tăng điểm rủi ro,1,False,0.16883397076114753
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,order_weight_g,-0.02058317300887138,Giảm điểm rủi ro,500.0,False,-0.0052820688915857
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,order_volume_cm3,0.0009195728124943119,Tăng điểm rủi ro,2500.0,False,0.00014786608004642128
+EXP13,parcel-1,f5dc0e5644ed1409334f85aa2265f2a33889c2fa633805789088d6956bcc8855,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,item_count,-0.1447440315535356,Giảm điểm rủi ro,2,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_weight_g,-0.015301104117285679,Giảm điểm rủi ro,1000.0,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,order_volume_cm3,0.0007717067324478906,Tăng điểm rủi ro,5000.0,False,0.0
+EXP13,parcel-2,eb60cfc02763cf080499a190de54247800f91960075ed0b455b284793d73b9d6,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,item_count,-0.3135780023146831,Giảm điểm rủi ro,3,False,-0.16883397076114748
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,order_weight_g,-0.010019035225699977,Giảm điểm rủi ro,1500.0,False,0.005282068891585702
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,order_volume_cm3,0.0006238406524014693,Tăng điểm rủi ro,7500.0,False,-0.00014786608004642128
+EXP13,parcel-3,7fb6a48a845e6edae49438005795477d8aef8ed28cb1d56fe89eee1e062260b8,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,item_count,-0.4824119730758306,Giảm điểm rủi ro,4,False,-0.337667941522295
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,order_weight_g,-0.004736966334114276,Giảm điểm rủi ro,2000.0,False,0.010564137783171404
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,order_volume_cm3,0.0004759745723550481,Tăng điểm rủi ro,10000.0,False,-0.00029573216009284246
+EXP13,parcel-4,813d471100da0ab80fa87945f67310234ba2c177eec7113681bf0076a2fa6f03,is_weekend_order,-0.0,Không đổi,0,False,0.0
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,item_count,-0.6512459438369781,Giảm điểm rủi ro,5,False,-0.5065019122834424
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,seller_customer_distance_km,-0.10274936920435745,Giảm điểm rủi ro,300.0,False,0.0
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,freight_value,-0.03788665059247903,Giảm điểm rủi ro,45000,False,0.0
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,purchase_hour,-0.004061786766904421,Giảm điểm rủi ro,14,False,0.0
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,order_weight_g,0.0005451025574714268,Tăng điểm rủi ro,2500.0,False,0.015846206674757106
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,order_volume_cm3,0.00032810849230862683,Tăng điểm rủi ro,12500.0,False,-0.00044359824013926374
+EXP13,parcel-5,003a2118cc4ef4a655587217a8c8af81a05937b829850df616e6ed9085c5111a,is_weekend_order,-0.0,Không đổi,0,False,0.0

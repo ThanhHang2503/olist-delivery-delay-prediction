@@ -1,0 +1,317 @@
+{
+  "task": "TASK 19.7",
+  "date": "2026-12-11",
+  "status": "CLOSED_LOCAL",
+  "previous": {
+    "task": "TASK 19.6",
+    "status": "CLOSED_LOCAL",
+    "tests_reused": 47,
+    "manifest": {
+      "file": "docs/task_reports/task_19/vietnam_ui_manifest.json",
+      "bytes": 7253,
+      "sha256": "5eb8c0d9511e10095bd7f404d0f92c7d5eab86951a4ae20ae0867a42ba07e346"
+    }
+  },
+  "decisions_unchanged": [
+    "DEC-071",
+    "DEC-072",
+    "DEC-073"
+  ],
+  "qa_counts": {
+    "PASS": 17,
+    "FAIL": 0,
+    "BLOCKED": 1
+  },
+  "offline": {
+    "browser": "Microsoft Edge desktop on loopback",
+    "distinct_requested_urls": 171,
+    "public_requests": 0,
+    "docker_api_access_from_test_session": false,
+    "docker_daemon_shutdown": "BLOCKED_SHARED_CONTAINERS",
+    "shared_containers_stopped": 0
+  },
+  "portability": {
+    "python": "3.12.10",
+    "bits": 64,
+    "isolated_task17_venv_reused": true,
+    "pip_check": "PASS",
+    "verified_pinned_packages": {
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "joblib": "1.5.2",
+      "kiwisolver": "1.5.1",
+      "lightgbm": "4.6.0",
+      "matplotlib": "3.10.8",
+      "numpy": "2.2.6",
+      "packaging": "26.4",
+      "pandas": "2.3.3",
+      "pillow": "13.0.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.16.3",
+      "threadpoolctl": "3.6.0",
+      "tzdata": "2026.6",
+      "altair": "6.4.0",
+      "anyio": "4.16.0",
+      "attrs": "26.1.0",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "click": "8.5.1",
+      "h11": "0.16.0",
+      "idna": "3.21",
+      "itsdangerous": "2.2.0",
+      "Jinja2": "3.1.6",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "MarkupSafe": "3.0.4",
+      "narwhals": "2.31.0",
+      "protobuf": "7.37.0",
+      "pyarrow": "26.0.1",
+      "pydeck": "0.9.3",
+      "python-multipart": "0.0.34",
+      "referencing": "0.37.0",
+      "requests": "2.34.2",
+      "rpds-py": "2026.9.1",
+      "starlette": "1.10.0",
+      "streamlit": "1.68.0",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0",
+      "uvicorn": "0.56.0",
+      "watchdog": "7.1.1",
+      "websockets": "17.4"
+    },
+    "runtime_files": 48,
+    "local_runtime_files": 9,
+    "different_workspace_path": true,
+    "different_physical_host_tested": false
+  },
+  "performance": {
+    "rows": 28,
+    "alternating_predictions": 60,
+    "browser_market_round_trips": 3,
+    "matched_brazil_batch_rows": 20,
+    "largest_brazil_score_delta": 0,
+    "streamlit_working_set_after_browser_mib": 243.65234375,
+    "streamlit_peak_working_set_mib": 247.0859375
+  },
+  "release_inventory": {
+    "PUBLIC_CANDIDATE": 3143,
+    "LOCAL_ONLY": 243,
+    "PUBLIC_WITH_ATTRIBUTION": 54
+  },
+  "cleanup": {
+    "files_removed": 53,
+    "bytes_removed": 3878989,
+    "historical_evidence_preserved": true
+  },
+  "research_locks": {
+    "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+    "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+    "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+    "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+    "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+  },
+  "model": {
+    "candidate": "LR-B-before",
+    "threshold": 0.07923154557075505,
+    "features": [
+      "purchase_hour",
+      "is_weekend_order",
+      "seller_customer_distance_km",
+      "freight_value",
+      "item_count",
+      "order_weight_g",
+      "order_volume_cm3"
+    ],
+    "artifacts": {
+      "model": {
+        "bytes": 630,
+        "file": "models/before_tuning/LR-B/model.joblib",
+        "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+        "visibility": "local"
+      },
+      "preprocessing": {
+        "bytes": 1406,
+        "file": "models/before_tuning/LR-B/preprocessing.joblib",
+        "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+        "visibility": "local"
+      },
+      "threshold": {
+        "bytes": 671,
+        "file": "models/before_tuning/LR-B/threshold.json",
+        "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+        "visibility": "aggregate"
+      }
+    }
+  },
+  "prior_experiment_manifest": {
+    "file": "docs/task_reports/task_19/vietnam_experiment_manifest.json",
+    "bytes": 12059,
+    "sha256": "96f177e8dd4724b399943e8b99e136621c8d4155522612df427e0ee4128adb44"
+  },
+  "artifacts": [
+    {
+      "file": "docs/task_reports/task_19/TASK_19_7_REPORT.md",
+      "bytes": 9903,
+      "sha256": "26e188ff3c55f05d5782ccf80c1a497d37ae62ab3f99a7214109ba85a3aeefc3"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_qa_test_results.csv",
+      "bytes": 2865,
+      "sha256": "2351b6b344f2e556d038191dbcd557a5d662cf23ca9f87c6864f4004818f3c6f"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_performance_results.csv",
+      "bytes": 2842,
+      "sha256": "5b99ff7abe3a4db1a7619c9ed86c577cfc4f86ca320253ba6b5ce7834f03a109"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_release_inventory.csv",
+      "bytes": 691889,
+      "sha256": "0c2121b6af7ea448810e038ed50cf345728f385c18c7247628f5ed640632d130"
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_cleanup_log.csv",
+      "bytes": 852,
+      "sha256": "ebc922cf1e73b8fb1cecffb53a7e78feaaa097483e4d144fba3ae15cf03859c2"
+    },
+    {
+      "file": "README.md",
+      "bytes": 16701,
+      "sha256": "66d8e41b01cd6126607c812ed18da2d91f3a960d5e93b0c83eae78b7f3786b5e"
+    },
+    {
+      "file": "docs/vietnam_runtime.md",
+      "bytes": 6393,
+      "sha256": "e2a8385a3c262ab10934dee89f3abde2580cf7540d71a540befc6ee594e9ac16"
+    },
+    {
+      "file": "streamlit_ui.py",
+      "bytes": 41083,
+      "sha256": "1d1a395c0ef0ed16c94bbb7fee84fea9255f7babc986ef8e12c29d6be0ea996e"
+    },
+    {
+      "file": "assets/olist_favicon.svg",
+      "bytes": 353,
+      "sha256": "79b110e48050cb33d80e8a0e6f6c908bb69dd05ee76f871bda5d8656e4986b68"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 2057,
+      "sha256": "c14c56287fd66ea6a8e1bc721c2809938a05e7cd7c7bcd7022611ba0cc235cdb"
+    },
+    {
+      "file": "tests/verify_vietnam_release.py",
+      "bytes": 17013,
+      "sha256": "0c7f91bf23e86ee2d3dc4f3a8e7b5cf8409a6edef70d0b1ad5533e45c95187f1"
+    },
+    {
+      "file": "tests/smoke_vietnam_final_qa.py",
+      "bytes": 8970,
+      "sha256": "0e76abdd0c1567b93ce9e457b113c8e8be374a02816e2270fcbbc145b6150990"
+    },
+    {
+      "file": "tests/audit_vietnam_release.py",
+      "bytes": 7924,
+      "sha256": "c16b23d784ed2f28212810626720fec2eff8f03486663d83ab1d1d61572b278c"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/01_tong_quan.png",
+      "bytes": 219701,
+      "sha256": "32a3a4eab2bb285e63c527ea2b47ee2722bd55a3ee5808ba24198e548b1dfc93",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/02_phan_tich.png",
+      "bytes": 139218,
+      "sha256": "5affcce0d339b7d74702293e655b0c5992552b1d6719f7278292cebd709a377d",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/03_brazil_mot_don.png",
+      "bytes": 156596,
+      "sha256": "2beaa5b06b17679cfb71f53d5e9047715053066fbe51709310783a0e39704001",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/04_brazil_hang_loat.png",
+      "bytes": 116035,
+      "sha256": "f5c7e7b47923236ff67f04b96c35ad80800260cd3d24ae52409e900fdc6128f9",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/06_viet_nam_ngoai_mien.png",
+      "bytes": 125578,
+      "sha256": "554b2637fdb777c45754078f94c1fe113e13721e73127655d2255de8cf55c143",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_final_screenshots/07_viet_nam_tham_chieu.png",
+      "bytes": 172206,
+      "sha256": "bac8cbd0e49587b05d2af79d6e53d5279800e3d1070a9ff638cef3553ed603ab",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": false
+    },
+    {
+      "file": "docs/task_reports/task_19/vietnam_ui_screenshots/vn_01_du_bao_lien_tinh.png",
+      "bytes": 144658,
+      "sha256": "00638ce72eb63e740a6dc00362fb7a6077dcc439232e72565e3c2293d3e9c082",
+      "pixels": [
+        1440,
+        1140
+      ],
+      "reused_identical": true
+    }
+  ],
+  "scope": {
+    "test_accessed": false,
+    "experiments_rerun": false,
+    "model_retrained": false,
+    "main_report_changed": false,
+    "task18_status": "PROVISIONALLY_COMPLETED",
+    "task19_8_started": false,
+    "deferred_main_report": "Existing DOCX hash discrepancy and missing submission PDF"
+  },
+  "git": {
+    "head": "52bd71aa21290f62fb74a88f65ceab616412e001",
+    "index_empty": true
+  },
+  "closure": {
+    "approval": "Student acceptance in chat",
+    "previous_manifest_sha256": "d4242d451622ccbdcfbb6ca75c3ca2083d1ad29654acdebc5255a20660879272",
+    "previous_report_sha256": "c0e23113c3e09151837ef502aae81a38d550380462e27ae1cd4c4e4aa1f28168",
+    "tests_reused": {
+      "PASS": 17,
+      "FAIL": 0,
+      "BLOCKED": 1
+    }
+  }
+}

@@ -20,10 +20,10 @@ from src.streamlit_core.ui_data import (
     GROUPS, POOL, TABLES, TOPICS, calendar_inputs, choose_groups, model_comparison,
     read_manifest, read_table, sample_training_order, selected_row, timestamp_for_sample, topic_data,
 )
-from src.streamlit_core.ui_insights import group_insight, model_insight, points
+from src.streamlit_core.ui_insights import group_insight, prediction_rate
 from src.streamlit_core.ui_explanation import fitted_medians, order_explanation
 from src.streamlit_core.ui_locale import (
-    CSV_LABELS, OUTPUT_LABELS, group_label, normalize_csv, number, parse_calendar, percent, prediction_export,
+    CSV_LABELS, OUTPUT_LABELS, PREDICTION_LABELS, decimal_input, group_label, normalize_csv, number, parse_calendar, percent, prediction_export,
     prediction_presentation, user_error,
 )
 
@@ -100,8 +100,8 @@ class StreamlitUITests(unittest.TestCase):
         names, rows = choose_groups(table, (HOUR, WEEKEND))
         row = rows.loc[rows["n"].lt(30)].iloc[0]
         result = group_insight(rows, names, [row["group_key"]])
-        self.assertIn("Nhóm dưới 30 đơn", result.caution)
-        self.assertIn(f"{number(row.flagged)}/{number(row.n)} đơn được cảnh báo", result.finding)
+        self.assertIn("có ít đơn nên chênh lệch chỉ dùng để tham khảo", result.observation)
+        self.assertIn("lịch lấy hàng", result.action)
         self.assertIsNone(selected_row(rows, [-1]))
 
     def test_every_topic_uses_the_archived_aggregate(self):
@@ -121,62 +121,84 @@ class StreamlitUITests(unittest.TestCase):
                 if key == "months":
                     self.assertIn("Tháng 8/2018", table["group_x"].tolist())
 
-    def test_group_insights_use_weighted_rate_and_match_peer_slices(self):
+    def test_group_insights_use_weighted_rates_and_follow_selection(self):
         table = read_table(ROOT, self.manifest, GROUPS)
         for fields in [*((name,) for name in CANDIDATES), *combinations(CANDIDATES, 2)]:
             with self.subTest(fields=fields):
                 names, rows = choose_groups(table, fields)
+                self.assertEqual(prediction_rate(rows), 1722 / 12541)
                 overview = group_insight(rows, names)
-                self.assertEqual(overview.comparison[-1], ("Trung bình toàn tập", 1722 / 12541, 12541))
-                self.assertFalse(overview.kpis)
                 eligible = rows.loc[rows.n.ge(30)]
                 excess = eligible.flagged - eligible.n * (1722 / 12541)
                 self.assertEqual(overview.focus, str(eligible.loc[excess.idxmax(), "group_key"]))
-                row = rows.loc[rows.n.idxmax()]
-                selected = group_insight(rows, names, [row.group_key])
-                self.assertFalse(selected.kpis)
-                self.assertEqual(selected.comparison[0], ("Nhóm được chọn", row.flagged / row.n, row.n))
-                self.assertEqual(selected.comparison[-1], overview.comparison[-1])
-                self.assertEqual(len(selected.comparison), 3 if len(fields) == 1 else 4)
-                self.assertIn(points(row.flagged / row.n - 1722 / 12541), selected.finding)
-                self.assertNotEqual(overview.finding, selected.finding)
-                peers = rows.loc[rows.group_key.ne(row.group_key)]
-                slices = [peers] if len(fields) == 1 else [peers.loc[peers[key].eq(row[key])] for key in ["group_x", "group_y"]]
-                for (_, predicted_rate, measured_n), subset in zip(selected.comparison[1:-1], slices, strict=True):
-                    expected_n = subset.n.sum()
-                    self.assertEqual(measured_n, expected_n)
-                    self.assertEqual(predicted_rate, subset.flagged.sum() / expected_n if expected_n else None)
+                other = eligible.loc[eligible.group_key.astype(str).ne(overview.focus)]
+                if not other.empty:
+                    selected = group_insight(rows, names, [other.iloc[0].group_key])
+                    self.assertNotEqual(overview.observation, selected.observation)
+                self.assertNotIn("%", overview.observation)
                 for small in rows.loc[rows.n.lt(30)].itertuples():
-                    self.assertIn("dưới 30 đơn", group_insight(rows, names, [small.group_key]).caution)
-        names, rows = choose_groups(table, (CANDIDATES[2],))
-        self.assertEqual(rows.imputed.sum(), 125)
-        imputed = rows.loc[rows.imputed.gt(0)].iloc[0]
-        self.assertIn("125 đơn trong nhóm có giá trị được điền", group_insight(rows, names, [imputed.group_key]).caution)
-        names, rows = choose_groups(table, (HOUR, WEEKEND))
-        lone = rows.iloc[[0]]
-        selection = group_insight(lone, names, [lone.iloc[0].group_key])
-        self.assertEqual([reference[1:] for reference in selection.comparison[1:3]], [(None, 0), (None, 0)])
+                    self.assertIn("có ít đơn", group_insight(rows, names, [small.group_key]).observation)
 
-    def test_model_insights_cover_all_topics_and_selections(self):
-        actions = set()
-        for key in TOPICS:
-            with self.subTest(topic=key):
-                source = read_table(ROOT, self.manifest, TABLES[key])
-                chart, _, _ = topic_data(ROOT, self.manifest, key, source=source)
-                overall = model_insight(key, source, chart)
-                actions.add(overall.action)
-                self.assertIn(overall.focus, set(chart.group_key))
-                selected = [model_insight(key, source, chart, [group]) for group in chart.group_key]
-                self.assertGreater(len({item.finding for item in selected}), 1)
-                for insight in [overall, *selected]:
-                    self.assertTrue(insight.finding and insight.interpretation and insight.action)
-                    self.assertEqual(len(insight.kpis), 3)
-                if key == "months":
-                    self.assertIn("Tháng 8/2018", overall.finding)
-                    self.assertIn("-26,87 điểm %", overall.interpretation)
-                if key == "errors":
-                    self.assertIn("524/620", overall.interpretation)
-        self.assertEqual(len(actions), len(TOPICS))
+    def test_distance_and_freight_conclusion_is_concrete_and_avoids_false_certainty(self):
+        table = read_table(ROOT, self.manifest, GROUPS)
+        fields, rows = choose_groups(table, (DISTANCE, FREIGHT))
+        overview = group_insight(rows, fields)
+        self.assertIn("quãng đường trên 800 km", overview.observation)
+        self.assertIn("phí vận chuyển trên 24 BRL", overview.observation)
+        self.assertIn("tỷ lệ dự báo giao trễ cao hơn mức trung bình chung", overview.observation)
+        self.assertIn("chặng hiện tại", overview.action)
+        self.assertIn("gói vận chuyển", overview.action)
+        no_flags = rows.assign(flagged=0)
+        self.assertIn("tương đương", group_insight(no_flags, fields).observation)
+
+    def test_selected_group_compares_both_factors_and_the_overall_rate(self):
+        table = read_table(ROOT, self.manifest, GROUPS)
+        fields, rows = choose_groups(table, (DISTANCE, FREIGHT))
+        key = rows.loc[rows.group_x.eq("(200, 450]") & rows.group_y.eq("(24, inf)"), "group_key"].iloc[0]
+        selected = group_insight(rows, fields, [key])
+        self.assertIn("trên 200 đến 450 km và có phí vận chuyển trên 24 BRL", selected.observation)
+        self.assertIn("thấp hơn mức trung bình chung", selected.observation)
+        self.assertIn("cùng nhóm khoảng cách, tỷ lệ của nhóm này cao hơn mức của các đơn có phí vận chuyển thấp hơn",
+                      selected.observation)
+        self.assertIn("cùng nhóm phí vận chuyển, tỷ lệ của nhóm này cao hơn mức của các đơn đi quãng đường ngắn hơn "
+                      "và thấp hơn mức của các đơn đi quãng đường dài hơn", selected.observation)
+        self.assertIn("gói vận chuyển", selected.action)
+        self.assertNotIn("%", selected.observation)
+
+    def test_conclusion_accepts_three_group_dimensions(self):
+        rows = pd.DataFrame([
+            {"group_key": "long", "group_x": "(800, inf)", "group_y": "(24, inf)",
+             "group_z": "Cuối tuần", "n": 100, "flagged": 70, "imputed": 0},
+            {"group_key": "short", "group_x": "≤ 200", "group_y": "(24, inf)",
+             "group_z": "Cuối tuần", "n": 70, "flagged": 7, "imputed": 0},
+            {"group_key": "weekday", "group_x": "(800, inf)", "group_y": "(24, inf)",
+             "group_z": "Ngày thường", "n": 60, "flagged": 30, "imputed": 0},
+        ])
+        fields = (DISTANCE, FREIGHT, WEEKEND)
+        overview = group_insight(rows, fields)
+        self.assertIn("đặt vào cuối tuần", overview.observation)
+        self.assertIn("cùng nhóm phí vận chuyển và cuối tuần", overview.observation)
+        self.assertIn("đi quãng đường ngắn hơn", overview.observation)
+        self.assertIn("lịch lấy hàng", overview.action)
+        selected = group_insight(rows, fields, ["short"])
+        self.assertIn("quãng đường đến 200 km", selected.observation)
+        self.assertIn("thấp hơn", selected.observation)
+
+    def test_analysis_page_only_shows_feature_groups(self):
+        app = AppTest.from_string("from streamlit_ui import analysis\nanalysis()", default_timeout=12).run()
+        self.assertFalse(app.exception)
+        self.assertEqual(len(app.checkbox), 7)
+        self.assertFalse(app.get("segmented_control"))
+        self.assertFalse(app.selectbox)
+        self.assertFalse(any("Phân tích mô hình chính" in header.value for header in app.subheader))
+        self.assertEqual(len(app.get("vega_lite_chart")), 1)
+        app.checkbox(key=f"ui_analysis_{FREIGHT}").check().run()
+        self.assertFalse(app.exception)
+        self.assertEqual(len(app.get("vega_lite_chart")), 1)
+        self.assertIn("Khoảng cách × Phí vận chuyển", [header.value for header in app.subheader])
+        conclusion = "".join(item.proto.body for item in app.get("html"))
+        self.assertIn("Nhận xét", conclusion)
+        self.assertIn("Đề xuất giải pháp", conclusion)
 
     def test_overview_uses_five_models_per_set_and_preserves_main_model_role(self):
         a = model_comparison(ROOT, self.manifest, "A").set_index("model_id")
@@ -287,6 +309,42 @@ class StreamlitUITests(unittest.TestCase):
         self.assertNotIn("seller_customer_distance_km", translated)
         with self.assertRaisesRegex(InputError, "Tên cột bị trùng.*Đơn cuối tuần"):
             normalize_csv("Đơn cuối tuần;Đơn cuối tuần".encode("utf-8-sig"))
+
+    def test_brazil_demo_orders_cycle_and_clear_with_locked_predictions(self):
+        app = AppTest.from_string("from streamlit_ui import prediction\nprediction()").run()
+        app.radio(key="prediction_market").set_value("Brazil").run()
+        model = load_predictor(ROOT)
+        physical_fields = tuple(feature for feature in CANDIDATES if feature not in CONFIRMED)
+        seen = set()
+        for index, flagged in enumerate((False, True, False, True, False)):
+            with self.subTest(index=index):
+                app.button(key="ui_fill_demo").click().run()
+                self.assertFalse(app.exception)
+                self.assertNotIn("ui_single", app.session_state)
+                form = {field.key: field.value for field in app.text_input}
+                self.assertEqual(len(form), 7)
+                self.assertTrue(all(form.values()))
+                seen.add(tuple(form.values()))
+                day, clock = parse_calendar(form["ui_date"], form["ui_time"])
+                physical = {key: decimal_input(form[f"ui_{key}"]) for key in physical_fields}
+                expected = model.predict_one(calendar_inputs(day, clock, physical)).scores.iloc[0]
+                self.assertEqual(bool(expected.flagged_at_official_threshold), flagged)
+                next(button for button in app.button if button.label == "Dự báo đơn hàng").click().run()
+                self.assertFalse(app.exception)
+                self.assertEqual(app.session_state["ui_single"][1].scores.iloc[0].risk_score, expected.risk_score)
+                html = "".join(item.proto.body for item in app.get("html"))
+                self.assertIn(PREDICTION_LABELS[flagged], html)
+                if index == 1:
+                    app.text_input(key=f"ui_{DISTANCE}").set_value("100").run()
+                    self.assertNotIn("ui_single", app.session_state)
+                    next(button for button in app.button if button.label == "Dự báo đơn hàng").click().run()
+                    self.assertNotEqual(app.session_state["ui_single"][1].scores.iloc[0].risk_score,
+                                        expected.risk_score)
+                app.button(key="ui_clear_order").click().run()
+                self.assertFalse(app.exception)
+                self.assertTrue(all(not field.value for field in app.text_input))
+                self.assertNotIn("ui_single", app.session_state)
+        self.assertEqual(len(seen), 4)
 
     def test_batch_templates_contain_twenty_identical_orders(self):
         model = load_predictor(ROOT)

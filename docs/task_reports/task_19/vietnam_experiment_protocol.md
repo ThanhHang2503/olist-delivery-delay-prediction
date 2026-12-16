@@ -1,0 +1,19 @@
+# Giao thức mô phỏng Việt Nam — EXP11–EXP15
+
+**Thiết kế cố định trước suy luận · 11/12/2026.** Danh sách, đơn vị và giả định theo [cấu hình kịch bản](../../../configs/vietnam_experiments.json). Nhật ký khóa trên đĩa lưu SHA-256 của bản thiết kế. Nếu sửa sau lần khóa, giữ bản gốc và ghi lý do trước khi chạy lại. Thiết kế áp dụng DEC-071–DEC-073 cùng [giao thức nghiên cứu Olist](../../experimental_protocol.md).
+
+## Mục tiêu và thiết kế
+
+| EXP | Câu hỏi | Can thiệp mô phỏng và biến kiểm soát | Chỉ số và tiêu chí đọc |
+| --- | --- | --- | --- |
+| EXP11 | LR-B-before phản ứng ra sao trước tám đơn giả định từ nội thành đến tuyến liên vùng? | VN01–VN08 dùng đúng các cặp và km nội tỉnh đã nêu. Phí, thời gian đặt, số dòng, trọng lượng và thể tích do thiết kế giả định, đối chiếu quy mô cước GHN/GHTK và đơn vị Olist. Chọn mốc theo nhóm nghiệp vụ trước suy luận. Phí theo kịch bản, không suy ra báo giá. Haversine liên tỉnh và OSRM lấy từ snapshot đã khóa. | Điểm, cờ tại ngưỡng khóa, log-odds từng biến, miền và tham chiếu tuyến. So cao/thấp và mô tả đóng góp. Nhiều biến đổi cùng lúc nên chênh giữa VN01–VN08 không quy riêng cho một biến. |
+| EXP12 | Cùng một đơn thay đổi điểm và phân loại ra sao qua các mốc FX? | 8 đơn × 5 mốc. Giữ nguyên đơn và sáu biến sau chuyển đổi ngoài phí. 2016/2017/2018/2024 là trung bình năm. 2026 là tỷ giá chéo tham chiếu theo ngày đã khóa. | Phí BRL, điểm, Δ điểm phần trăm so với 2026, số và tỷ lệ đổi lớp mỗi năm trên 8 đơn, biên độ max–min mỗi đơn qua 5 mốc. Giữ FX-01. |
+| EXP13 | Điểm dịch chuyển theo từng biến hay tổ hợp nào trong phạm vi khảo sát? | Mốc chung là ngày thường 14:00, 300 km, 45.000 VND, 2 dòng, 1.000 g và 5.000 cm³. Mỗi lượt riêng lẻ đổi tối đa một biến. Có đủ 24 giờ và hai loại ngày. Hai dãy tổ hợp gồm 6 cặp khoảng cách–phí tăng cùng chiều và 5 kiện giữ 500 g và 2.500 cm³ mỗi dòng. | Điểm và Δ điểm phần trăm so với mốc chung, hướng điểm giữa hai đầu dãy, biên độ max–min, Δ đóng góp log-odds và đổi lớp so với mốc chung. Xếp hạng biến đơn theo biên độ trên lưới đã khóa. |
+| EXP14 | Đầu vào nằm ở đâu so với từng biên Effective Train? | Phân loại bảy biến trước điền khuyết trên mọi lượt EXP11–EXP13. Đếm cả lượt và vector duy nhất, theo EXP và gộp, đồng thời theo từng kịch bản hoặc nhóm What-if. | Năm trạng thái có ranh giới bao gồm hai đầu. Mỗi tập và đặc trưng có mẫu số rõ. Vector duy nhất xác định bằng giá trị đúng bảy biến đơn vị mô hình, bỏ metadata và không làm tròn thêm. Thống kê riêng mức cảnh báo đơn và từng đặc trưng. |
+| EXP15 | Giữa các điểm hành chính mô phỏng, Haversine và đường bộ chênh ra sao? | Dùng đúng 1.122 ô có hướng, 561 cặp không phân biệt chiều. Kiểm tra hai chiều và giữ cả hai. Không chạy tuyến mới và không đưa OSRM vào mô hình. | Min, P05, trung vị, P95, max; chênh km, chênh tương đối so với Haversine, hệ số vòng, thời gian lái, Pearson và Spearman mô tả, không suy luận độc lập. Liệt kê 5 tuyến cao và thấp nhất theo hệ số, 5 cặp cao nhất theo chênh đường và 5 cặp cao nhất theo chênh thời gian. |
+
+## Giả định, hợp lý và diễn giải
+
+- Khối lượng và thể tích mô phỏng đơn vị g và cm³. Với các tổ hợp kiện, kiểm tra đơn giá trị dương, tính nhất quán số dòng và mật độ giả định 0,1–0,5 g/cm³. Phí theo khoảng cách chỉ là một dãy giả định có điều kiện. Một số tổ hợp kiểm soát đơn biến khá nhẹ, nặng hoặc có phí thấp cho khoảng cách dài. Giữ minh bạch vì đó là phép thử độ nhạy trong phạm vi đã duyệt.
+- Dữ liệu nguồn gồm mã tỉnh, tọa độ, khoảng cách Haversine/OSRM, tỷ giá, bảng hãng, thống kê Train và LPI. Nhãn giao trễ ở Việt Nam chưa có. Score và lớp chỉ là đầu ra mô phỏng. Ghép ngữ cảnh LPI và hãng ở phần thảo luận, ngoài luồng mô hình.
+- Cùng predictor, preprocessing và ngưỡng LR-B-before. Tái lập độc lập từ cấu hình, so byte CSV/PNG và đối chiếu đóng góp, biến kiểm soát, mẫu số và membership. Nếu nguồn hoặc khóa bất biến không khớp, dừng trước suy luận. Không tạo dữ liệu nhãn và không dùng Test.

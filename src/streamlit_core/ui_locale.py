@@ -94,13 +94,13 @@ def _csv_header(reader):
     return next((row for row in reader if any(cell.strip() for cell in row)), [])
 
 
-def _csv_header_score(source, delimiter):
+def _csv_header_score(source, delimiter, names=INPUT_NAMES):
     try:
         header = _csv_header(csv.reader(io.StringIO(source, newline=""), delimiter=delimiter,
                                         strict=True, skipinitialspace=True))
     except csv.Error:
         return (-1, -1)
-    recognized = [INPUT_NAMES[_header_key(name)] for name in header if _header_key(name) in INPUT_NAMES]
+    recognized = [names[key] for name in header if (key := _header_key(name)) in names]
     return len(set(recognized)), len(recognized)
 
 

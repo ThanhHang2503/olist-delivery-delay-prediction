@@ -55,6 +55,7 @@ Thumbs.db
 !/data/splits/README.md
 /.task06-check-*/
 /.data-preparation-*/
+/.qa19_7-*/
 
 # Các mô hình nhị phân lưu cục bộ
 /models/**/*.joblib
@@ -76,6 +77,14 @@ Thumbs.db
 /results/ablation/artifacts/*.joblib
 /results/explainability/private/
 /results/streamlit_ui/private/
+
+# Bảng cấp tuyến dẫn xuất từ dữ liệu OSM, giữ local trong khi rà điều kiện phân phối ODbL.
+/results/vietnam/tables/exp11_scores.csv
+/results/vietnam/tables/exp12_scores.csv
+/results/vietnam/tables/exp15_directed_routes.csv
+/results/vietnam/tables/exp15_unordered_pairs.csv
+/results/vietnam/tables/exp15_detour_extremes.csv
+/results/vietnam/tables/exp15_direction_extremes.csv
 
 # Hai tài liệu căn cứ được giữ cục bộ theo yêu cầu của sinh viên
 /docs/references/DangKyDeTai.docx

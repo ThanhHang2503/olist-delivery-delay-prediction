@@ -8,15 +8,15 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from src.feature_engineering.features import CANDIDATES, CONFIRMED
+from src.feature_engineering.features import CANDIDATES, CONFIRMED, DISTANCE, FREIGHT, HOUR, ITEM_COUNT, VOLUME, WEIGHT, WEEKEND
 from src.streamlit_core.inputs import FIELDS, InputError
 from src.streamlit_core.model import ArtifactError, load_predictor
 from src.streamlit_core.ui_data import (
-    DELIVERY_CLASSES, GROUPS, LABELS, METRICS, MODELS, POOL, TABLES, TOPICS, calendar_inputs,
+    GROUPS, LABELS, METRICS, MODELS, POOL, calendar_inputs,
     choose_groups, model_comparison, read_manifest, read_table, sample_training_order,
-    timestamp_for_sample, topic_data,
+    timestamp_for_sample,
 )
-from src.streamlit_core.ui_insights import group_insight, model_insight, prediction_rate
+from src.streamlit_core.ui_insights import group_insight, prediction_rate
 from src.streamlit_core.ui_explanation import (
     DECREASE_COLOR, DIRECTION_LABELS, INCREASE_COLOR, NEUTRAL_COLOR, fitted_medians, order_explanation,
 )
@@ -24,13 +24,26 @@ from src.streamlit_core.ui_locale import (
     CSV_LABELS, OUTPUT_LABELS, PREDICTION_LABELS, WEEKDAYS, check_missing_physical, decimal_input, excel_csv, group_label, normalize_csv,
     number, parse_calendar, percent, prediction_export, prediction_presentation, user_error,
 )
+from src.streamlit_core.ui_vietnam import clear_vietnam_results, vietnam_batch, vietnam_order
 
 ROOT = Path(__file__).resolve().parent
 TEAL = "#176455"
 MINT = "#87bda8"
 RUST = "#a96045"
 PHYSICAL = tuple(name for name in CANDIDATES if name not in CONFIRMED)
+# Fictional inputs alternate below and above the locked model's alert threshold.
+BRAZIL_DEMOS = (
+    {HOUR: 10, WEEKEND: 1, DISTANCE: 180, FREIGHT: 17, ITEM_COUNT: 2, WEIGHT: 750, VOLUME: 3200},
+    {HOUR: 19, WEEKEND: 0, DISTANCE: 1400, FREIGHT: 45, ITEM_COUNT: 1, WEIGHT: 6500, VOLUME: 24000},
+    {HOUR: 8, WEEKEND: 0, DISTANCE: 75, FREIGHT: 14, ITEM_COUNT: 3, WEIGHT: 550, VOLUME: 2500},
+    {HOUR: 14, WEEKEND: 0, DISTANCE: 1150, FREIGHT: 34, ITEM_COUNT: 1, WEIGHT: 4500, VOLUME: 17500},
+)
 PARTITIONS = {"validation": "Xác thực", "test": "Kiểm thử"}
+MARKET_LABELS = {
+    "Brazil": "**Brazil**\n\nThị trường dữ liệu gốc",
+    "Việt Nam": "**Việt Nam**\n\nỨng dụng dự báo thử nghiệm",
+}
+SIDEBAR_ICONS = {"/": ":material/dashboard:", "phan-tich": ":material/monitoring:", "du-bao": ":material/local_shipping:"}
 AXIS_NUMBER = "replace(replace(replace(datum.label, ',', '_'), '.', ','), '_', '.')"
 OUTCOME_STYLES = {
     PREDICTION_LABELS[False]: "color:#146044;background-color:#e8f5ee;font-weight:700",
@@ -75,7 +88,7 @@ def site_navigation(pages, active_page):
             for index, page in enumerate(pages):
                 active = page.url_path == active_page.url_path
                 with st.container(key="olist_active" if active else f"olist_nav_{index}"):
-                    st.page_link(page, label=page.title, icon=page.icon, width="stretch")
+                    st.page_link(page, label=page.title, icon=SIDEBAR_ICONS[page.url_path or "/"], width="stretch")
 
 
 def overview():
@@ -230,163 +243,50 @@ def feature_checkboxes():
     ]
 
 
-def confusion_chart(frame, selection):
-    frame = frame.assign(share_view=frame["row_share"].map(percent))
-    tooltip = [alt.Tooltip("group_x:N", title="Kết quả"), alt.Tooltip("actual:N", title="Thực tế"),
-               alt.Tooltip("predicted:N", title="Dự báo"), alt.Tooltip("value_view:N", title="Số đơn"),
-               alt.Tooltip("share_view:N", title="Tỷ lệ trong lớp thực tế")]
-    cells = alt.Chart(frame).encode(
-        x=alt.X("predicted:N", title="Dự báo", sort=list(DELIVERY_CLASSES), axis=alt.Axis(labelAngle=0)),
-        y=alt.Y("actual:N", title="Thực tế", sort=list(DELIVERY_CLASSES)),
-        opacity=alt.condition(selection, alt.value(1), alt.value(.34), empty=True),
-        tooltip=tooltip,
-    )
-    tiles = cells.mark_rect(cornerRadius=7, stroke="white", strokeWidth=4).encode(
-        color=alt.condition(alt.datum.correct, alt.value("#dcefe0"), alt.value("#f5e3d8")))
-    codes = cells.mark_text(dy=-14, fontSize=13, fontWeight="bold", color=TEAL).encode(text="code:N")
-    counts = cells.mark_text(dy=13, fontSize=25, fontWeight="bold", color="#102942").encode(text="value_view:N")
-    return (tiles + codes + counts).add_params(selection).properties(height=215)
-
-
-def metric_trend_chart(frame, topic, selection, focus):
-    is_month = topic == "months"
-    metric = "AP" if is_month else "F1"
-    labels = [metric, "Tỷ lệ phát hiện đơn trễ"]
-    series = frame.rename(columns={"value": metric, "recall": labels[1]}).melt(
-        id_vars=["group_x", "group_key", "comment"], value_vars=labels, var_name="metric", value_name="score")
-    series["score_view"] = [number(value, 5) if label == metric else percent(value)
-                            for value, label in zip(series["score"], series["metric"], strict=True)]
-    marks = alt.Chart(series).encode(
-        x=alt.X("group_x:N", title="Tháng kiểm thử" if is_month else "Ngưỡng phân loại",
-                sort=frame["group_x"].tolist(), axis=alt.Axis(labelAngle=0, labelLimit=145)),
-        y=alt.Y("score:Q", title="Giá trị chỉ số (0–1)", axis=alt.Axis(labelExpr=AXIS_NUMBER, tickCount=6)),
-        color=alt.Color("metric:N", title=None, sort=labels, scale=alt.Scale(domain=labels, range=[TEAL, RUST]),
-                        legend=alt.Legend(orient="top", direction="horizontal")),
-    )
-    lines = marks.mark_line(strokeWidth=2.5).encode(order=alt.Order("group_key:O"))
-    points = marks.mark_point(filled=True).encode(
-        size=alt.condition(alt.datum.group_key == focus, alt.value(125), alt.value(75)),
-        opacity=alt.condition(selection, alt.value(1), alt.value(.28), empty=True),
-        tooltip=[alt.Tooltip("group_x:N", title="Tháng" if is_month else "Ngưỡng"),
-                 alt.Tooltip("metric:N", title="Chỉ số"), alt.Tooltip("score_view:N", title="Giá trị"),
-                 alt.Tooltip("comment:N", title="Chi tiết")],
-    )
-    return (lines + points.add_params(selection)).properties(height=215)
-
-
-def topic_chart(frame, topic, axis, selection, focus):
-    if topic == "errors":
-        return confusion_chart(frame, selection)
-    if topic in {"months", "sensitivity"}:
-        return metric_trend_chart(frame, topic, selection, focus)
-    aligned = alt.Chart(frame).encode(
-        y=alt.Y("group_x:N", title=None, sort=frame["group_x"].tolist(), axis=alt.Axis(labelLimit=190)),
-        opacity=alt.condition(selection, alt.value(1), alt.value(.28), empty=True),
-        tooltip=[alt.Tooltip("group_x:N", title="Nhóm"), alt.Tooltip("value_view:N", title=axis),
-                 alt.Tooltip("comment:N", title="Chi tiết")],
-    )
-    marks = aligned.encode(
-        x=alt.X("value:Q", title=axis, axis=alt.Axis(labelExpr=AXIS_NUMBER, tickCount=8)),
-        color=alt.condition(alt.datum.group_key == focus, alt.value(RUST), alt.value(TEAL)),
-    )
-    bars = marks.mark_bar(cornerRadius=3)
-    zeros = marks.transform_filter(alt.datum.value == 0).mark_tick(orient="vertical", thickness=4, size=15)
-    chart = bars + zeros
-    if "lower" in frame:
-        chart += aligned.mark_rule(color="#526d86", strokeWidth=2).encode(x=alt.X("lower:Q", title=axis, axis=alt.Axis(
-            labelExpr=AXIS_NUMBER, tickCount=8)), x2="upper:Q")
-    return chart.add_params(selection).properties(height=max(190, min(290, 27 * len(frame))))
-
-
 def insight_panel(insight, *, selected):
-    scope = "Nhóm đã chọn" if selected else "Toàn bộ biểu đồ"
-    cards = "".join(
-        f'<div class="olist-insight-kpi"><span>{escape(name)}</span><strong>{escape(value)}</strong></div>'
-        for name, value in insight.kpis
-    )
     copy = "".join(
         f'<div><strong>{name}</strong><p>{escape(value)}</p></div>'
-        for name, value in (("Phát hiện", insight.finding), ("Diễn giải", insight.interpretation),
-                            ("Đề xuất giải pháp", insight.action))
+        for name, value in (("Nhận xét", insight.observation), ("Đề xuất giải pháp", insight.action))
     )
-    detail = f'<div class="olist-insight-top">{cards}</div><div class="olist-insight-copy">{copy}</div>'
-    if insight.comparison:
-        maximum = max((value for _, value, _ in insight.comparison if value is not None), default=0) or 1
-        rows = []
-        for name, value, size in insight.comparison:
-            count = f'{number(size)} đơn' if size else "Không có đơn"
-            view = percent(value) if value is not None else "Không có đơn"
-            track = (f'<span class="olist-insight-track" aria-hidden="true">'
-                     f'<i style="width:{100 * value / maximum:.2f}%"></i></span>' if value is not None else "")
-            rows.append(f'<div class="olist-insight-rate" title="{count}">'
-                        f'<span>{escape(name)}</span><b>{view}</b>{track}</div>')
-        detail = (f'<div class="olist-insight-with-rates"><div class="olist-insight-compare">'
-                  f'<strong class="olist-insight-rate-heading">Tỷ lệ dự báo giao trễ</strong>{"".join(rows)}</div>'
-                  f'<div class="olist-insight-copy">{copy}</div></div>')
-    caution = f'<p class="olist-insight-caution">{escape(insight.caution)}</p>' if insight.caution else ""
     mode = "selection" if selected else "overview"
     st.html(
         f'<section class="olist-insight" data-scope="{mode}" aria-label="Kết luận phân tích">'
-        f'<div class="olist-insight-header"><strong class="olist-insight-title">Kết luận phân tích</strong>'
-        f'<span class="olist-insight-scope">{scope}</span></div>{detail}{caution}</section>'
+        '<h3 class="olist-insight-title">Kết luận phân tích</h3>'
+        f'<div class="olist-insight-copy">{copy}</div></section>'
     )
 
 
 def analysis():
     manifest = context()
-    page_heading("Phân tích và nhận xét", "Tỷ lệ dự báo giao trễ theo nhóm và kết quả của mô hình chính.")
+    page_heading("Phân tích và nhận xét", "Xem tỷ lệ đơn được cảnh báo theo một hoặc hai yếu tố.")
     with st.container(border=True, key="analysis_controls"):
-        mode = st.segmented_control("Chế độ phân tích", ["Phân tích dữ liệu", "Phân tích mô hình chính"],
-                                    default="Phân tích dữ liệu", required=True, label_visibility="collapsed")
-        if mode == "Phân tích dữ liệu":
-            features = feature_checkboxes()
-        else:
-            topic = st.selectbox("Nội dung · LR-B-before", TOPICS, format_func=TOPICS.__getitem__)
+        features = feature_checkboxes()
     selection = chart_selection()
-    if mode == "Phân tích dữ liệu":
-        if not features:
-            st.info("Chọn một hoặc hai đặc trưng để xem tỷ lệ dự báo giao trễ theo nhóm.")
-            return
-        features, frame = choose_groups(read_table(ROOT, manifest, GROUPS), features)
-        frame["group_key"] = frame["group_key"].astype(str)
-        frame["group_x_view"], frame["group_y_view"] = frame["group_x"].map(group_label), frame["group_y"].map(group_label)
-        frame["n_view"] = frame["n"].map(number)
-        frame["prediction_view"], frame["flagged_view"] = frame["prediction_rate"].map(percent), frame["flagged"].map(number)
-        overview_insight = group_insight(frame, features)
-        chart = group_chart(frame, features, selection, overview_insight.focus)
-        title = " × ".join(LABELS[name] for name in features)
-        description = (f"LR-B-before · Xác thực đủ điều kiện · {number(frame['n'].sum())} đơn "
-                       f"· đường đứt: trung bình dự báo {percent(prediction_rate(frame))}"
-                       " · viền nâu: nhóm đáng chú ý · thận trọng với nhóm dưới 30 đơn")
-        frame["mean_score_100"] = frame["mean_score"] * 100
-        group_export = ["group_x_view", "n", "late", "flagged", "late_rate", "prediction_rate", "mean_score_100", "imputed"]
-        if len(features) == 2:
-            group_export.insert(1, "group_y_view")
-        export = frame[group_export].rename(columns={"group_x_view": CSV_LABELS[features[0]],
-                                                     "group_y_view": CSV_LABELS[features[-1]], "n": "Số đơn",
-                                                     "late": "Số đơn trễ thực tế", "flagged": "Số đơn được cảnh báo",
-                                                     "late_rate": "Tỷ lệ giao trễ thực tế", "prediction_rate": "Tỷ lệ dự báo giao trễ",
-                                                     "mean_score_100": "Điểm rủi ro trung bình (0–100)",
-                                                     "imputed": "Số đơn có giá trị được điền"})
-        signature = "_".join(features)
-    else:
-        source = read_table(ROOT, manifest, TABLES[topic])
-        frame, _, axis = topic_data(ROOT, manifest, topic, source=source)
-        frame["value_view"] = frame["value"].map(lambda value: number(value, 0 if topic == "errors" else 5))
-        overview_insight = model_insight(topic, source, frame)
-        chart = topic_chart(frame, topic, axis, selection, overview_insight.focus)
-        export = frame[["group_x", "value", "comment"]].rename(columns={"group_x": "Nhóm", "value": axis, "comment": "Nhận xét"})
-        title = TOPICS[topic]
-        descriptions = {
-            "errors": "Tập kiểm thử · Ma trận nhầm lẫn tại ngưỡng chính thức",
-            "months": "Tập kiểm thử · AP và tỷ lệ phát hiện đơn trễ theo tháng",
-            "importance": "Tập xác thực đủ điều kiện · Permutation Importance · đoạn thẳng: ±1 độ lệch chuẩn",
-            "ablation": "Tập xác thực đủ điều kiện · Ablation Study · mốc so sánh: tập B đủ đặc trưng",
-            "what_if": "Tập xác thực đủ điều kiện · What-if Analysis · đoạn thẳng: phân vị 10–90",
-            "sensitivity": "Tập xác thực đủ điều kiện · F1 và tỷ lệ phát hiện theo từng ngưỡng đã thử",
-        }
-        description = f"LR-B-before · {descriptions[topic]} · kết quả đã lưu"
-        signature = topic
+    if not features:
+        st.info("Chọn một hoặc hai đặc trưng để xem tỷ lệ dự báo giao trễ theo nhóm.")
+        return
+    features, frame = choose_groups(read_table(ROOT, manifest, GROUPS), features)
+    frame["group_key"] = frame["group_key"].astype(str)
+    frame["group_x_view"], frame["group_y_view"] = frame["group_x"].map(group_label), frame["group_y"].map(group_label)
+    frame["n_view"] = frame["n"].map(number)
+    frame["prediction_view"], frame["flagged_view"] = frame["prediction_rate"].map(percent), frame["flagged"].map(number)
+    overview_insight = group_insight(frame, features)
+    chart = group_chart(frame, features, selection, overview_insight.focus)
+    title = " × ".join(LABELS[name] for name in features)
+    description = (f"LR-B-before · Xác thực đủ điều kiện · {number(frame['n'].sum())} đơn "
+                   f"· đường đứt: trung bình dự báo {percent(prediction_rate(frame))}"
+                   " · viền nâu: nhóm đáng chú ý · thận trọng với nhóm dưới 30 đơn")
+    frame["mean_score_100"] = frame["mean_score"] * 100
+    group_export = ["group_x_view", "n", "late", "flagged", "late_rate", "prediction_rate", "mean_score_100", "imputed"]
+    if len(features) == 2:
+        group_export.insert(1, "group_y_view")
+    export = frame[group_export].rename(columns={"group_x_view": CSV_LABELS[features[0]],
+                                                 "group_y_view": CSV_LABELS[features[-1]], "n": "Số đơn",
+                                                 "late": "Số đơn trễ thực tế", "flagged": "Số đơn được cảnh báo",
+                                                 "late_rate": "Tỷ lệ giao trễ thực tế", "prediction_rate": "Tỷ lệ dự báo giao trễ",
+                                                 "mean_score_100": "Điểm rủi ro trung bình (0–100)",
+                                                 "imputed": "Số đơn có giá trị được điền"})
+    signature = "_".join(features)
     reset_key = f"reset_{signature}"
     with st.container(border=True, key="analysis_chart"):
         with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center", gap="small"):
@@ -400,10 +300,7 @@ def analysis():
         event = st.altair_chart(chart_style(chart), width="stretch", theme=None, key=f"chart_{signature}_{revision}",
                                 on_select="rerun", selection_mode="nhom")
         keys = [str(item["group_key"]) for item in event.selection.get("nhom", []) if "group_key" in item]
-    insight = overview_insight
-    if keys:
-        insight = (group_insight(frame, features, keys) if mode == "Phân tích dữ liệu"
-                   else model_insight(topic, source, frame, keys))
+    insight = group_insight(frame, features, keys) if keys else overview_insight
     insight_panel(insight, selected=bool(keys))
 
 
@@ -412,8 +309,11 @@ def invalidate_single():
 
 
 def randomize(manifest):
+    fill_single(sample_training_order(read_table(ROOT, manifest, POOL)))
+
+
+def fill_single(order):
     invalidate_single()
-    order = sample_training_order(read_table(ROOT, manifest, POOL))
     day, clock = timestamp_for_sample(order, date.today())
     st.session_state["ui_date"], st.session_state["ui_time"] = day.strftime("%d/%m/%Y"), clock.strftime("%H:%M")
     for field in PHYSICAL:
@@ -421,22 +321,43 @@ def randomize(manifest):
         st.session_state[f"ui_{field}"] = str(int(order[field])) if FIELDS[field].integer else value
 
 
+def fill_brazil_demo():
+    index = st.session_state.get("ui_demo_index", 0)
+    fill_single(BRAZIL_DEMOS[index])
+    st.session_state["ui_demo_index"] = (index + 1) % len(BRAZIL_DEMOS)
+
+
+def clear_brazil_order():
+    invalidate_single()
+    st.session_state.update({"ui_date": "", "ui_time": "", **{f"ui_{field}": "" for field in PHYSICAL}})
+
+
 def contribution_chart(result):
-    frame = result.explanation.copy()
-    frame["label"] = frame["feature"].map(LABELS)
+    return order_contribution_chart(result.explanation)
+
+
+def order_contribution_chart(contributions, labels=LABELS):
+    frame = contributions.copy()
+    frame["label"] = frame["feature"].map(labels)
     frame["absolute"] = frame["log_odds_contribution"].abs()
     frame["filled"] = frame["imputed"].map({True: "Có", False: "Không"})
     frame["direction_label"] = frame["direction"].map(DIRECTION_LABELS)
     frame["contribution_view"] = frame["log_odds_contribution"].map(lambda value: number(value, 5, signed=True))
+    tooltip = [alt.Tooltip("label:N", title="Đặc trưng"),
+               alt.Tooltip("direction_label:N", title="Chiều thay đổi điểm"),
+               alt.Tooltip("contribution_view:N", title="Đóng góp")]
+    if "input_value" in frame:
+        tooltip.extend([alt.Tooltip("input_value:N", title="Giá trị sử dụng"),
+                        alt.Tooltip("value_source:N", title="Nguồn giá trị")])
+    else:
+        tooltip.append(alt.Tooltip("filled:N", title="Điền bằng trung vị"))
     return alt.Chart(frame).mark_bar(cornerRadius=2).encode(
         y=alt.Y("label:N", title=None, sort=alt.SortField(field="absolute", order="descending")),
         x=alt.X("log_odds_contribution:Q", title="Đóng góp log-odds", axis=alt.Axis(labelExpr=AXIS_NUMBER, tickCount=7)),
         color=alt.Color("direction_label:N", title=None, legend=alt.Legend(orient="top"),
                         scale=alt.Scale(domain=list(DIRECTION_LABELS.values()),
                                         range=[INCREASE_COLOR, DECREASE_COLOR, NEUTRAL_COLOR])),
-        tooltip=[alt.Tooltip("label:N", title="Đặc trưng"), alt.Tooltip("direction_label:N", title="Chiều thay đổi điểm"),
-                 alt.Tooltip("contribution_view:N", title="Đóng góp"),
-                 alt.Tooltip("filled:N", title="Điền bằng trung vị")],
+        tooltip=tooltip,
     ).properties(height=194)
 
 
@@ -495,7 +416,11 @@ def single_order(predictor, manifest):
     with st.container(border=True, key="single_form"):
         with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center", gap="small"):
             st.subheader("Thông tin đơn hàng", width="content")
-            st.button("Tạo dữ liệu ngẫu nhiên", icon=":material/shuffle:", on_click=randomize, args=(manifest,))
+            with st.container(horizontal=True, horizontal_alignment="right", gap="small", width="content"):
+                st.button("Tạo dữ liệu ngẫu nhiên", icon=":material/shuffle:", on_click=randomize, args=(manifest,))
+                st.button("Điền dữ liệu mẫu", key="ui_fill_demo", icon=":material/edit_document:",
+                          help="Mỗi lần nhấn sẽ điền một đơn mẫu khác.", on_click=fill_brazil_demo)
+                st.button("Xóa dữ liệu", key="ui_clear_order", icon=":material/backspace:", on_click=clear_brazil_order)
         columns = st.columns(3)
         with columns[0]:
             d, h = st.columns([1.35, 1])
@@ -621,24 +546,35 @@ def multiple_orders(predictor):
 
 
 def prediction():
-    manifest = context()
     predictor = load_predictor(ROOT)
-    page_heading("Dự báo nguy cơ", "Dự báo giao trễ cho một đơn hàng hoặc tệp CSV.")
+    page_heading("Dự báo nguy cơ", "Chọn thị trường và nhập thông tin đơn hàng.")
+    market = st.radio("Thị trường dự báo", tuple(MARKET_LABELS), index=1, format_func=MARKET_LABELS.__getitem__,
+                      horizontal=True, label_visibility="collapsed", key="prediction_market",
+                      on_change=clear_vietnam_results)
+    if market == "Việt Nam":
+        mode = st.segmented_control("Chế độ dự báo", ["Một đơn hàng", "Nhiều đơn hàng"], default="Một đơn hàng",
+                                    required=True, label_visibility="collapsed", key="vn_prediction_mode",
+                                    on_change=clear_vietnam_results)
+        view = vietnam_batch if mode == "Nhiều đơn hàng" else vietnam_order
+        view(ROOT, predictor, lambda frame, labels: st.altair_chart(chart_style(order_contribution_chart(frame, labels)),
+                                                                   width="stretch", theme=None))
+        return
     mode = st.segmented_control("Chế độ dự báo", ["Một đơn hàng", "Nhiều đơn hàng"],
                                 default="Một đơn hàng", required=True, label_visibility="collapsed")
     if mode == "Một đơn hàng":
-        single_order(predictor, manifest)
+        single_order(predictor, context())
     else:
         multiple_orders(predictor)
 
 
 def main():
-    st.set_page_config(page_title="Olist · Dự báo giao trễ", layout="wide", initial_sidebar_state="expanded")
+    st.set_page_config(page_title="Olist · Dự báo giao trễ", page_icon=str(ROOT / "assets/olist_favicon.svg"),
+                       layout="wide", initial_sidebar_state="expanded")
     st.html(ROOT / "assets/olist_dashboard.html")
     pages = [
-        st.Page(overview, title="Tổng quan", icon=":material/dashboard:", default=True),
-        st.Page(analysis, title="Phân tích", icon=":material/monitoring:", url_path="phan-tich"),
-        st.Page(prediction, title="Dự báo", icon=":material/local_shipping:", url_path="du-bao"),
+        st.Page(overview, title="Tổng quan", default=True),
+        st.Page(analysis, title="Phân tích", url_path="phan-tich"),
+        st.Page(prediction, title="Dự báo", url_path="du-bao"),
     ]
     page = st.navigation(pages, position="hidden")
     site_navigation(pages, page)

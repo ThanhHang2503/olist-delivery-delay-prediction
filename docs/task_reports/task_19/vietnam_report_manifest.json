@@ -1,0 +1,1413 @@
+{
+  "task": "TASK 19.8",
+  "status": "READY_FOR_REVIEW",
+  "date": "2026-12-11",
+  "states": {
+    "TASK 18": "PROVISIONALLY_COMPLETED",
+    "TASK 19.7": "CLOSED_LOCAL",
+    "selection": "LOCKED",
+    "test": "EVALUATED_LOCKED",
+    "dec066": "CLOSED"
+  },
+  "input": {
+    "backup": {
+      "path": "docs/task_reports/task_18/submission/.backup_task_19_8/pre-task-19-8.docx",
+      "bytes": 3244477,
+      "sha256": "e151d9c2a5bfbe7837b8cbf0692d32978b582344b37f1680aa02002d137cf48e",
+      "visibility": "local"
+    },
+    "historical_artifacts": [
+      {
+        "path": "submission/*_BaoCao.docx",
+        "bytes": 2434768,
+        "sha256": "3c90de1e979d2ce46dff9041e05b6895a4773b53b1c92e83eb2c5e4a3c3c0b80",
+        "visibility": "local"
+      },
+      {
+        "path": "submission/*_BaoCao.pdf",
+        "bytes": 2857597,
+        "sha256": "01294a9a6fe654369342adc9cacee0ff0c12d7c697d5f705de7df9ab1c7186ac",
+        "visibility": "local"
+      }
+    ],
+    "historical_pages": 70,
+    "input_render_pages": 59,
+    "pdf_existed": false
+  },
+  "outputs": [
+    {
+      "path": "docs/task_reports/task_18/submission/*_BaoCao.docx",
+      "bytes": 4947293,
+      "sha256": "0ce2fbd60c077115f8fd969ed2d034193f76982a29eae5cd0738ed50324b9b62",
+      "visibility": "local"
+    },
+    {
+      "path": "docs/task_reports/task_18/submission/*_BaoCao.pdf",
+      "bytes": 4101546,
+      "sha256": "a5526166a56d725f3e23b6b12f017b5b3e3065a1fd1bae10521376841a71d345",
+      "visibility": "local"
+    },
+    {
+      "path": "docs/task_reports/task_19/TASK_19_8_REPORT.md",
+      "bytes": 7610,
+      "sha256": "8bbc716d780b89a7ac252855d2f798714f15797d948f66e1a74919c723089bc1",
+      "visibility": "local"
+    },
+    {
+      "path": "docs/task_reports/task_19/vietnam_report_qa_results.csv",
+      "bytes": 1418,
+      "sha256": "c7434a428c5736f5b75257dedab4da461c3b5bf93fec9b21bb91a8b46d413c96",
+      "visibility": "local"
+    }
+  ],
+  "verification": {
+    "experiments": 24,
+    "pages": 67,
+    "list_entries": 139,
+    "figures": 26,
+    "tables": 22,
+    "research_locks": {
+      "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+      "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+      "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+      "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+      "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+    },
+    "main": {
+      "model": {
+        "bytes": 630,
+        "file": "models/before_tuning/LR-B/model.joblib",
+        "sha256": "13dd4f6e8a12e4a8b0f5caf81592b3730b2d1b3710cd2dc1e03cda83ca534091",
+        "visibility": "local"
+      },
+      "preprocessing": {
+        "bytes": 1406,
+        "file": "models/before_tuning/LR-B/preprocessing.joblib",
+        "sha256": "3e1c4a37e228e476653931c7a2f3b1bcb804da7dca6f79e70d9b729a36e05e8c",
+        "visibility": "local"
+      },
+      "threshold": {
+        "bytes": 671,
+        "file": "models/before_tuning/LR-B/threshold.json",
+        "sha256": "8df3ecfb2a86a99ed578873dd9ea9af29e4d6f718d1c7fd4232f506637406b64",
+        "visibility": "aggregate"
+      }
+    },
+    "embedded_images": 13
+  },
+  "simulation_evidence": [
+    {
+      "file": "results/vietnam/tables/exp11_contributions.csv",
+      "bytes": 8305,
+      "sha256": "968399e180bc7e48000990a1d876679fb149e5edd128374ce5121cf394e82552"
+    },
+    {
+      "file": "results/vietnam/tables/exp11_scores.csv",
+      "bytes": 3850,
+      "sha256": "ff3d0fedcb20572ec2d142cd31bc1b9004b6b442483669176cd403e4aedab785"
+    },
+    {
+      "file": "results/vietnam/tables/exp12_by_scenario.csv",
+      "bytes": 621,
+      "sha256": "781c2f60cc4863c9edb9372d86e5537d4c47346fc9afe263095221a0d3d7b50c"
+    },
+    {
+      "file": "results/vietnam/tables/exp12_by_year.csv",
+      "bytes": 403,
+      "sha256": "77011af39670301698ee78cbedceaf61d697c3717a67b910480a8678c8407713"
+    },
+    {
+      "file": "results/vietnam/tables/exp12_contributions.csv",
+      "bytes": 42548,
+      "sha256": "524be10844fe167a47cb3fb603539180e87aa44ea91703cd3027c41459db9db1"
+    },
+    {
+      "file": "results/vietnam/tables/exp12_scores.csv",
+      "bytes": 19517,
+      "sha256": "41c39a742a6876886f9eb16bf5a3ea8d88e45d6cbfba268471552e39b2b3ac5b"
+    },
+    {
+      "file": "results/vietnam/tables/exp13_contributions.csv",
+      "bytes": 76742,
+      "sha256": "f84c55286e1d72df24a2df743d027c659bbe9f8ed37f97d391fb078e950cab94"
+    },
+    {
+      "file": "results/vietnam/tables/exp13_effects.csv",
+      "bytes": 1178,
+      "sha256": "5017001b4fd28c7d5d5c8432cc54be2031b68b7d89f123b7da8ab85b5c90069b"
+    },
+    {
+      "file": "results/vietnam/tables/exp13_scores.csv",
+      "bytes": 25610,
+      "sha256": "437e361dc99ade2392a70a0efe8bfeab0700b2a735edcc6948689b5c1a14dc94"
+    },
+    {
+      "file": "results/vietnam/tables/exp14_case_domain.csv",
+      "bytes": 121751,
+      "sha256": "c369b220b78d74c5b3a2a4fbcd9dcc02c2bcd0661a91dfa1f227efa1f0c5ea68"
+    },
+    {
+      "file": "results/vietnam/tables/exp14_domain_counts.csv",
+      "bytes": 138724,
+      "sha256": "6b15d4102c2730afb95d20f57712fae7fca0c0985a58464ed20b7178ab8b54de"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_correlation.csv",
+      "bytes": 126,
+      "sha256": "a246fa02c2f49615994e1bd942689c87cd3336b74e9da8e5325bf9b374d3dff3"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_detour_extremes.csv",
+      "bytes": 1704,
+      "sha256": "2438b1f8613a8b16f8a23addd9552088bfa7ec1d779999e05214a555ac17b400"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_directed_routes.csv",
+      "bytes": 163405,
+      "sha256": "3706353c4098cb246125a4c873aaa69ae46dd3ea6ae07fe8fd9de57caa37920e"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_direction_extremes.csv",
+      "bytes": 1957,
+      "sha256": "e66717fe45ac1fe6b84a9c13ce6332082990fa98a9681001ce04ff6c98c5d587"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_distribution.csv",
+      "bytes": 984,
+      "sha256": "a235777b4858724053ed92d4f74bc50561722d714c725936b407689ad232e55c"
+    },
+    {
+      "file": "results/vietnam/tables/exp15_unordered_pairs.csv",
+      "bytes": 88747,
+      "sha256": "7ed7805f5211410d25188aa21446aae2207c3aa01dfc5aa7a9105fc43b3fe845"
+    },
+    {
+      "file": "results/vietnam/figures/exp11_scenario_scores.png",
+      "bytes": 79060,
+      "sha256": "85c6e2087befee99c4601ac13017ff62c708e1c77c13aae4b9fb7a34882fdd01"
+    },
+    {
+      "file": "results/vietnam/figures/exp12_fx_delta.png",
+      "bytes": 157117,
+      "sha256": "d40340689d529482d3b504e5fadbca252364c7085bc2b72fd974c9c07e12ee1e"
+    },
+    {
+      "file": "results/vietnam/figures/exp13_joint.png",
+      "bytes": 95135,
+      "sha256": "b55bdf5268a5adbd45ecf6627067b758e80596aefffa6eb158dba1c2e41fc404"
+    },
+    {
+      "file": "results/vietnam/figures/exp13_one_at_a_time.png",
+      "bytes": 148663,
+      "sha256": "c9904aef8c45f8fb5737242f9a9f3266c11c206e7de4868c6dc4decef9096d5c"
+    },
+    {
+      "file": "results/vietnam/figures/exp14_training_domain.png",
+      "bytes": 73735,
+      "sha256": "7dffc62635f0c595c95df36d8981380c397d3ca2fb7b01c8ee4f762eb790f3a0"
+    },
+    {
+      "file": "results/vietnam/figures/exp15_haversine_osrm.png",
+      "bytes": 173405,
+      "sha256": "f0d7765d1587eef1ea42946edde4bf67a13db663a14876a82886f3ba922699ce"
+    },
+    {
+      "file": "results/vietnam/run_summary.json",
+      "bytes": 254,
+      "sha256": "7fd9d43b110d8810677a88a9297d480f232299a9476f66a59abcbfedcd19dc47"
+    }
+  ],
+  "contents": [
+    {
+      "key": "ReportTarget000",
+      "group": "toc",
+      "target": "LỜI CẢM ƠN",
+      "depth": 1,
+      "page": "ii"
+    },
+    {
+      "key": "ReportTarget001",
+      "group": "toc",
+      "target": "TÓM TẮT",
+      "depth": 1,
+      "page": "iii"
+    },
+    {
+      "key": "ReportTarget002",
+      "group": "toc",
+      "target": "ABSTRACT",
+      "depth": 1,
+      "page": "iv"
+    },
+    {
+      "key": "ReportTarget003",
+      "group": "toc",
+      "target": "MỤC LỤC",
+      "depth": 1,
+      "page": "v"
+    },
+    {
+      "key": "ReportTarget004",
+      "group": "toc",
+      "target": "DANH MỤC TỪ VIẾT TẮT",
+      "depth": 1,
+      "page": "vii"
+    },
+    {
+      "key": "ReportTarget005",
+      "group": "toc",
+      "target": "DANH MỤC THUẬT NGỮ",
+      "depth": 1,
+      "page": "viii"
+    },
+    {
+      "key": "ReportTarget006",
+      "group": "toc",
+      "target": "DANH MỤC BẢNG BIỂU",
+      "depth": 1,
+      "page": "ix"
+    },
+    {
+      "key": "ReportTarget007",
+      "group": "toc",
+      "target": "DANH MỤC HÌNH ẢNH",
+      "depth": 1,
+      "page": "x"
+    },
+    {
+      "key": "ReportTarget008",
+      "group": "toc",
+      "target": "CHƯƠNG 1. GIỚI THIỆU ĐỀ TÀI",
+      "depth": 1,
+      "page": "1"
+    },
+    {
+      "key": "ReportTarget009",
+      "group": "toc",
+      "target": "1.1 Bối cảnh, lý do chọn đề tài và ý nghĩa thực tiễn",
+      "depth": 2,
+      "page": "1"
+    },
+    {
+      "key": "ReportTarget010",
+      "group": "toc",
+      "target": "1.2 Bài toán, đối tượng và phạm vi",
+      "depth": 2,
+      "page": "2"
+    },
+    {
+      "key": "ReportTarget011",
+      "group": "toc",
+      "target": "1.3 Mục tiêu và câu hỏi nghiên cứu",
+      "depth": 2,
+      "page": "3"
+    },
+    {
+      "key": "ReportTarget012",
+      "group": "toc",
+      "target": "1.4 Quy trình nghiên cứu và bố cục",
+      "depth": 2,
+      "page": "4"
+    },
+    {
+      "key": "ReportTarget013",
+      "group": "toc",
+      "target": "CHƯƠNG 2. DỮ LIỆU NGHIÊN CỨU",
+      "depth": 1,
+      "page": "6"
+    },
+    {
+      "key": "ReportTarget014",
+      "group": "toc",
+      "target": "2.1 Nguồn gốc và phiên bản Olist",
+      "depth": 2,
+      "page": "6"
+    },
+    {
+      "key": "ReportTarget015",
+      "group": "toc",
+      "target": "2.2 Cấu trúc và phạm vi các bảng",
+      "depth": 2,
+      "page": "6"
+    },
+    {
+      "key": "ReportTarget016",
+      "group": "toc",
+      "target": "2.3 Đơn vị phân tích, khóa và sơ đồ ghép",
+      "depth": 2,
+      "page": "7"
+    },
+    {
+      "key": "ReportTarget017",
+      "group": "toc",
+      "target": "2.4 Data Card và quần thể sử dụng",
+      "depth": 2,
+      "page": "7"
+    },
+    {
+      "key": "ReportTarget018",
+      "group": "toc",
+      "target": "2.5 Data Dictionary và giới hạn khả dụng",
+      "depth": 2,
+      "page": "8"
+    },
+    {
+      "key": "ReportTarget019",
+      "group": "toc",
+      "target": "2.6 Nguồn dữ liệu và phạm vi mô phỏng Việt Nam",
+      "depth": 2,
+      "page": "9"
+    },
+    {
+      "key": "ReportTarget020",
+      "group": "toc",
+      "target": "2.7 Ma trận khoảng cách và kiểm tra chất lượng định tuyến",
+      "depth": 2,
+      "page": "10"
+    },
+    {
+      "key": "ReportTarget021",
+      "group": "toc",
+      "target": "CHƯƠNG 3. KHÁM PHÁ DỮ LIỆU",
+      "depth": 1,
+      "page": "11"
+    },
+    {
+      "key": "ReportTarget022",
+      "group": "toc",
+      "target": "3.1 Tổng quan khám phá và phân bố nhãn",
+      "depth": 2,
+      "page": "11"
+    },
+    {
+      "key": "ReportTarget023",
+      "group": "toc",
+      "target": "3.2 Mẫu thời gian và độ phủ",
+      "depth": 2,
+      "page": "12"
+    },
+    {
+      "key": "ReportTarget024",
+      "group": "toc",
+      "target": "3.3 Vùng giao và khoảng cách",
+      "depth": 2,
+      "page": "13"
+    },
+    {
+      "key": "ReportTarget025",
+      "group": "toc",
+      "target": "3.4 Phân bố định lượng và biến hàng hóa",
+      "depth": 2,
+      "page": "14"
+    },
+    {
+      "key": "ReportTarget026",
+      "group": "toc",
+      "target": "3.5 Thiếu dữ liệu, ngoại lệ và tương quan",
+      "depth": 2,
+      "page": "15"
+    },
+    {
+      "key": "ReportTarget027",
+      "group": "toc",
+      "target": "3.6 Phát hiện dùng để thiết kế thực nghiệm",
+      "depth": 2,
+      "page": "15"
+    },
+    {
+      "key": "ReportTarget028",
+      "group": "toc",
+      "target": "CHƯƠNG 4. TIỀN XỬ LÝ DỮ LIỆU",
+      "depth": 1,
+      "page": "16"
+    },
+    {
+      "key": "ReportTarget029",
+      "group": "toc",
+      "target": "4.1 Lọc cohort và kiểm tra nhãn",
+      "depth": 2,
+      "page": "16"
+    },
+    {
+      "key": "ReportTarget030",
+      "group": "toc",
+      "target": "4.2 Làm sạch, khóa và tham chiếu địa lý",
+      "depth": 2,
+      "page": "16"
+    },
+    {
+      "key": "ReportTarget031",
+      "group": "toc",
+      "target": "4.3 Khoảng cách Haversine và nhiều người bán",
+      "depth": 2,
+      "page": "17"
+    },
+    {
+      "key": "ReportTarget032",
+      "group": "toc",
+      "target": "4.4 Ba nhóm biến và độ phủ",
+      "depth": 2,
+      "page": "17"
+    },
+    {
+      "key": "ReportTarget033",
+      "group": "toc",
+      "target": "4.5 Điền thiếu, biến đổi và giữ ngữ nghĩa",
+      "depth": 2,
+      "page": "18"
+    },
+    {
+      "key": "ReportTarget034",
+      "group": "toc",
+      "target": "4.6 Kiểm soát rò rỉ và tạo tập dữ liệu",
+      "depth": 2,
+      "page": "18"
+    },
+    {
+      "key": "ReportTarget035",
+      "group": "toc",
+      "target": "CHƯƠNG 5. PHƯƠNG PHÁP VÀ THIẾT LẬP THỰC NGHIỆM",
+      "depth": 1,
+      "page": "19"
+    },
+    {
+      "key": "ReportTarget036",
+      "group": "toc",
+      "target": "5.1 Phân loại nhị phân và Baseline",
+      "depth": 2,
+      "page": "19"
+    },
+    {
+      "key": "ReportTarget037",
+      "group": "toc",
+      "target": "5.2 Logistic Regression và Decision Tree",
+      "depth": 2,
+      "page": "19"
+    },
+    {
+      "key": "ReportTarget038",
+      "group": "toc",
+      "target": "5.3 Random Forest và LightGBM",
+      "depth": 2,
+      "page": "19"
+    },
+    {
+      "key": "ReportTarget039",
+      "group": "toc",
+      "target": "5.4 Chia theo thời gian và purging",
+      "depth": 2,
+      "page": "20"
+    },
+    {
+      "key": "ReportTarget040",
+      "group": "toc",
+      "target": "5.5 Bốn fold mở rộng và ngân sách tuning",
+      "depth": 2,
+      "page": "20"
+    },
+    {
+      "key": "ReportTarget041",
+      "group": "toc",
+      "target": "5.6 Mất cân bằng và các chỉ số",
+      "depth": 2,
+      "page": "21"
+    },
+    {
+      "key": "ReportTarget042",
+      "group": "toc",
+      "target": "5.7 Chọn ngưỡng và khóa ứng viên",
+      "depth": 2,
+      "page": "21"
+    },
+    {
+      "key": "ReportTarget043",
+      "group": "toc",
+      "target": "5.8 Môi trường và phiên kiểm thử chính thức",
+      "depth": 2,
+      "page": "22"
+    },
+    {
+      "key": "ReportTarget044",
+      "group": "toc",
+      "target": "5.9 Giao thức mô phỏng trên mô hình đã huấn luyện",
+      "depth": 2,
+      "page": "22"
+    },
+    {
+      "key": "ReportTarget045",
+      "group": "toc",
+      "target": "5.10 Thiết kế thực nghiệm EXP11–EXP15",
+      "depth": 2,
+      "page": "23"
+    },
+    {
+      "key": "ReportTarget046",
+      "group": "toc",
+      "target": "CHƯƠNG 6. KẾT QUẢ VÀ SO SÁNH MÔ HÌNH",
+      "depth": 1,
+      "page": "24"
+    },
+    {
+      "key": "ReportTarget047",
+      "group": "toc",
+      "target": "6.1 Baseline trên Effective Validation",
+      "depth": 2,
+      "page": "24"
+    },
+    {
+      "key": "ReportTarget048",
+      "group": "toc",
+      "target": "6.2 Kết quả trước tuning",
+      "depth": 2,
+      "page": "24"
+    },
+    {
+      "key": "ReportTarget049",
+      "group": "toc",
+      "target": "6.3 Sau tuning và giới hạn ngân sách thực tế",
+      "depth": 2,
+      "page": "25"
+    },
+    {
+      "key": "ReportTarget050",
+      "group": "toc",
+      "target": "6.4 So sánh tập A, tập B và trọng số",
+      "depth": 2,
+      "page": "26"
+    },
+    {
+      "key": "ReportTarget051",
+      "group": "toc",
+      "target": "6.5 Các đại diện đã khóa và lý do chọn Logistic Regression",
+      "depth": 2,
+      "page": "26"
+    },
+    {
+      "key": "ReportTarget052",
+      "group": "toc",
+      "target": "6.6 Final Test tại ngưỡng chính thức",
+      "depth": 2,
+      "page": "27"
+    },
+    {
+      "key": "ReportTarget053",
+      "group": "toc",
+      "target": "6.7 Đường cong và điểm vận hành",
+      "depth": 2,
+      "page": "28"
+    },
+    {
+      "key": "ReportTarget054",
+      "group": "toc",
+      "target": "6.8 Tài nguyên và khả năng diễn giải",
+      "depth": 2,
+      "page": "28"
+    },
+    {
+      "key": "ReportTarget055",
+      "group": "toc",
+      "target": "6.9 EXP11: Mô phỏng tám đơn hàng Việt Nam",
+      "depth": 2,
+      "page": "29"
+    },
+    {
+      "key": "ReportTarget056",
+      "group": "toc",
+      "target": "6.10 EXP12: Độ nhạy đối với tỷ giá",
+      "depth": 2,
+      "page": "30"
+    },
+    {
+      "key": "ReportTarget057",
+      "group": "toc",
+      "target": "6.11 EXP13: Độ nhạy theo đầu vào",
+      "depth": 2,
+      "page": "31"
+    },
+    {
+      "key": "ReportTarget058",
+      "group": "toc",
+      "target": "6.12 EXP14: Đối chiếu miền huấn luyện",
+      "depth": 2,
+      "page": "32"
+    },
+    {
+      "key": "ReportTarget059",
+      "group": "toc",
+      "target": "6.13 EXP15: So sánh Haversine và OSRM",
+      "depth": 2,
+      "page": "33"
+    },
+    {
+      "key": "ReportTarget060",
+      "group": "toc",
+      "target": "CHƯƠNG 7. PHÂN TÍCH LỖI VÀ THẢO LUẬN",
+      "depth": 1,
+      "page": "34"
+    },
+    {
+      "key": "ReportTarget061",
+      "group": "toc",
+      "target": "7.1 Ma trận nhầm lẫn và phân rã lỗi",
+      "depth": 2,
+      "page": "34"
+    },
+    {
+      "key": "ReportTarget062",
+      "group": "toc",
+      "target": "7.2 Hiệu suất theo thời gian và theo nhóm",
+      "depth": 2,
+      "page": "34"
+    },
+    {
+      "key": "ReportTarget063",
+      "group": "toc",
+      "target": "7.3 Data drift",
+      "depth": 2,
+      "page": "35"
+    },
+    {
+      "key": "ReportTarget064",
+      "group": "toc",
+      "target": "7.4 Thay đổi mối liên hệ giữa biến và nhãn",
+      "depth": 2,
+      "page": "36"
+    },
+    {
+      "key": "ReportTarget065",
+      "group": "toc",
+      "target": "7.5 Nơi suy giảm tập trung và giả thuyết cơ chế",
+      "depth": 2,
+      "page": "37"
+    },
+    {
+      "key": "ReportTarget066",
+      "group": "toc",
+      "target": "7.6 Độ nhạy ngưỡng, siêu tham số và thời điểm nhãn",
+      "depth": 2,
+      "page": "38"
+    },
+    {
+      "key": "ReportTarget067",
+      "group": "toc",
+      "target": "7.7 Ablation Study do sinh viên phê duyệt",
+      "depth": 2,
+      "page": "38"
+    },
+    {
+      "key": "ReportTarget068",
+      "group": "toc",
+      "target": "7.8 What-if và giải thích tham số",
+      "depth": 2,
+      "page": "39"
+    },
+    {
+      "key": "ReportTarget069",
+      "group": "toc",
+      "target": "7.9 Hệ số, importance và đóng góp cấp đơn",
+      "depth": 2,
+      "page": "39"
+    },
+    {
+      "key": "ReportTarget070",
+      "group": "toc",
+      "target": "7.10 Chi phí, nghiên cứu liên quan và giới hạn sử dụng",
+      "depth": 2,
+      "page": "40"
+    },
+    {
+      "key": "ReportTarget071",
+      "group": "toc",
+      "target": "7.11 Ý nghĩa và giới hạn suy rộng sang Việt Nam",
+      "depth": 2,
+      "page": "41"
+    },
+    {
+      "key": "ReportTarget072",
+      "group": "toc",
+      "target": "CHƯƠNG 8. XÂY DỰNG ỨNG DỤNG MINH HỌA",
+      "depth": 1,
+      "page": "42"
+    },
+    {
+      "key": "ReportTarget073",
+      "group": "toc",
+      "target": "8.1 Mục tiêu và kiến trúc ứng dụng",
+      "depth": 2,
+      "page": "42"
+    },
+    {
+      "key": "ReportTarget074",
+      "group": "toc",
+      "target": "8.2 Trang Tổng quan",
+      "depth": 2,
+      "page": "43"
+    },
+    {
+      "key": "ReportTarget075",
+      "group": "toc",
+      "target": "8.3 Trang Phân tích",
+      "depth": 2,
+      "page": "44"
+    },
+    {
+      "key": "ReportTarget076",
+      "group": "toc",
+      "target": "8.4 Dự báo một đơn và giải thích",
+      "depth": 2,
+      "page": "45"
+    },
+    {
+      "key": "ReportTarget077",
+      "group": "toc",
+      "target": "8.5 Dự báo nhiều đơn và xuất CSV",
+      "depth": 2,
+      "page": "46"
+    },
+    {
+      "key": "ReportTarget078",
+      "group": "toc",
+      "target": "8.6 Mô phỏng một đơn tại Việt Nam",
+      "depth": 2,
+      "page": "46"
+    },
+    {
+      "key": "ReportTarget079",
+      "group": "toc",
+      "target": "8.7 Kiểm thử hệ thống và phạm vi sử dụng",
+      "depth": 2,
+      "page": "48"
+    },
+    {
+      "key": "ReportTarget080",
+      "group": "toc",
+      "target": "CHƯƠNG 9. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN",
+      "depth": 1,
+      "page": "50"
+    },
+    {
+      "key": "ReportTarget081",
+      "group": "toc",
+      "target": "9.1 Tổng kết và trả lời câu hỏi nghiên cứu",
+      "depth": 2,
+      "page": "50"
+    },
+    {
+      "key": "ReportTarget082",
+      "group": "toc",
+      "target": "9.2 Hạn chế và hướng phát triển",
+      "depth": 2,
+      "page": "50"
+    },
+    {
+      "key": "ReportTarget083",
+      "group": "toc",
+      "target": "TÀI LIỆU THAM KHẢO",
+      "depth": 1,
+      "page": "52"
+    },
+    {
+      "key": "ReportTarget084",
+      "group": "toc",
+      "target": "Nguồn học thuật và dữ liệu",
+      "depth": 2,
+      "page": "52"
+    },
+    {
+      "key": "ReportTarget085",
+      "group": "toc",
+      "target": "PHỤ LỤC",
+      "depth": 1,
+      "page": "54"
+    },
+    {
+      "key": "ReportTarget086",
+      "group": "toc",
+      "target": "A. Data Card và từ điển biến đầu vào",
+      "depth": 2,
+      "page": "54"
+    },
+    {
+      "key": "ReportTarget087",
+      "group": "toc",
+      "target": "B. Không gian tìm kiếm và cấu hình được chọn",
+      "depth": 2,
+      "page": "54"
+    },
+    {
+      "key": "ReportTarget088",
+      "group": "toc",
+      "target": "C. Chỉ số bổ sung và ngưỡng đối chứng",
+      "depth": 2,
+      "page": "55"
+    },
+    {
+      "key": "ReportTarget089",
+      "group": "toc",
+      "target": "D. Hướng dẫn tái lập và cấu trúc mã",
+      "depth": 2,
+      "page": "56"
+    },
+    {
+      "key": "ReportTarget090",
+      "group": "toc",
+      "target": "E. Kiểm thử và nhật ký đóng góp",
+      "depth": 2,
+      "page": "56"
+    },
+    {
+      "key": "ReportTarget091",
+      "group": "table",
+      "target": "Bảng 1.1. Câu hỏi nghiên cứu và loại bằng chứng",
+      "depth": 1,
+      "page": "3"
+    },
+    {
+      "key": "ReportTarget092",
+      "group": "table",
+      "target": "Bảng 2.1. Kiểm kê chín bảng nguồn",
+      "depth": 1,
+      "page": "6"
+    },
+    {
+      "key": "ReportTarget093",
+      "group": "table",
+      "target": "Bảng 2.2. Hợp đồng giữa các cấp dữ liệu",
+      "depth": 1,
+      "page": "7"
+    },
+    {
+      "key": "ReportTarget094",
+      "group": "table",
+      "target": "Bảng 3.1. Hai quy tắc nhãn tạm trên toàn kỳ",
+      "depth": 1,
+      "page": "11"
+    },
+    {
+      "key": "ReportTarget095",
+      "group": "fig",
+      "target": "Hình 3.1. Các mẫu giao trễ theo thời gian",
+      "depth": 1,
+      "page": "12"
+    },
+    {
+      "key": "ReportTarget096",
+      "group": "fig",
+      "target": "Hình 3.2. Tỷ lệ giao trễ theo vùng và tuyến",
+      "depth": 1,
+      "page": "13"
+    },
+    {
+      "key": "ReportTarget097",
+      "group": "fig",
+      "target": "Hình 3.3. Phân bố ứng viên theo hai lớp trong EDA",
+      "depth": 1,
+      "page": "14"
+    },
+    {
+      "key": "ReportTarget098",
+      "group": "fig",
+      "target": "Hình 3.4. Tương quan hạng Spearman của ứng viên",
+      "depth": 1,
+      "page": "15"
+    },
+    {
+      "key": "ReportTarget099",
+      "group": "table",
+      "target": "Bảng 4.1. Số đơn qua các bước lọc",
+      "depth": 1,
+      "page": "16"
+    },
+    {
+      "key": "ReportTarget100",
+      "group": "table",
+      "target": "Bảng 4.2. Độ phủ bảy biến sau xây đặc trưng",
+      "depth": 1,
+      "page": "17"
+    },
+    {
+      "key": "ReportTarget101",
+      "group": "table",
+      "target": "Bảng 5.1. Membership danh nghĩa theo thời gian",
+      "depth": 1,
+      "page": "20"
+    },
+    {
+      "key": "ReportTarget102",
+      "group": "table",
+      "target": "Bảng 5.2. Số đơn theo fold sau kiểm soát nhãn",
+      "depth": 1,
+      "page": "20"
+    },
+    {
+      "key": "ReportTarget103",
+      "group": "fig",
+      "target": "Hình 6.1. AP của các cấu hình mặc định trên Effective Validation",
+      "depth": 1,
+      "page": "24"
+    },
+    {
+      "key": "ReportTarget104",
+      "group": "table",
+      "target": "Bảng 6.1. AP trước và sau tuning trên Effective Validation",
+      "depth": 1,
+      "page": "25"
+    },
+    {
+      "key": "ReportTarget105",
+      "group": "fig",
+      "target": "Hình 6.2. Tác động của trọng số lớp ở các ứng viên đã lưu",
+      "depth": 1,
+      "page": "26"
+    },
+    {
+      "key": "ReportTarget106",
+      "group": "table",
+      "target": "Bảng 6.2. Ứng viên chính thức và AP hai giai đoạn",
+      "depth": 1,
+      "page": "26"
+    },
+    {
+      "key": "ReportTarget107",
+      "group": "table",
+      "target": "Bảng 6.3. Chỉ số chín cấu hình trên cùng 14.471 đơn Test",
+      "depth": 1,
+      "page": "27"
+    },
+    {
+      "key": "ReportTarget108",
+      "group": "fig",
+      "target": "Hình 6.3. Đường Precision–Recall và ROC trên Test",
+      "depth": 1,
+      "page": "28"
+    },
+    {
+      "key": "ReportTarget109",
+      "group": "table",
+      "target": "Bảng 6.4. Thời gian và kích thước artifact của các cấu hình Test",
+      "depth": 1,
+      "page": "28"
+    },
+    {
+      "key": "ReportTarget110",
+      "group": "table",
+      "target": "Bảng 6.5. Khoảng cách, phí và điểm theo đơn giả định",
+      "depth": 1,
+      "page": "29"
+    },
+    {
+      "key": "ReportTarget111",
+      "group": "fig",
+      "target": "Hình 6.4. Điểm mô phỏng của tám đơn tại Việt Nam",
+      "depth": 1,
+      "page": "30"
+    },
+    {
+      "key": "ReportTarget112",
+      "group": "fig",
+      "target": "Hình 6.5. Chênh lệch điểm do các mốc tỷ giá so với mốc triển khai",
+      "depth": 1,
+      "page": "31"
+    },
+    {
+      "key": "ReportTarget113",
+      "group": "fig",
+      "target": "Hình 6.6. Độ nhạy theo từng biến trên lưới mô phỏng",
+      "depth": 1,
+      "page": "32"
+    },
+    {
+      "key": "ReportTarget114",
+      "group": "fig",
+      "target": "Hình 6.7. Độ nhạy theo hai tổ hợp biến trên lưới mô phỏng",
+      "depth": 1,
+      "page": "32"
+    },
+    {
+      "key": "ReportTarget115",
+      "group": "fig",
+      "target": "Hình 6.8. Kiểm tra miền huấn luyện của các đầu vào mô phỏng",
+      "depth": 1,
+      "page": "33"
+    },
+    {
+      "key": "ReportTarget116",
+      "group": "fig",
+      "target": "Hình 6.9. Đối chiếu hình học và đường bộ trên 1.122 tuyến",
+      "depth": 1,
+      "page": "33"
+    },
+    {
+      "key": "ReportTarget117",
+      "group": "table",
+      "target": "Bảng 7.1. Confusion Matrix theo ngưỡng chính thức",
+      "depth": 1,
+      "page": "34"
+    },
+    {
+      "key": "ReportTarget118",
+      "group": "fig",
+      "target": "Hình 7.1. Diễn biến lỗi theo tháng tạo đơn trên Test",
+      "depth": 1,
+      "page": "34"
+    },
+    {
+      "key": "ReportTarget119",
+      "group": "table",
+      "target": "Bảng 7.2. Dịch chuyển đầu vào giữa Validation và Test",
+      "depth": 1,
+      "page": "35"
+    },
+    {
+      "key": "ReportTarget120",
+      "group": "fig",
+      "target": "Hình 7.2. Độ đổi chiều của liên hệ đơn biến theo thời gian",
+      "depth": 1,
+      "page": "36"
+    },
+    {
+      "key": "ReportTarget121",
+      "group": "fig",
+      "target": "Hình 7.3. Recall tháng 8 của các nhóm dễ bị bỏ sót",
+      "depth": 1,
+      "page": "37"
+    },
+    {
+      "key": "ReportTarget122",
+      "group": "fig",
+      "target": "Hình 7.4. Độ nhạy khi thay ngưỡng trên dữ liệu phát triển",
+      "depth": 1,
+      "page": "38"
+    },
+    {
+      "key": "ReportTarget123",
+      "group": "table",
+      "target": "Bảng 7.3. AP khi bỏ từng nhóm đặc trưng trên development",
+      "depth": 1,
+      "page": "38"
+    },
+    {
+      "key": "ReportTarget124",
+      "group": "fig",
+      "target": "Hình 7.5. Thay đổi score trong các cặp What-if có hỗ trợ",
+      "depth": 1,
+      "page": "39"
+    },
+    {
+      "key": "ReportTarget125",
+      "group": "table",
+      "target": "Bảng 7.4. Hệ số của LR-B và thang đo đầu vào",
+      "depth": 1,
+      "page": "39"
+    },
+    {
+      "key": "ReportTarget126",
+      "group": "fig",
+      "target": "Hình 7.6. Chi phí giả định theo tỷ số giữa FN và FP",
+      "depth": 1,
+      "page": "40"
+    },
+    {
+      "key": "ReportTarget127",
+      "group": "fig",
+      "target": "Hình 8.1. Tổng quan Olist Analytics",
+      "depth": 1,
+      "page": "43"
+    },
+    {
+      "key": "ReportTarget128",
+      "group": "fig",
+      "target": "Hình 8.2. Phân tích tổ hợp hai đặc trưng và xem nhóm được chọn",
+      "depth": 1,
+      "page": "44"
+    },
+    {
+      "key": "ReportTarget129",
+      "group": "fig",
+      "target": "Hình 8.3. Dự báo một đơn và kết luận phân loại",
+      "depth": 1,
+      "page": "45"
+    },
+    {
+      "key": "ReportTarget130",
+      "group": "fig",
+      "target": "Hình 8.4. Giải thích theo dòng được chọn trong bảng CSV",
+      "depth": 1,
+      "page": "46"
+    },
+    {
+      "key": "ReportTarget131",
+      "group": "fig",
+      "target": "Hình 8.5. Dự báo liên tỉnh cho một đơn Việt Nam",
+      "depth": 1,
+      "page": "47"
+    },
+    {
+      "key": "ReportTarget132",
+      "group": "fig",
+      "target": "Hình 8.6. Cảnh báo đầu vào nằm ngoài miền đối chiếu",
+      "depth": 1,
+      "page": "47"
+    },
+    {
+      "key": "ReportTarget133",
+      "group": "fig",
+      "target": "Hình 8.7. Tham chiếu tuyến đường và dịch vụ vận chuyển",
+      "depth": 1,
+      "page": "48"
+    },
+    {
+      "key": "ReportTarget134",
+      "group": "table",
+      "target": "Bảng 9.1. Trả lời RQ dựa trên kết quả đã khóa",
+      "depth": 1,
+      "page": "50"
+    },
+    {
+      "key": "ReportTarget135",
+      "group": "table",
+      "target": "Bảng A.1. Trường đầu vào và vai trò ở cutoff",
+      "depth": 1,
+      "page": "54"
+    },
+    {
+      "key": "ReportTarget136",
+      "group": "table",
+      "target": "Bảng A.2. Thiết kế không gian tìm kiếm theo thuật toán",
+      "depth": 1,
+      "page": "54"
+    },
+    {
+      "key": "ReportTarget137",
+      "group": "table",
+      "target": "Bảng A.3. PR-AUC hình thang, Brier và ngưỡng Test đã lưu",
+      "depth": 1,
+      "page": "55"
+    },
+    {
+      "key": "ReportTarget138",
+      "group": "table",
+      "target": "Bảng A.4. Kiểm thử và bằng chứng nghiệm thu đã lưu",
+      "depth": 1,
+      "page": "56"
+    }
+  ],
+  "new_figures_and_tables": [
+    {
+      "key": "ReportTarget110",
+      "group": "table",
+      "target": "Bảng 6.5. Khoảng cách, phí và điểm theo đơn giả định",
+      "depth": 1,
+      "page": "29"
+    },
+    {
+      "key": "ReportTarget111",
+      "group": "fig",
+      "target": "Hình 6.4. Điểm mô phỏng của tám đơn tại Việt Nam",
+      "depth": 1,
+      "page": "30"
+    },
+    {
+      "key": "ReportTarget112",
+      "group": "fig",
+      "target": "Hình 6.5. Chênh lệch điểm do các mốc tỷ giá so với mốc triển khai",
+      "depth": 1,
+      "page": "31"
+    },
+    {
+      "key": "ReportTarget113",
+      "group": "fig",
+      "target": "Hình 6.6. Độ nhạy theo từng biến trên lưới mô phỏng",
+      "depth": 1,
+      "page": "32"
+    },
+    {
+      "key": "ReportTarget114",
+      "group": "fig",
+      "target": "Hình 6.7. Độ nhạy theo hai tổ hợp biến trên lưới mô phỏng",
+      "depth": 1,
+      "page": "32"
+    },
+    {
+      "key": "ReportTarget115",
+      "group": "fig",
+      "target": "Hình 6.8. Kiểm tra miền huấn luyện của các đầu vào mô phỏng",
+      "depth": 1,
+      "page": "33"
+    },
+    {
+      "key": "ReportTarget116",
+      "group": "fig",
+      "target": "Hình 6.9. Đối chiếu hình học và đường bộ trên 1.122 tuyến",
+      "depth": 1,
+      "page": "33"
+    },
+    {
+      "key": "ReportTarget131",
+      "group": "fig",
+      "target": "Hình 8.5. Dự báo liên tỉnh cho một đơn Việt Nam",
+      "depth": 1,
+      "page": "47"
+    },
+    {
+      "key": "ReportTarget132",
+      "group": "fig",
+      "target": "Hình 8.6. Cảnh báo đầu vào nằm ngoài miền đối chiếu",
+      "depth": 1,
+      "page": "47"
+    },
+    {
+      "key": "ReportTarget133",
+      "group": "fig",
+      "target": "Hình 8.7. Tham chiếu tuyến đường và dịch vụ vận chuyển",
+      "depth": 1,
+      "page": "48"
+    }
+  ],
+  "references": [
+    {
+      "number": 1,
+      "citation": "Olist. (2021). Brazilian e-commerce public dataset by Olist (Version 2) [Data set]. Kaggle.",
+      "url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "new": false
+    },
+    {
+      "number": 2,
+      "citation": "Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLOS ONE, 10(3), e0118432.",
+      "url": "https://doi.org/10.1371/journal.pone.0118432",
+      "new": false
+    },
+    {
+      "number": 3,
+      "citation": "Creative Commons. (n.d.). Attribution–NonCommercial–ShareAlike 4.0 International.",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "new": false
+    },
+    {
+      "number": 4,
+      "citation": "Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86–92.",
+      "url": "https://doi.org/10.1145/3458723",
+      "new": false
+    },
+    {
+      "number": 5,
+      "citation": "Quốc hội. (2025). Nghị quyết số 202/2025/QH15 về việc sắp xếp đơn vị hành chính cấp tỉnh.",
+      "url": "https://chinhphu.vn/?classid=1&docid=213930&orggroupid=1&pageid=27160",
+      "new": true
+    },
+    {
+      "number": 6,
+      "citation": "Thủ tướng Chính phủ. (2025). Quyết định số 19/2025/QĐ-TTg ban hành Bảng danh mục và mã số các đơn vị hành chính Việt Nam.",
+      "url": "https://chinhphu.vn/?classid=0&docid=214409&pageid=27160",
+      "new": true
+    },
+    {
+      "number": 7,
+      "citation": "Thủ tướng Chính phủ. (2025). Quyết định số 759/QĐ-TTg phê duyệt Đề án sắp xếp, tổ chức lại đơn vị hành chính các cấp và xây dựng mô hình tổ chức chính quyền địa phương 02 cấp.",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/4/44743/56078-1-2025669-670759-qd-ttg.pdf",
+      "new": true
+    },
+    {
+      "number": 8,
+      "citation": "Geofabrik. (2026). Vietnam: OpenStreetMap data extract, snapshot 01/12/2026.",
+      "url": "https://download.geofabrik.de/asia/vietnam/",
+      "new": true
+    },
+    {
+      "number": 9,
+      "citation": "OpenStreetMap contributors. (không ngày). Copyright and license: Open Database License 1.0.",
+      "url": "https://www.openstreetmap.org/copyright",
+      "new": true
+    },
+    {
+      "number": 10,
+      "citation": "GeoNames. (không ngày). GeoNames geographical database.",
+      "url": "https://www.geonames.org/",
+      "new": true
+    },
+    {
+      "number": 11,
+      "citation": "VietinBank. (2026). Tỷ giá khách hàng cá nhân, tỷ giá trung tâm ngày 11/12/2026.",
+      "url": "https://www.vietinbank.vn/ty-gia-khcn",
+      "new": true
+    },
+    {
+      "number": 12,
+      "citation": "Banco Central do Brasil. (2026). PTAX, cotações de fechamento de 10/12/2026.",
+      "url": "https://ptax.bcb.gov.br/ptax_internet/consultarTodasAsMoedas.do?method=consultaTodasMoedas",
+      "new": true
+    },
+    {
+      "number": 13,
+      "citation": "World Bank. (không ngày). Official exchange rate (LCU per US$, period average), PA.NUS.FCRF. World Development Indicators.",
+      "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "new": true
+    },
+    {
+      "number": 14,
+      "citation": "Giao Hàng Nhanh. (không ngày). Dịch vụ giao hàng và bảng giá.",
+      "url": "https://ghn.vn/pages/dich-vu-giao-hang",
+      "new": true
+    },
+    {
+      "number": 15,
+      "citation": "Giao Hàng Tiết Kiệm. (2025). Bảng giá dịch vụ Express áp dụng từ 01/12/2025.",
+      "url": "https://ghtk.vn/dich-vu-giao-hang/giao-hang-tan-noi-express/bang-gia-dich-vu-express-ap-dung-tu-01-12-2025/",
+      "new": true
+    },
+    {
+      "number": 16,
+      "citation": "Arvis, J.-F., Ojala, L., Shepherd, B., Ulybina, D., & Wiederer, C. (2023). Connecting to Compete 2023: Trade Logistics in an Uncertain Global Economy. World Bank, Phụ lục 1.",
+      "url": "https://documents1.worldbank.org/curated/en/099042123145531599/pdf/P17146804a6a570ac0a4f80895e320dda1e.pdf#page=47",
+      "new": true
+    },
+    {
+      "number": 17,
+      "citation": "Project OSRM. (không ngày). OSRM Backend, bản 6.0.0 và tài liệu Table Service.",
+      "url": "https://github.com/Project-OSRM/osrm-backend",
+      "new": true
+    },
+    {
+      "number": 18,
+      "citation": "Breiman, L. (2001). Random forests. Machine Learning, 45(1), 5–32.",
+      "url": "https://doi.org/10.1023/A:1010933404324",
+      "new": false
+    },
+    {
+      "number": 19,
+      "citation": "Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., & Liu, T.-Y. (2017). LightGBM: A highly efficient gradient boosting decision tree. In Advances in Neural Information Processing Systems 30. Curran Associates.",
+      "url": "https://papers.nips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "new": false
+    },
+    {
+      "number": 20,
+      "citation": "scikit-learn developers. (n.d.). average_precision_score.",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html",
+      "new": false
+    },
+    {
+      "number": 21,
+      "citation": "Fisher, A., Rudin, C., & Dominici, F. (2019). All models are wrong, but many are useful: Learning a variable’s importance by studying an entire class of prediction models simultaneously. Journal of Machine Learning Research, 20(177), 1–81.",
+      "url": "https://www.jmlr.org/papers/v20/18-760.html",
+      "new": false
+    },
+    {
+      "number": 22,
+      "citation": "Gama, J., Žliobaitė, I., Bifet, A., Pechenizkiy, M., & Bouchachia, A. (2014). A survey on concept drift adaptation. ACM Computing Surveys, 46(4), Article 44.",
+      "url": "https://doi.org/10.1145/2523813",
+      "new": false
+    },
+    {
+      "number": 23,
+      "citation": "Lan, Z., & Wang, Y. (2026). When do e-commerce prediction models fail over time? Cross-task evidence on temporal reliability and model maintenance. Scientific Reports. Advance online publication.",
+      "url": "https://doi.org/10.1038/s41598-026-80365-9",
+      "new": false
+    }
+  ],
+  "publication": "local only",
+  "offline_evidence": "accepted_alternative_task_19_7_no_public_requests_and_no_docker_api_access",
+  "pending": [
+    "student review",
+    "student declaration if required for submission"
+  ]
+}

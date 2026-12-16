@@ -1,0 +1,19 @@
+qa,check,status,evidence
+QA-01,close_19_6_reuse,PASS,17 artifact đối chiếu SHA-256 và 47 kết quả TASK 19.6 được giữ.
+QA-01,overview_and_analysis,PASS,"Tổng quan đủ bốn KPI; trang Phân tích chọn hai đặc trưng, hiển thị biểu đồ và tỷ lệ tham chiếu."
+QA-01,brazil_entry_and_export,PASS,"Dự báo một đơn có giá trị thiếu hợp lệ; hai mẫu Brazil khớp 20/20 dòng, sai khác điểm bằng 0."
+QA-01,vietnam_and_market_switch,PASS,"Hai tỉnh, cùng tỉnh, nhập tay, thiếu/sai/ngoài miền, cờ theo ngưỡng, tooltip VND, OSRM/GHN/GHTK và ba vòng chuyển thị trường."
+QA-02,browser_zero_public_requests,PASS,"Edge bị chặn Internet, theo dõi 171 URL tài nguyên trên ba trang; 0 yêu cầu ra ngoài, không còn SVG dự phòng từ CDN."
+QA-02,isolated_docker_access,PASS,Tài khoản chạy Streamlit bị từ chối quyền với named pipe Docker; ứng dụng đầy đủ từ tệp local.
+QA-02,host_daemon_off,BLOCKED,Hai container thuộc dự án khác đang chạy; giữ Docker Desktop hoạt động và kiểm thử thay thế dưới tài khoản bị từ chối truy cập Docker.
+QA-03,latency_and_working_set,PASS,"Đo khởi động, nạp, dự báo, tra cứu, RSS/đỉnh RSS; có phép đo lạnh và ấm."
+QA-03,repeated_predictions,PASS,60 lần chấm xen kẽ cho điểm và cờ nhất quán; kiểm tra CSV 1.000 dòng.
+QA-04,independent_python,PASS,"Python 3.12.10 x64, 46 phiên bản khóa đúng, pip check sạch; không dùng site-packages hệ thống."
+QA-04,portable_copy,PASS,"Chạy bản sao ở đường dẫn khác với 48 tệp runtime, 9 tệp local; không có dữ liệu gốc hoặc dự báo Test cấp đơn."
+QA-04,missing_artifact_messages,PASS,"Đổi tên tạm trong bản sao và kiểm tra cảnh báo rõ cho model, manifest bảng hiển thị và ma trận Việt Nam; sau đó khôi phục."
+QA-04,frozen_hashes,PASS,"Model, preprocessing, ngưỡng, manifest khóa và EXP11–EXP15 khớp SHA-256; không mở Test."
+QA-05,repository_inventory,PASS,"Phân loại tệp công khai có điều kiện, local và tài nguyên lớn; bảo vệ các bảng tuyến bằng Git ignore."
+QA-05,credentials_and_private_rows,PASS,"Quét mẫu credential, MSSV trong hồ sơ local, cột định danh cấp đơn và artifact riêng tư ở danh sách dự kiến công khai."
+QA-06,technical_documentation,PASS,"README và hướng dẫn runtime ghi đúng tệp, cài đặt, offline, nguồn và giới hạn."
+QA-07,safe_cleanup,PASS,Xóa bản sao kiểm thử và ảnh trùng SHA-256; bảo toàn dữ liệu và bằng chứng.
+QA-08,browser_final_evidence,PASS,"Xem bảy trạng thái ở Edge desktop, sáu ảnh mới và một ảnh dùng lại trùng byte; kiểm tra viewport 430 px và kết quả cũ."

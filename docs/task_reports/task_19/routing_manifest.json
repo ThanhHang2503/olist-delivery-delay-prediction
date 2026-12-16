@@ -1,0 +1,693 @@
+{
+  "task": "TASK 19.3",
+  "status": "CLOSED_LOCAL",
+  "date": "2026-12-11",
+  "decision": "DEC-073",
+  "inputs": [
+    {
+      "file": "data/raw_data/vietnam/vietnam-261201.osm.pbf",
+      "bytes": 334910473,
+      "sha256": "dea15bd9b560cd20f516d6932c7de6adcf8d7f3a50605574aa0a5eb61ab3f132",
+      "format": "OSM PBF",
+      "date": "2026-12-01",
+      "visibility": "local",
+      "replication_timestamp_utc": "2026-12-01T20:58:13Z",
+      "url": "https://download.geofabrik.de/asia/vietnam/vietnam-261201.osm.pbf",
+      "attribution": "© OpenStreetMap contributors; extract processed by Geofabrik; ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "file": "data/processed/vietnam/vietnam_provinces.csv",
+      "bytes": 16119,
+      "sha256": "a5a2956ec10684647653a36f7f527dbf04ed08f11fbbf416fc71329544c3d9f6",
+      "scope": "34 approved seat representative points",
+      "visibility": "local"
+    }
+  ],
+  "engine": {
+    "version": "v6.0.0",
+    "image": "ghcr.io/project-osrm/osrm-backend@sha256:5116c66d814485be70bc7b239be890e4d36f62b1025a2f1c8139c20fa2697309",
+    "algorithm": "MLD",
+    "profile": "car",
+    "docker_version": "28.3.3",
+    "docker_root": "/var/lib/docker",
+    "docker_cpu": 8,
+    "docker_ram_bytes": 12377620480,
+    "cpu_limit": 4,
+    "memory_limit_bytes": 11274289152,
+    "swap_free_bytes_at_start": 3220951040,
+    "memory_plus_swap_ceiling_bytes": 14226804736,
+    "failed_first_attempt": {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld_failed_attempt1/graph_build.json",
+      "bytes": 19777,
+      "sha256": "4ce33df5e6d2f20d17c0c8b21c97f64e519bb16bcefba65be23032e95a549255",
+      "stage": "osrm-extract",
+      "exit_code": 137
+    },
+    "failed_log": {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld_failed_attempt1/osrm-extract.log",
+      "bytes": 5426,
+      "sha256": "b50d629f115541fc376de9ecd1d2488045a02e7b9b2683f184cca4151a693646"
+    },
+    "stages": [
+      {
+        "binary": "osrm-extract",
+        "command": [
+          "docker",
+          "--context",
+          "desktop-linux",
+          "run",
+          "--rm",
+          "--name",
+          "olist-task193-81a0becc30-extract",
+          "--platform",
+          "linux/amd64",
+          "--label",
+          "org.olist.task=19.3",
+          "--network",
+          "none",
+          "--cpus",
+          "4",
+          "--memory",
+          "11274289152",
+          "--memory-swap",
+          "14226804736",
+          "--mount",
+          "type=bind,source=D:\\olist-delivery-delay-prediction\\data\\processed\\vietnam\\osrm_v6_0_0_mld,target=/data",
+          "ghcr.io/project-osrm/osrm-backend@sha256:5116c66d814485be70bc7b239be890e4d36f62b1025a2f1c8139c20fa2697309",
+          "osrm-extract",
+          "-t",
+          "4",
+          "-p",
+          "/opt/car.lua",
+          "/data/vietnam-261201.osm.pbf"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 499.671,
+        "log_file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-extract.log",
+        "log_sha256": "5914dd3fb5386e8bc602c50937fa4a4d05c6c108989ccdd81c6ca94e74126000"
+      },
+      {
+        "binary": "osrm-partition",
+        "command": [
+          "docker",
+          "--context",
+          "desktop-linux",
+          "run",
+          "--rm",
+          "--name",
+          "olist-task193-81a0becc30-partition",
+          "--platform",
+          "linux/amd64",
+          "--label",
+          "org.olist.task=19.3",
+          "--network",
+          "none",
+          "--cpus",
+          "4",
+          "--memory",
+          "11274289152",
+          "--memory-swap",
+          "14226804736",
+          "--mount",
+          "type=bind,source=D:\\olist-delivery-delay-prediction\\data\\processed\\vietnam\\osrm_v6_0_0_mld,target=/data",
+          "ghcr.io/project-osrm/osrm-backend@sha256:5116c66d814485be70bc7b239be890e4d36f62b1025a2f1c8139c20fa2697309",
+          "osrm-partition",
+          "-t",
+          "4",
+          "/data/vietnam-261201.osrm"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 308.5,
+        "log_file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-partition.log",
+        "log_sha256": "7605d37b4fe1b5953ae62d1ad439f872e3f79d08a82891e47aa55f4998abdf3e"
+      },
+      {
+        "binary": "osrm-customize",
+        "command": [
+          "docker",
+          "--context",
+          "desktop-linux",
+          "run",
+          "--rm",
+          "--name",
+          "olist-task193-81a0becc30-customize",
+          "--platform",
+          "linux/amd64",
+          "--label",
+          "org.olist.task=19.3",
+          "--network",
+          "none",
+          "--cpus",
+          "4",
+          "--memory",
+          "11274289152",
+          "--memory-swap",
+          "14226804736",
+          "--mount",
+          "type=bind,source=D:\\olist-delivery-delay-prediction\\data\\processed\\vietnam\\osrm_v6_0_0_mld,target=/data",
+          "ghcr.io/project-osrm/osrm-backend@sha256:5116c66d814485be70bc7b239be890e4d36f62b1025a2f1c8139c20fa2697309",
+          "osrm-customize",
+          "-t",
+          "4",
+          "/data/vietnam-261201.osrm"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 47.5,
+        "log_file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-customize.log",
+        "log_sha256": "5b6f3f09f0c09614b579a21ad64a86f1b3d81638e2c7def5ecf2c7b4150886fb"
+      }
+    ],
+    "routed": {
+      "command": [
+        "docker",
+        "--context",
+        "desktop-linux",
+        "run",
+        "--detach",
+        "--name",
+        "olist-task193-routed-71331b959f",
+        "--label",
+        "org.olist.task=19.3",
+        "--platform",
+        "linux/amd64",
+        "--cpus",
+        "4",
+        "--memory",
+        "11274289152",
+        "--memory-swap",
+        "11274289152",
+        "--publish",
+        "127.0.0.1::5000",
+        "--mount",
+        "type=bind,source=D:\\olist-delivery-delay-prediction\\data\\processed\\vietnam\\osrm_v6_0_0_mld,target=/data,readonly",
+        "ghcr.io/project-osrm/osrm-backend@sha256:5116c66d814485be70bc7b239be890e4d36f62b1025a2f1c8139c20fa2697309",
+        "osrm-routed",
+        "--algorithm",
+        "MLD",
+        "-t",
+        "4",
+        "--max-table-size",
+        "100",
+        "/data/vietnam-261201.osrm"
+      ],
+      "container_removed": true,
+      "log_sha256": "c4f6c76315efe4d889b1454cc1b6dec4092a82b2315daf6a059a57b9d081ddfc",
+      "status": "COMPLETE",
+      "table_request": "/table/v1/driving/105.854041,21.0283334;106.2587824,22.665781;105.2174827,21.8199783;103.0159895,21.3923593;103.4702436,22.3862104;103.9143842,21.3269601;104.9120699,21.7219975;105.8387735,21.5954257;106.7621812,21.8510536;107.1073079,20.9454443;106.1989294,21.2758582;105.3946321,21.3135478;106.678788,20.8839008;106.0584835,20.6625669;105.9718894,20.2572484;105.7863729,19.7996034;105.674112,18.6722509;105.897779,18.3428502;106.6044808,17.4668146;107.5863388,16.4639321;108.2240242,16.068501;108.803827,15.1232329;109.2263611,13.777179;109.1892066,12.247185;108.0446684,12.6797024;108.4375758,11.9402416;106.8047174,10.9364123;106.6999282,10.7791966;106.4085655,10.5372944;106.3642994,10.3585287;105.9714673,10.254809;105.0832623,10.0107104;105.7872656,10.0362046;105.1508415,9.1762003?annotations=distance,duration",
+      "table_seconds": 0.10899999999674037,
+      "http_runtime_seconds": 16.343000000008033,
+      "table_dimensions": [
+        34,
+        34
+      ],
+      "routed_stats": {
+        "BlockIO": "369kB / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "8267be65c8ab77fa3696b0ee7e9d41af532a59627c506fc19c99aa3932c4fdc5",
+        "ID": "8267be65c8ab",
+        "MemPerc": "26.86%",
+        "MemUsage": "2.82GiB / 10.5GiB",
+        "Name": "olist-task193-routed-71331b959f",
+        "NetIO": "8.29kB / 48.9kB",
+        "PIDs": "6"
+      },
+      "route_statuses": {
+        "OK": 1122
+      },
+      "attention_rules": {
+        "snap_review_m": 500,
+        "snap_high_m": 2000,
+        "detour_min": 0.98,
+        "detour_max": 3.0,
+        "speed_min_kmh": 15,
+        "speed_max_kmh": 120,
+        "distance_asymmetry_ratio": 0.15,
+        "distance_asymmetry_km": 5,
+        "duration_asymmetry_ratio": 0.2,
+        "duration_asymmetry_minutes": 15
+      },
+      "earth_radius_km": 6371.0088
+    }
+  },
+  "fx": {
+    "reference": {
+      "year": 2026,
+      "vnd_per_usd": "25689",
+      "brl_per_usd": "5.73410",
+      "vnd_per_brl": "4480.040459705969550583352226155804747040",
+      "brl_per_vnd": "0.0002232122698431235159017478298104246953949",
+      "role": "reference",
+      "rate_type": "deployment_daily_cross",
+      "reference_date": "2026-12-11",
+      "vnd_observation_date": "2026-12-11",
+      "brl_observation_date": "2026-12-10"
+    },
+    "policy": "FX-01 / DEC-073",
+    "sources": {
+      "vnd": {
+        "publisher": "VietinBank, reporting the SBV central rate",
+        "url": "https://www.vietinbank.vn/ty-gia-khcn",
+        "observation_date": "2026-12-11",
+        "page_updated_at": "2026-12-11T09:30:00+07:00",
+        "original_value": "25689",
+        "unit": "VND/USD",
+        "file": "data/raw_data/vietnam/fx_vietinbank_2026-12-11.html",
+        "sha256": "206340c285fbe5576fc5bb0f488d99f7e36a7780d19a2c19cbd58e5e4b33b25c"
+      },
+      "brl": {
+        "publisher": "Banco Central do Brasil",
+        "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-10-2026%27&$format=json",
+        "observation_date": "2026-12-10",
+        "bulletin_local_time": "2026-12-10 13:06:31.34112",
+        "time_zone": "America/Sao_Paulo",
+        "original_bid": "5.73380",
+        "original_ask": "5.73440",
+        "midpoint": "5.73410",
+        "unit": "BRL/USD",
+        "file": "data/raw_data/vietnam/fx_ptax_2026-12-10.json",
+        "sha256": "c511b367356b2ce1860b027309ff03d467cd82ecc4d4b6486db93c19014cae71"
+      },
+      "brl_no_close_same_date": {
+        "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-11-2026%27&$format=json",
+        "observation_date": "2026-12-11",
+        "file": "data/raw_data/vietnam/fx_ptax_2026-12-11.json",
+        "sha256": "b79433e8764c62bad8114ac37423ca9b0f4821b710cc377cde8c8084a352b857"
+      }
+    },
+    "annual_average_years": [
+      2016,
+      2017,
+      2018,
+      2024
+    ],
+    "fx_artifacts": [
+      {
+        "file": "data/processed/vietnam/exchange_rate.json",
+        "bytes": 3126,
+        "sha256": "409469ddcc52ec3c915842868a7df0b0b542db8cfe636a8a00d07a3b0c9ae8ba"
+      },
+      {
+        "file": "data/processed/vietnam/exchange_rate_history.csv",
+        "bytes": 953,
+        "sha256": "1512951ea397fffa038af657801d3cc7ca27c59b4200505418443ce99fbb8842"
+      }
+    ]
+  },
+  "quality": {
+    "status": "PASS",
+    "route_statuses": {
+      "OK": 1122
+    },
+    "matrix_rows": 1122,
+    "statistics": {
+      "haversine_km": {
+        "min": 20.458753811,
+        "p05": 81.035395511,
+        "median": 605.417057941,
+        "p95": 1312.095506303,
+        "max": 1504.619477431
+      },
+      "road_distance_km": {
+        "min": 24.0698,
+        "p05": 100.513255,
+        "median": 809.96015,
+        "p95": 1968.3576900000003,
+        "max": 2296.3898
+      },
+      "driving_duration_hours": {
+        "min": 0.333972222,
+        "p05": 1.4059902778000002,
+        "median": 10.552902778,
+        "p95": 25.25203194475,
+        "max": 29.097861111
+      },
+      "detour_ratio": {
+        "min": 1.0738128,
+        "p05": 1.1636097933,
+        "median": 1.3746845495,
+        "p95": 1.58656174255,
+        "max": 1.974026799
+      },
+      "implied_average_speed_kmh": {
+        "min": 55.006956336,
+        "p05": 71.593722212,
+        "median": 77.183957349,
+        "p95": 81.55629549550001,
+        "max": 88.301565322
+      }
+    },
+    "review_counts": {},
+    "snap_max_m": 44.61871023,
+    "manual_review_candidates": [
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "01",
+        "destination_code": "33",
+        "observed": "56734.2 m, 2706.8 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "short Hanoi to Pho Hien; delta_m=0.0; delta_s=0.0; Haversine=45.885865443 km"
+      },
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "48",
+        "destination_code": "46",
+        "observed": "96877.8 m, 5173.6 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "short central coast; delta_m=0.0; delta_s=0.0; Haversine=81.035395511 km"
+      },
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "79",
+        "destination_code": "56",
+        "observed": "412813.8 m, 17571 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "medium HCMC to Nha Trang; delta_m=0.0; delta_s=0; Haversine=316.549559542 km"
+      },
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "01",
+        "destination_code": "96",
+        "observed": "1906831 m, 88641 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "long north to Ca Mau; delta_m=2.699999999953434; delta_s=0; Haversine=1320.049882781 km"
+      },
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "11",
+        "destination_code": "12",
+        "observed": "197027.6 m, 8449.8 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "mountain Dien Bien Phu to Lai Chau; delta_m=0.0; delta_s=0.0; Haversine=120.039187027 km"
+      },
+      {
+        "check": "route_service_sample",
+        "status": "PASS",
+        "origin_code": "12",
+        "destination_code": "11",
+        "observed": "197105.8 m, 8363.4 s",
+        "threshold": "Table delta <= 5 m, <= 2 s",
+        "detail": "reverse mountain route; delta_m=0.0; delta_s=0.0; Haversine=120.039187027 km"
+      }
+    ],
+    "unmodified_research_locks": {
+      "selection_manifest_sha256": "04d66d951d71f26843e9d98fc50bf5ef8bafc8e75e177288ede9ff964d6a2ab6",
+      "result_manifest_sha256": "074a36c1de0ade19a07c3b298ad32ddf1cd59ca0ac1861740cf5ced7705ba40f",
+      "test_policy_sha256": "4d03998fca7b4b0fd19436bd4dbbd668efca1897a32f10a994c401689529bd65",
+      "analysis_manifest_sha256": "d0287335dd23448fe85373035e52a4fe50dda530182d7fc947ec630d78712b5f",
+      "diagnostic_manifest_sha256": "3500f4dcc479ff3ba8f23b41a7ba49ee681c013cec9357f4134ff21bd0226c7f"
+    }
+  },
+  "manual_geometry_review": "Visual review of six saved Route Service geometries plus Table reconciliation as documented in TASK_19_3_REPORT.md.",
+  "artifacts": [
+    {
+      "file": "data/processed/vietnam/vietnam_route_matrix.csv",
+      "bytes": 124320,
+      "sha256": "140d099dbf3f09b9fc965d14fb678909c68d951d5150c9c90bff02704069dbe1",
+      "visibility": "local",
+      "license": "ODbL 1.0",
+      "rows": 1122
+    },
+    {
+      "file": "docs/task_reports/task_19/route_quality_report.csv",
+      "bytes": 10647,
+      "sha256": "bda9ab980281f5a9ac68708bf4288ac7c8a604f4814fbccd70412194683f7e8c"
+    },
+    {
+      "file": "docs/task_reports/task_19/TASK_19_3_REPORT.md",
+      "bytes": 10283,
+      "sha256": "54cf8229d6bb48932d1659d2755de95e1e5d946a826aa3d6778a5e79fe5fa5a7"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/graph_build.json",
+      "bytes": 68865,
+      "sha256": "7b759fe95c843217a8039137619bf4f2ec718d18aa0ef94c867a15a67bdf06d3",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/table_run.json",
+      "bytes": 2680,
+      "sha256": "34bec6cc7d0636c7d35e033a787502882da1b74c3a3d343b85f9ec7396413612",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm_table.json",
+      "bytes": 57336,
+      "sha256": "c893da44bc23a135429221cf1667326ddb30dddbfa446f964728243260d5d929",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm_route_samples.json",
+      "bytes": 29415,
+      "sha256": "31fe8165dec5c56f93066d7a2e3b9a28ab4e81f74ac61d4a30a56bda1cc493c0",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm_route_samples.png",
+      "bytes": 140788,
+      "sha256": "23b9c77e539a2364cd913e3db3ce29a17a343d62e9e354fbd5ca55605179d338",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/verified_summary.json",
+      "bytes": 3643,
+      "sha256": "f848f74b6879a4f9766bd5ac3a4ca51564ffbabd60e1b1d3f35c2ac115699786",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-extract.log",
+      "bytes": 10413,
+      "sha256": "5914dd3fb5386e8bc602c50937fa4a4d05c6c108989ccdd81c6ca94e74126000",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-partition.log",
+      "bytes": 2318,
+      "sha256": "7605d37b4fe1b5953ae62d1ad439f872e3f79d08a82891e47aa55f4998abdf3e",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-customize.log",
+      "bytes": 3330,
+      "sha256": "5b6f3f09f0c09614b579a21ad64a86f1b3d81638e2c7def5ecf2c7b4150886fb",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-routed.log",
+      "bytes": 3196,
+      "sha256": "c4f6c76315efe4d889b1454cc1b6dec4092a82b2315daf6a059a57b9d081ddfc",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/table_run_startup_attempt1.json",
+      "bytes": 909,
+      "sha256": "7ba42016ada81da6e7459285d5383961924f217973172b48520579ec71b6314b",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/osrm-routed_startup_attempt1.log",
+      "bytes": 289,
+      "sha256": "cca28ed3853baf6e4f42c0aea3e51bd23d6aeda5bffe9639f7c8858faf29101d",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.cell_metrics",
+      "bytes": 703669248,
+      "sha256": "544ed8580a87f334be8d21bb197c9be780f0d4dff24fa57b71f9c6b4f98221ee",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.cells",
+      "bytes": 8226304,
+      "sha256": "6020bde3a65654c0de84720d4982ae4ab3790bd5ec8b6fdaf2552723923bb5ce",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.cnbg",
+      "bytes": 83603968,
+      "sha256": "43a94be7177ca22ab63bb2ed0778736a3e6f80308b57895c9fa8aac484df22b1",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.cnbg_to_ebg",
+      "bytes": 83611136,
+      "sha256": "47e094ce209ca3efa8d83a2eca0b47f26fce7c97103577a113957cded741de66",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.datasource_names",
+      "bytes": 69632,
+      "sha256": "417c4630e21fad2f6921e82ec70e0191263172d71cd19bf9ad0b95d8adc74f80",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.ebg",
+      "bytes": 468134912,
+      "sha256": "9a89c8cdeabcfee649548cf47e20271bd25a84ae4898bec29f630b1ff13cb168",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.ebg_nodes",
+      "bytes": 123551232,
+      "sha256": "237a16fb8a6c01074e58d0b1683054981a1812393403addf1ea053ab0b109230",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.edges",
+      "bytes": 136550400,
+      "sha256": "853183b42eb01bf56750c760860af6ce2af113e4f30d6c950b7f0eb2df631cd6",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.enw",
+      "bytes": 122878976,
+      "sha256": "9860e479dc92fa55d52c0fdc60c9070db1554ba3f49cab046113e15d25275dbd",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.fileIndex",
+      "bytes": 534682060,
+      "sha256": "243be7838df98521b52430058f14db2962b92ebcf5843fc3b1d9b2c1a1915efa",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.geometry",
+      "bytes": 929860096,
+      "sha256": "43cd806f532baf7c404f35d721aef6c8b9bb54ca2070b405735c13ede47b791b",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.icd",
+      "bytes": 104083968,
+      "sha256": "45c8d679aa36aeb2102cfff0d9e47d8292b42d21acc8c6a9c1dd0bdcbf02285e",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.maneuver_overrides",
+      "bytes": 5120,
+      "sha256": "ee11afb42df4d45ebe1a73bfbce9facd73e6ca84f24a0d9ebf4a21c45679a870",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.mldgr",
+      "bytes": 489785856,
+      "sha256": "93498066807887badc08732f9638ecd19f2ab9fd3a27c3689f71052f918cdde7",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.names",
+      "bytes": 2328064,
+      "sha256": "4792513cdf1e6e8f7bcd7f67844df5ceef6f37f7cb815ca5f50b98b9c9370291",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.nbg_nodes",
+      "bytes": 318405120,
+      "sha256": "6c3925fbe72b4da7c575b9093c289ae30713623093aadb9478d300b6865d9dbb",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.partition",
+      "bytes": 81938432,
+      "sha256": "4cd9168d833d7893f1866f26353bdc50391b82660b472fdb85549b11e6f230a0",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.properties",
+      "bytes": 6144,
+      "sha256": "f7c51a1c74e7357ae55102adb7397e3a2473c611f601b730ea3cb4aa7244de22",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.ramIndex",
+      "bytes": 2136064,
+      "sha256": "03cc41dfbe03311abed8198ecc2914f342a6e1078fb71cd6e2d05aadba04f3f9",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.restrictions",
+      "bytes": 4096,
+      "sha256": "2f9263df26473548866c39a221c409ac872778d03fb81710886419e7999eb284",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.timestamp",
+      "bytes": 3584,
+      "sha256": "42db18a1c71ecde18143de00f28c70bdc48d29b1dc1dc3f1bb8467bf79f9b5c9",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.tld",
+      "bytes": 5120,
+      "sha256": "9490436e5c71ea05c92a543c886a3c5726d19a4969a12613000d9db2ea1cd37a",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.tls",
+      "bytes": 8704,
+      "sha256": "66de945e51d2de897692f5557e54cf44f7213e70d9ec6743a5b68012a535301d",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.turn_duration_penalties",
+      "bytes": 39014400,
+      "sha256": "db5097bc3e02a60bc715010dc8f5043c63b4b53327d31699e73198ff4bc09fdb",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.turn_penalties_index",
+      "bytes": 234067456,
+      "sha256": "402b4c35d1f1b3d4e1171b1982bacae2443b54b3482b78be0e51b91871145cd2",
+      "visibility": "local"
+    },
+    {
+      "file": "data/processed/vietnam/osrm_v6_0_0_mld/vietnam-261201.osrm.turn_weight_penalties",
+      "bytes": 39014400,
+      "sha256": "da906c2725f9b198f544cd8c47b331dcd41a733ba6c57849b399d56023c49b85",
+      "visibility": "local"
+    }
+  ],
+  "reproduction_scripts": [
+    {
+      "file": "docs/task_reports/task_19/prepare_osrm_graph.py",
+      "bytes": 6961,
+      "sha256": "256eddb76bb62ad6a7ee52faf303a552260f7acf8559fc03ef09f1e3a9dbc282"
+    },
+    {
+      "file": "docs/task_reports/task_19/build_route_matrix.py",
+      "bytes": 14035,
+      "sha256": "d213f4d1e6dbf004b068fd145ae50713adf07cd184e2f847cd4a00425e974fcb"
+    },
+    {
+      "file": "docs/task_reports/task_19/verify_route_artifacts.py",
+      "bytes": 6765,
+      "sha256": "b95f5e9e9323417aac269e0763fbffbea1dc7515dcabbe22532824884ca26ad2"
+    },
+    {
+      "file": "docs/task_reports/task_19/update_fx_01.py",
+      "bytes": 5862,
+      "sha256": "ce5cf38abfbcb5f562cc6f78dcfaef4534da4b381ff6c6054d6b44301391ab86"
+    }
+  ],
+  "constraints": {
+    "offline_application_input": "CSV",
+    "route_distances_replace_haversine": false,
+    "test_rerun": false,
+    "experiments_EXP11_to_EXP15_run": false,
+    "production_app_modified": false
+  },
+  "closure": {
+    "status": "CLOSED_LOCAL",
+    "date": "2026-12-11",
+    "approval": "Student instruction TASK 19.4",
+    "previous_manifest_sha256": "62b61303e382d7759e675c54a6e51793027d646fdde097405438c90dc5c15dc5",
+    "previous_report_sha256": "3f68d4b93262565fabbaf8e5cafd02ba43d664c52b884061f70af2840387a2e4",
+    "reused_verification": true,
+    "osrm_rebuilt": false
+  }
+}

@@ -1,0 +1,13 @@
+﻿check_id,status,evidence
+RPT-01,PASS,Bản đầu vào và bản sao lưu trùng SHA-256.
+RPT-02,PASS,XML bìa và ảnh render trang bìa trùng bản đầu vào.
+RPT-03,PASS,"A4, lề 3/2/2/2 cm, Times New Roman, thân bài 13 pt giãn dòng 1,5. Bảng dùng 11–12 pt, giãn dòng 1,15."
+RPT-04,PASS,"67 trang đã được xem trực quan, không có trang trắng. Đã rà tiêu đề, hình, bảng, công thức và chú thích."
+RPT-05,PASS,139 mục lục và danh mục khớp số trang in trong PDF và đích liên kết. Số trang lưu trong DOCX khớp.
+RPT-06,PASS,22 bảng và 26 hình được lập danh mục. Hàng tiêu đề lặp trên trang tiếp theo.
+RPT-07,PASS,23 tài liệu khớp thứ tự xuất hiện. Ghi nguồn chính thức của dữ liệu Việt Nam và giữ nguồn nghiên cứu gốc.
+RPT-08,PASS,Đối chiếu 24/24 SHA-256 đầu ra EXP11–EXP15 và số liệu đã ghi.
+RPT-09,PASS,Bảy ảnh giao diện đã nghiệm thu và sáu biểu đồ mô phỏng khớp byte ảnh nhúng.
+RPT-10,PASS,Năm hash khóa nghiên cứu và ba artifact LR-B-before khớp.
+RPT-11,PASS,Kiểm tra offline thay thế được ghi theo kết quả đã duyệt. Chưa kiểm thử tắt daemon toàn máy.
+RPT-12,PENDING_STUDENT,Bản sinh viên cung cấp không có nội dung Lời cam đoan. Sinh viên tự hoàn thiện nếu mẫu nộp yêu cầu.

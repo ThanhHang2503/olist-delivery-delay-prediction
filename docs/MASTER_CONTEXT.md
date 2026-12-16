@@ -243,7 +243,7 @@ Không cần xây dựng frontend, backend hoặc database riêng nếu không c
 
 ## 11. Quy trình thực hiện dự án
 
-Dự án gồm 20 TASK thuộc 7 giai đoạn. Xem [TASK ROADMAP](TASK_ROADMAP.md) để biết nội dung từng TASK.
+Dự án gồm các TASK 00–20 thuộc 7 giai đoạn. TASK 19 tách riêng phần minh họa Việt Nam theo DEC-072. Xem [TASK ROADMAP](TASK_ROADMAP.md).
 
 ## 12. Cấu trúc thư mục dự kiến
 
@@ -338,7 +338,7 @@ Không tự ý bổ sung công nghệ làm tăng độ phức tạp nếu không
 - AI Use Log.
 - Contribution Log.
 - Slide thuyết trình.
-- Video demo bắt buộc của dự án tại TASK 19 theo DEC-029. Thời lượng, kịch bản chi tiết và phương pháp quay chờ TASK 19.
+- Video demo bắt buộc theo DEC-029, thực hiện tại TASK 20 theo DEC-072.
 
 ## 15. Quy định sử dụng AI
 
@@ -357,7 +357,7 @@ Tuân thủ yêu cầu của giảng viên:
 ## 16. Quy định làm việc và quyết định đã duyệt
 
 - PRE-00 đã được sinh viên nghiệm thu `PASS — CLOSED`. Repo độc lập là `ThanhHang2503/olist-delivery-delay-prediction`, Public, nhánh chính `main`.
-- Decision Log ghi 71 quyết định LOCKED đến DEC-071 và 14 mục RESOLVED. W15 đã giải quyết thiết kế Ablation và What-if. W16 đã giải quyết thiết kế giao diện Streamlit. W21 đã giải quyết chính sách dùng A/B. Mã tiếp theo là DEC-072. [Decision Log](decisions/DECISION_LOG.md)
+- Decision Log ghi 73 quyết định LOCKED đến DEC-073 và 14 mục RESOLVED. W15 đã giải quyết thiết kế Ablation và What-if. W16 đã giải quyết thiết kế giao diện Streamlit. W21 đã giải quyết chính sách dùng A/B. Mã tiếp theo là DEC-074. [Decision Log](decisions/DECISION_LOG.md)
 - Từ TASK 08, DEC-062 cho phép gộp đóng TASK trước và triển khai TASK kế tiếp trong một chỉ thị sau nghiệm thu và xác minh. DEC-063 tái sử dụng bằng chứng đã có, kiểm thử các phần bị ảnh hưởng và xác minh sai lệch. DEC-064 dùng MASTER_CONTEXT, Decision Log và Experimental Protocol làm căn cứ chung cho từng TASK.
 - Thực hiện từng TASK theo thứ tự và phạm vi được giao. Khảo sát repo trước mỗi TASK, trình phương án cho quyết định còn mở, và ghi lại quyết định quan trọng sau khi được duyệt.
 - Prediction Cutoff là `order_purchase_timestamp`. TASK 04 đã khóa nhãn chính thức và cohort. Label Availability ở TASK 06 và Feature Availability theo DEC-044 giữ nguyên mức bằng chứng của từng biến. Việc dùng B trong dự báo thực tế cần kiểm chứng các đầu vào tại cutoff.
@@ -371,7 +371,11 @@ Tuân thủ yêu cầu của giảng viên:
 
 Mỗi TASK có một báo cáo gồm mục tiêu, phạm vi, phương pháp, quyết định, tệp thay đổi, kết quả, bằng chứng kiểm tra, hạn chế, trạng thái và nội dung cần nghiệm thu. Lưu báo cáo theo mã TASK, ví dụ `docs/task_reports/task_02/TASK_02_REPORT.md`. Chỉ ghi PASS khi đủ bằng chứng.
 
-TASK 00–01 là `CLOSED`. TASK 02–16 đã đóng local và thuộc mốc đồng bộ tổng hợp. Sinh viên đã nghiệm thu TASK 17 với 10 PASS, 0 FAIL, 0 BLOCKED. Trạng thái `CLOSED` của TASK 17 có hiệu lực sau khi mốc DEC-032 được đối chiếu với GitHub `main` và working tree sạch. Selection giữ LOCKED theo DEC-065, Test giữ EVALUATED_LOCKED và quyền hậu kiểm DEC-066 đã đóng. TASK 18 chờ mẫu báo cáo của giảng viên. [Báo cáo TASK 16](task_reports/task_16/TASK_16_REPORT.md) · [Báo cáo TASK 17](task_reports/task_17/TASK_17_REPORT.md) · [Final Selection Manifest](../model_selection_manifest.json)
+TASK 00–01 và TASK 17 là `CLOSED`. TASK 02–17 đã đồng bộ tại mốc DEC-032. Selection giữ LOCKED theo DEC-065, Test giữ EVALUATED_LOCKED và quyền hậu kiểm DEC-066 đã đóng. TASK 18 là `PROVISIONALLY_COMPLETED`, TASK 19.1 là `APPROVED`, TASK 19.2–19.7 là `CLOSED_LOCAL`. TASK 20 dành cho slide, video demo và chuẩn bị phản biện. [Báo cáo TASK 17](task_reports/task_17/TASK_17_REPORT.md) · [Báo cáo TASK 18](task_reports/task_18/TASK_18_REPORT.md) · [Báo cáo TASK 19.7](task_reports/task_19/TASK_19_7_REPORT.md) · [Final Selection Manifest](../model_selection_manifest.json)
+
+DEC-072 chốt chế độ minh họa Việt Nam chỉ cho dự báo một đơn tại Trang 3, offline, vẫn giữ toàn bộ chế độ Brazil. Đầu vào dùng 34 điểm trung tâm hành chính, Haversine hoặc khoảng cách nhập tay và phí VND quy đổi ngầm. DEC-073 thay mốc mặc định 2018 bằng tỷ giá chéo tháng 12/2026. Bốn mốc WDI trung bình năm giữ để phân tích EXP12. Cùng tỉnh phải nhập tay. Tỷ giá, năm tham chiếu và BRL không hiển thị. Cảnh báo dùng Min–Max và P01–P99 của Effective Train. Khi chỉ nhập khoảng cách, không suy ra thông tin tuyến. OSRM dùng OSM, MLD và profile car để phân tích 1.122 tuyến có hướng. Khoảng cách đường bộ, thời gian lái và hệ số vòng đường chỉ phục vụ phân tích. GHN/GHTK cung cấp tham chiếu và LPI dùng để so sánh bối cảnh logistics Brazil–Việt Nam, không hiệu chỉnh score. Giữ mô hình, pipeline, bảy biến và ngưỡng. Chưa có nhãn thực tế để đánh giá hiệu suất ở Việt Nam. EXP11–EXP15 lần lượt dành cho mô phỏng tuyến, độ nhạy tỷ giá, What-if, kiểm tra miền và so sánh khoảng cách địa lý–đường bộ. [Báo cáo TASK 19.2](task_reports/task_19/TASK_19_2_REPORT.md)
+
+TASK 19.8 đạt **READY_FOR_REVIEW**. Bản Word hiện tại đã được sao lưu, bổ sung kết quả mô phỏng Việt Nam và xuất PDF 67 trang. Giữ TASK 18 ở PROVISIONALLY_COMPLETED tới khi sinh viên duyệt. [Hồ sơ TASK 19.8](task_reports/task_19/TASK_19_8_REPORT.md)
 
 ### TASK 02–17 theo DEC-030–DEC-032
 
